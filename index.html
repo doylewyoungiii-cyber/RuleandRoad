@@ -1,0 +1,842 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Rule and the Road</title>
+<meta name="description" content="Benedict, Francis and the people around them, in their own words and in plain English.">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#14213a">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Rule &amp; Road">
+<style>
+:root{--night:#14213a;--deep:#0d1729;--dusk:#2b3d5e;--sand:#ede1cb;--paper:#faf4e8;--clay:#9c4a31;--clay2:#7f3a25;--lamp:#f2b85c;--ink:#262833;--soft:#635b4f;--line:#d9c9ac;--serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;--sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box}[hidden],.hidden{display:none!important}
+html{-webkit-text-size-adjust:100%}body{margin:0;background:var(--sand);color:var(--ink);font:17px/1.6 var(--sans);overflow-wrap:break-word}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.15;margin:0;text-wrap:balance}
+p{margin:0 0 .8em}a{color:var(--clay2)}button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer}button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid var(--lamp);outline-offset:2px;border-radius:4px}
+.btn{border:0;border-radius:999px;padding:12px 22px;min-height:46px;background:var(--clay);color:#fff;font-weight:650}
+.btn:hover:not(:disabled){background:var(--clay2)}
+.btn.quiet{background:transparent;color:var(--clay2);box-shadow:inset 0 0 0 1.5px var(--line)}.btn.quiet:hover:not(:disabled){background:#fff8}
+.link{border:0;background:none;padding:8px 0;color:var(--clay2);text-decoration:underline;text-underline-offset:3px;min-height:40px}
+input:not([type=checkbox]),textarea{width:100%;border:1.5px solid var(--line);background:#fffdf8;border-radius:12px;padding:12px 14px;font-size:17px}
+textarea{resize:vertical;min-height:104px;line-height:1.5}label{display:block;font-weight:650;font-size:15px;margin:0 0 6px}
+.small{font-size:14.5px;color:var(--soft);line-height:1.5}.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:14px}
+.status{min-height:1.4em;font-size:15px;margin:10px 0 0;color:var(--soft)}.status.error{color:#8e2318;font-weight:600}
+/* A straight rule that turns into a road */
+.ruleroad{display:block;width:100%;height:26px;margin:0;color:var(--clay)}
+/* Sign-in */
+#loginScreen{min-height:100vh;min-height:100dvh;background:var(--deep);color:#f4ead7;display:grid;grid-template-columns:1.2fr 1fr}
+.loginart{position:relative;overflow:hidden}.loginart svg{position:absolute;inset:0;width:100%;height:100%}
+.logincard{padding:clamp(28px,6vw,72px);display:flex;flex-direction:column;justify-content:center;max-width:520px;width:100%;position:relative}
+.logincard h1{font-size:clamp(36px,5vw,52px)}.logincard .lede{color:#cdbfa5;margin:14px 0 26px;max-width:32ch}
+.logincard input{background:#f8f1e2;color:var(--ink);border-color:transparent;margin-bottom:14px}.logincard .btn{background:var(--lamp);color:#2a1c05}.logincard .btn:hover:not(:disabled){background:#ffcb78}
+.logincard .btn.quiet{background:transparent;color:#f4ead7;box-shadow:inset 0 0 0 1.5px #5b6b89}.logincard .link{color:#e9cf9c}.logincard .status{color:#d9ccb3}.logincard .status.error{color:#ffc0a8}
+/* Frame */
+.top{background:var(--night);color:#f4ead7}.topin{max-width:1080px;margin:auto;padding:12px 24px;display:flex;align-items:center;gap:26px}
+.brand{font:600 20px/1.1 var(--serif);color:inherit;text-decoration:none;white-space:nowrap}
+.nav{display:flex;gap:4px;margin-left:auto}.nav a{color:#d6c9b0;text-decoration:none;padding:10px 13px;border-radius:999px;font-size:15.5px;display:flex;align-items:center;gap:7px}.nav a:hover{color:#fff}.nav a[aria-current]{background:#ffffff17;color:var(--lamp)}.nav svg{display:none}
+.top .out{border:0;background:none;color:#b9ad97;font-size:14.5px;padding:10px 0;min-height:40px}
+main{max-width:1080px;margin:auto;padding:0 24px 90px}.page{display:none}.page.on{display:block}
+.pagehead{padding:44px 0 22px;max-width:40rem}.pagehead h1{font-size:clamp(30px,4.6vw,42px)}.pagehead p{margin:12px 0 0;color:var(--soft)}
+/* Home */
+.night{background:var(--night);color:#f4ead7;position:relative;overflow:hidden;margin:0 calc(50% - 50vw);isolation:isolate}
+.night [data-scene]>svg{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.nightin{max-width:1080px;margin:auto;padding:clamp(44px,8vw,92px) 24px clamp(150px,20vw,210px)}
+.night h1{font-size:clamp(36px,6.4vw,62px);max-width:13ch}.night .lede{color:#d3c6ac;max-width:36ch;margin:16px 0 26px;font-size:18px}
+.askbox{max-width:540px}.askbox label{color:#f4ead7}.askbox textarea{border-color:transparent;background:#f8f1e2;min-height:92px}.askbox .btn{background:var(--lamp);color:#2a1c05}.askbox .btn:hover:not(:disabled){background:#ffcb78}
+.people{display:grid;align-items:start;grid-template-columns:repeat(3,1fr);gap:28px;padding:52px 0 40px}
+.person{border:0;background:none;padding:0;text-align:left;display:block}.person .art{display:block;border-radius:18px;overflow:hidden;aspect-ratio:5/4}.person svg{display:block;width:100%;height:100%}
+.person strong{display:block;font:600 24px/1.2 var(--serif);margin:14px 0 4px}.person span.d{color:var(--soft);font-size:16px;line-height:1.45;display:block}.person:hover strong{color:var(--clay2)}
+.shelf{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:30px;padding:34px 0 10px}.shelf h2{font-size:26px}
+/* Talk */
+.pick{display:flex;gap:10px;flex-wrap:wrap}.pick button{display:flex;align-items:center;gap:10px;border:1.5px solid var(--line);background:transparent;border-radius:999px;padding:5px 18px 5px 5px;min-height:50px;font-weight:600}
+.pick .face,.who .face{width:38px;height:38px;border-radius:50%;overflow:hidden;flex:none;display:block}.pick .face svg,.who .face svg{width:100%;height:100%;display:block;transform:scale(1.35)}.pick button[aria-pressed=true]{background:var(--night);color:#f8efdd;border-color:var(--night)}
+.talk{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:44px;margin-top:22px}.talk aside{font-size:15.5px}
+.chat{display:flex;flex-direction:column;gap:24px;padding:8px 0 22px}
+.said{max-width:88%}.said.you{align-self:flex-end;background:#dccaa9;border-radius:18px 18px 4px 18px;padding:12px 17px;white-space:pre-wrap}
+.said.ai .words{font-family:var(--serif);font-size:19px;line-height:1.55}.said.ai .words p:last-child{margin-bottom:0}.said.plain{background:#fffdf8;border-left:0;border-radius:16px;padding:18px 20px;box-shadow:0 0 0 2px var(--clay)}.said.plain .words{font-family:var(--sans);font-size:17px}
+.who{display:flex;align-items:center;gap:10px;font-size:14.5px;margin-bottom:8px;color:var(--soft)}.who b{color:var(--ink);font-size:16px}
+.ground{font-size:14px;color:var(--soft);margin:8px 0 0}.thinking .words{color:var(--soft);font-style:italic}
+.starters{display:flex;flex-direction:column;align-items:flex-start;gap:8px;margin-top:4px}.starters button{border:0;background:#fffaf0;border-radius:14px;padding:11px 16px;text-align:left;min-height:44px;color:var(--clay2)}.starters button:hover{background:#fff}
+.saved{display:flex;align-items:center;gap:8px;border-top:1px solid var(--line);padding:4px 0}.saved button:first-child{flex:1;min-width:0;border:0;background:none;text-align:left;padding:8px 0;line-height:1.35}.saved button:first-child span{display:block;font-size:13.5px;color:var(--soft)}.saved .del{border:0;background:none;color:var(--soft);font-size:14px;padding:10px 4px;min-height:44px}.saved .cur{font-weight:650}
+aside h2{font-size:19px;margin-bottom:8px}
+/* Passage */
+.passage{background:var(--paper);border-radius:18px;padding:22px 24px;margin:14px 0 0}.passage blockquote{margin:6px 0 12px;font:500 20px/1.5 var(--serif);text-wrap:pretty}
+.layer{font-size:14px;font-weight:700;color:var(--clay2);margin:0}.cite{font-size:15px;margin:0 0 6px}.passage details{font-size:15px;color:var(--soft)}.passage summary{cursor:pointer;padding:8px 0;min-height:40px;color:var(--clay2)}.passage .row{margin-top:4px}
+.word{background:var(--paper);border-radius:22px;overflow:hidden;margin:20px 0 8px}.word .said1{background:var(--night);color:#f8efdd;padding:clamp(24px,5vw,44px)}.word blockquote{margin:10px 0 18px;font:500 clamp(22px,3.4vw,30px)/1.4 var(--serif);text-wrap:pretty}.word .said1 .layer{color:var(--lamp)}.word .said1 .cite{color:#d3c6ac}.word .said1 a{color:#f0cf95}
+.word .rest{padding:clamp(20px,4vw,34px) clamp(24px,5vw,44px)}.word .sit{font:500 clamp(21px,3vw,26px)/1.35 var(--serif);margin:4px 0 6px}.word .rest section+section{margin-top:24px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}.filters button{border:1.5px solid var(--line);background:transparent;border-radius:999px;padding:8px 16px;min-height:44px}.filters button[aria-pressed=true]{background:var(--night);border-color:var(--night);color:#f8efdd}
+.further{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:16px}.further h3{font-size:19px;margin-bottom:6px}.further p{font-size:15.5px}
+dl.plainwords{display:grid;grid-template-columns:max-content 1fr;gap:8px 22px;margin:14px 0 0}dl.plainwords dt{font:600 18px var(--serif)}dl.plainwords dd{margin:0}
+.section{padding-top:46px}.section>h2{font-size:27px}
+/* Journal */
+.journal{display:grid;grid-template-columns:270px minmax(0,1fr);gap:40px}.jitem{display:block;width:100%;border:0;border-top:1px solid var(--line);background:none;text-align:left;padding:12px 0;line-height:1.35}.jitem strong{display:block}.jitem span{font-size:14px;color:var(--soft);display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.jitem[aria-current]{color:var(--clay2)}
+.jmeta{display:grid;grid-template-columns:1fr 180px;gap:14px;margin-bottom:14px}#journalBody{min-height:44vh;font:18px/1.65 var(--serif);background:var(--paper)}
+footer{border-top:1px solid var(--line);margin-top:60px;padding-top:18px}
+dialog{border:0;border-radius:22px;padding:clamp(22px,5vw,38px);max-width:600px;width:calc(100% - 28px);max-height:88dvh;overflow:auto;background:var(--paper);color:var(--ink)}dialog::backdrop{background:#0d1729cc}dialog h2{font-size:27px;margin-bottom:12px}dialog h3{font-size:19px;margin:20px 0 6px}dialog ul{padding-left:20px;margin:0}dialog li{margin-bottom:9px}
+.vaultcode{font:700 19px/1.7 ui-monospace,Menlo,monospace;background:var(--sand);border-radius:12px;padding:14px;text-align:center;user-select:all}.vaultcheck{display:flex;gap:10px;align-items:center;margin:14px 0 0;font-weight:500;min-height:44px}.vaultcheck input{width:22px;height:22px;flex:none}
+@media(max-width:820px){.talk,.journal,.shelf{grid-template-columns:minmax(0,1fr);gap:26px}.further{grid-template-columns:1fr;gap:22px}#loginScreen{grid-template-columns:1fr;grid-template-rows:minmax(170px,30vh) auto}.logincard{max-width:none;justify-content:flex-start;padding-top:24px}}
+@media(max-width:700px){
+body{font-size:17px}main{padding:0 18px 110px}.topin{padding:10px 18px}.top .out{margin-left:auto}
+.nav{position:fixed;z-index:20;left:0;right:0;bottom:0;background:var(--night);margin:0;padding:6px 6px calc(6px + env(safe-area-inset-bottom));justify-content:space-around;gap:0}.nav a{flex:1;flex-direction:column;gap:2px;font-size:12.5px;padding:7px 2px;border-radius:12px}.nav a[aria-current]{background:none}.nav svg{display:block;width:23px;height:23px}
+.nightin{padding-left:18px;padding-right:18px;padding-bottom:140px}.people{grid-template-columns:1fr;gap:20px;padding:34px 0 22px}.person{display:grid;grid-template-columns:104px 1fr;gap:16px;align-items:center}.person .art{aspect-ratio:1}.person strong{margin:0 0 3px;font-size:22px}
+.pagehead{padding:30px 0 18px}.said{max-width:94%}.jmeta{grid-template-columns:1fr}.pick{flex-wrap:nowrap;overflow-x:auto;margin:0 -18px;padding:4px 18px}.pick{gap:6px}.pick button{flex:none;font-size:15px;padding-right:12px;gap:7px;min-height:44px}.pick .face{width:32px;height:32px}dl.plainwords{grid-template-columns:1fr;gap:2px}dl.plainwords dd{margin-bottom:12px}}
+@media(prefers-reduced-motion:no-preference){.word{animation:rise .5s ease-out}@keyframes rise{from{opacity:0;transform:translateY(14px)}}}
+</style>
+</head>
+<body>
+<section id="loginScreen">
+ <div class="loginart" data-scene aria-hidden="true"></div>
+ <div class="logincard">
+  <h1>The Rule and the Road</h1>
+  <p class="lede">Benedict wrote a rule for staying put. Francis took to the road. Read them in their own words, and talk it over.</p>
+  <div id="loginFields" class="hidden">
+   <label for="authEmail">Email</label><input id="authEmail" type="email" autocomplete="email" autocapitalize="off">
+   <label for="authPassword">Password</label><input id="authPassword" type="password" autocomplete="current-password">
+   <div class="row" style="margin-top:4px"><button class="btn" id="signInBtn" type="button" disabled>Sign in</button><button class="btn quiet" id="createAccountBtn" type="button" disabled>Create account</button></div>
+   <button class="link" id="resetPasswordBtn" type="button" disabled>Forgot your password?</button>
+  </div>
+  <div id="verifyBox" class="hidden">
+   <h2 style="font-size:25px;margin-bottom:10px">Check your email</h2>
+   <p>We sent a link to <strong id="verifyEmail"></strong>. Open it, then come back here. If you don’t see it, look in your spam folder.</p>
+   <div class="row"><button class="btn" id="verifiedBtn" type="button">I’ve opened the link</button><button class="btn quiet" id="resendBtn" type="button">Send it again</button></div>
+   <button class="link" id="verifyOut" type="button">Use a different email</button>
+  </div>
+  <p id="authStatus" class="status" role="status" aria-live="polite">Getting ready…</p>
+  <div><button class="link" data-privacy type="button">How your information is handled</button></div>
+ </div>
+</section>
+<div id="appShell" class="hidden">
+<header class="top"><div class="topin"><a class="brand" href="#home" data-to="home">The Rule and the Road</a>
+<nav class="nav" aria-label="Main">
+<a href="#home" data-to="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20V11l8-7 8 7v9M10 20v-6h4v6"/></svg>Home</a>
+<a href="#word" data-to="word"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3c-3 4-4 6-4 8a4 4 0 0 0 8 0c0-2-1-4-4-8zM6 19h12M9 15.500v3.500M15 15.500v3.500"/></svg>A word</a>
+<a href="#talk" data-to="talk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5h16v11H10l-5 4v-4H4z"/></svg>Talk</a>
+<a href="#sources" data-to="sources"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 6c-2-1.500-5-2-8-1.500V19c3-.5 6 0 8 1.500 2-1.500 5-2 8-1.500V4.500C17 4 14 4.500 12 6zm0 0v14"/></svg>Sources</a>
+<a href="#journal" data-to="journal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3h12v18H6zM9 3v18M12 8h3.500M12 12h3.500"/></svg>Journal</a>
+</nav><button class="out" id="signOutBtn" type="button">Sign out</button></div></header>
+<main>
+<section class="page" id="p-home">
+ <div class="night"><div data-scene style="display:contents"></div><div class="nightin"><h1>What are you facing?</h1><p class="lede">Describe it in a sentence or two. You’ll get one short, real passage, what it meant then, and a question to sit with.</p>
+ <div class="askbox"><label for="homeAsk">In your own words</label><textarea id="homeAsk" maxlength="4000" placeholder="I snapped at someone at work and I can’t let it go."></textarea><div class="row"><button class="btn" id="homeGo" type="button">Bring me a word</button></div></div></div></div>
+ <div class="people" id="people"></div>
+ <svg class="ruleroad" viewBox="0 0 1000 26" preserveAspectRatio="none" aria-hidden="true"><path d="M0 13H520c60 0 70-10 130-9s70 19 140 17 90-15 210-9" fill="none" stroke="currentColor" stroke-width="1.6" vector-effect="non-scaling-stroke"/></svg>
+ <div class="shelf"><div><h2>From the shelf today</h2><p class="small" style="margin-top:8px">A passage chosen by the calendar. The AI has no part in it.</p></div><div id="today"></div></div>
+ <div id="installBox" class="passage" hidden><h2 style="font-size:21px;margin-bottom:8px">Keep it on your home screen</h2><div id="installSteps"></div></div>
+</section>
+<section class="page" id="p-word">
+ <div class="pagehead"><h1>Bring me a word</h1><p>Visitors used to walk for days to ask a monk for “a word,” meaning one short thing to live by. Say what you’re facing and get one.</p></div>
+ <div style="max-width:640px"><label for="wordAsk">What are you facing?</label><textarea id="wordAsk" maxlength="4000"></textarea><div class="row"><button class="btn" id="wordGo" type="button">Bring me a word</button></div><p class="status" id="wordStatus" role="status"></p></div>
+ <div id="wordOut" style="max-width:760px" aria-live="polite"></div>
+ <div class="section" style="max-width:640px"><h2>Words you’ve been given</h2><div id="wordSaved" style="margin-top:10px"></div></div>
+</section>
+<section class="page" id="p-talk">
+ <div class="pagehead"><h1>Talk it over</h1><p>These are AI interpretations, built from what each person wrote and what historians know. They are not the real people, and they can be wrong.</p></div>
+ <div class="pick" id="pick" role="group" aria-label="Choose who to talk with"></div>
+ <div class="talk"><div><div id="talkIntro"></div><div class="chat" id="chat" aria-live="polite"></div>
+ <label for="talkAsk" id="talkLabel">Your message</label><textarea id="talkAsk" maxlength="6000"></textarea><div class="row"><button class="btn" id="talkGo" type="button">Send</button><button class="btn quiet" id="talkNew" type="button">Start a new conversation</button></div><p class="status" id="talkStatus" role="status"></p></div>
+ <aside><h2 id="savedHead">Saved conversations</h2><div id="talkSaved"></div></aside></div>
+</section>
+<section class="page" id="p-sources">
+ <div class="pagehead"><h1>Every source, and where to check it</h1><p>Each passage was compared word for word with the page it links to. The app’s quotations come only from this list.</p></div>
+ <div class="filters" id="filters" role="group" aria-label="Show"></div><div style="max-width:420px"><label for="sourceSearch">Search the passages</label><input id="sourceSearch" type="search" autocomplete="off"></div>
+ <div id="sourceList" style="max-width:760px;margin-top:18px"></div>
+ <div class="section"><h2>Not quoted, and why</h2><div class="further" id="further"></div></div>
+ <div class="section"><h2>Plain words for old ones</h2><dl class="plainwords"><dt>Monk</dt><dd>A man who lives under vows of prayer, usually settled in one community.</dd><dt>Friar</dt><dd>“Brother.” Like a monk, but on the move, living and preaching among ordinary people.</dd><dt>Rule</dt><dd>The written agreement a community lives by. It covers prayer, meals, sleep, work and quarrels.</dd><dt>Abbot</dt><dd>The elected head of a monastery. The word comes from “father.”</dd><dt>Cellarer</dt><dd>The monk in charge of food, tools and supplies.</dd><dt>Admonition</dt><dd>A short talk meant to correct or encourage.</dd><dt>Compunction</dt><dd>Being pricked by the truth about yourself, in a way that leads somewhere good.</dd><dt>Church Father</dt><dd>A title for early teachers whose writings shaped Christian belief. Augustine is one. Francis, who lived much later, is not.</dd></dl></div>
+</section>
+<section class="page" id="p-journal">
+ <div class="pagehead"><h1>Journal</h1><p>Only you can read this. It is locked before it leaves your device, and it is never sent to the AI.</p></div>
+ <div class="journal"><div><button class="btn" id="journalNew" type="button">New entry</button><div style="margin:18px 0 10px"><label for="journalSearch">Find an entry</label><input id="journalSearch" type="search" autocomplete="off"></div><div id="journalList"></div></div>
+ <div><div class="jmeta"><div><label for="journalTitle">Title (optional)</label><input id="journalTitle" type="text" maxlength="160"></div><div><label for="journalDate">Date</label><input id="journalDate" type="date"></div></div><label for="journalBody">Entry</label><textarea id="journalBody"></textarea><div class="row" style="justify-content:space-between"><span class="small" id="journalStatus" aria-live="polite">Entries save as you type.</span><button class="link" id="journalDelete" type="button">Delete entry</button></div></div></div>
+</section>
+<footer class="small"><p>This app is for study. It does not replace a pastor, counselor or doctor. In the United States, call or text 988 in a crisis, or call 911 in an emergency.</p><p>Independent, and not connected with any church or religious order. <button class="link" data-privacy type="button" style="font-size:inherit">How your information is handled</button><br><span class="syncnote" role="status"></span></p></footer>
+</main></div>
+<dialog id="privacyBox" aria-labelledby="privacyTitle"><h2 id="privacyTitle">How your information is handled</h2>
+<ul>
+<li><strong>Your conversations and journal are locked.</strong> They are scrambled on your device before they are saved. Only your password or your recovery code opens them. The person who runs this app cannot read them in the database, and neither can Cloudflare, which stores them.</li>
+<li><strong>Keep your recovery code.</strong> If you reset your password and don’t have the code, nobody can open your old writing.</li>
+<li><strong>Messages you send to a voice, or to “Bring me a word,”</strong> have to be readable for a moment so that Cloudflare’s AI can answer. The app does not record them. Cloudflare explains <a href="https://developers.cloudflare.com/workers-ai/privacy/" target="_blank" rel="noopener noreferrer">how it treats AI messages</a>.</li>
+<li><strong>Your journal is never sent to the AI.</strong></li>
+<li><strong>Your password</strong> is handled by Google Firebase, a sign-in service. The app does not save it.</li>
+<li><strong>What the person who runs this app can see:</strong> your email address, how many things you have saved and when, and how many replies you used. That person also controls the app’s code, so this protection depends on their not changing it.</li>
+<li>While you’re signed in, a working copy is on this device. Always sign out on a shared computer.</li>
+<li><strong>No one is watching these chats.</strong> In the United States, call or text 988 in a crisis, or call 911 in an emergency.</li>
+</ul>
+<div id="privacyTools"><h3>Your choices</h3><p class="small syncnote"></p><div class="row"><button class="btn quiet" id="saveCopy" type="button">Save a copy</button><button class="btn quiet" id="newCode" type="button">Get a new recovery code</button><button class="btn quiet" id="eraseAll" type="button">Erase my conversations and journal</button><button class="btn quiet" id="deleteAccountOpen" type="button">Delete my account</button></div>
+<div id="deleteAccountBox" hidden><p style="margin-top:16px">This permanently deletes your sign-in and everything saved to your account. It cannot be undone. Enter your password to confirm.</p><label for="deletePassword">Password</label><input id="deletePassword" type="password" autocomplete="current-password"><div class="row"><button class="btn" id="deleteAccountGo" type="button">Delete my account for good</button><button class="btn quiet" id="deleteAccountStop" type="button">Keep my account</button></div></div>
+<p class="status" id="privacyStatus" role="status"></p></div>
+<div class="row"><button class="btn" id="privacyClose" type="button">Close</button></div></dialog>
+<dialog id="vaultBox" aria-labelledby="vaultTitle"><h2 id="vaultTitle"></h2><div id="vaultText"></div>
+<div id="vaultCodeShown" hidden><p class="vaultcode" id="vaultCode"></p><div class="row"><button class="btn quiet" id="vaultCopy" type="button">Copy code</button><button class="btn quiet" id="vaultSave" type="button">Save as a file</button></div><label class="vaultcheck"><input type="checkbox" id="vaultKept"> I have saved my recovery code somewhere safe.</label></div>
+<div id="vaultAsk" hidden><label for="vaultInput" id="vaultLabel"></label><input id="vaultInput" autocomplete="off" autocapitalize="off" spellcheck="false"></div><p class="status" id="vaultNote" role="status"></p>
+<div class="row"><button class="btn" id="vaultGo" type="button">Continue</button><button class="btn quiet" id="vaultOther" type="button"></button></div></dialog>
+<script src="config.js"></script>
+<script>
+'use strict';
+const APP_NAME='The Rule and the Road';
+const WORKER_URL=(typeof workerUrl==='string'?workerUrl:'').trim().replace(/\/+$/,'');
+const LIBRARY=[{"id": "BEN-LISTEN", "voice": "benedict", "who": "Benedict", "work": "The Rule", "written": "about 530 to 550", "edition": "Leonard J. Doyle translation, 1948 (Project Gutenberg; public domain in the USA)", "origin": "From the Rule itself, which is Benedict’s own work, though he reused a good deal of an older rule. We read it in later copies.", "place": "Prologue", "url": "https://www.gutenberg.org/files/50040/50040-h/50040-h.htm#prologue", "text": "Listen, my son, to your master’s precepts, and incline the ear of your heart.", "then": "These are the first words of the Rule. Before any instruction about work or prayer, Benedict asks for attention. “My son” was the usual way a teacher addressed a student.", "ask": "What have you been answering before you finished hearing it?", "themes": ["listening", "beginning", "decision", "prayer"], "flags": []}, {"id": "BEN-SCHOOL", "voice": "benedict", "who": "Benedict", "work": "The Rule", "written": "about 530 to 550", "edition": "Leonard J. Doyle translation, 1948 (Project Gutenberg; public domain in the USA)", "origin": "From the Rule itself, which is Benedict’s own work, though he reused a good deal of an older rule. We read it in later copies.", "place": "Prologue", "url": "https://www.gutenberg.org/files/50040/50040-h/50040-h.htm#prologue", "text": "And so we are going to establish a school for the service of the Lord. In founding it we hope to introduce nothing harsh or burdensome.", "then": "Benedict calls the monastery a school, a place for learners. He goes straight on to say that some strictness will still be needed, and that the way in is narrow at first.", "ask": "Where are you expecting to be finished when you have only just enrolled?", "themes": ["beginning", "shame", "overload", "leading"], "flags": []}, {"id": "BEN-YOUNGER", "voice": "benedict", "who": "Benedict", "work": "The Rule", "written": "about 530 to 550", "edition": "Leonard J. Doyle translation, 1948 (Project Gutenberg; public domain in the USA)", "origin": "From the Rule itself, which is Benedict’s own work, though he reused a good deal of an older rule. We read it in later copies.", "place": "Chapter 3", "url": "https://www.gutenberg.org/files/50040/50040-h/50040-h.htm#chapter-3", "text": "The reason we have said that all should be called for counsel is that the Lord often reveals to the younger what is best.", "then": "Before any important decision the abbot, the head of the monastery, had to call everyone together and hear them out. He still made the final decision himself.", "ask": "Who has not been asked yet?", "themes": ["decision", "leading", "work", "conflict", "listening"], "flags": []}, {"id": "BEN-SUNSET", "voice": "benedict", "who": "Benedict", "work": "The Rule", "written": "about 530 to 550", "edition": "Leonard J. Doyle translation, 1948 (Project Gutenberg; public domain in the USA)", "origin": "From the Rule itself, which is Benedict’s own work, though he reused a good deal of an older rule. We read it in later copies.", "place": "Chapter 4", "url": "https://www.gutenberg.org/files/50040/50040-h/50040-h.htm#chapter-4", "text": "To make peace with one’s adversary before the sun sets.", "then": "This is number 71 in a list of 72 “tools of the spiritual craft.” Monks lived together for life, so an unsettled quarrel would be sitting across the table the next morning.", "ask": "What is the smallest honest step toward peace you could take today?", "themes": ["conflict", "anger", "forgive", "marriage"], "flags": ["contact"]}, {"id": "BEN-DESPAIR", "voice": "benedict", "who": "Benedict", "work": "The Rule", "written": "about 530 to 550", "edition": "Leonard J. Doyle translation, 1948 (Project Gutenberg; public domain in the USA)", "origin": "From the Rule itself, which is Benedict’s own work, though he reused a good deal of an older rule. We read it in later copies.", "place": "Chapter 4", "url": "https://www.gutenberg.org/files/50040/50040-h/50040-h.htm#chapter-4", "text": "And never to despair of God’s mercy.", "then": "This is the last of the 72 tools, placed after a long list of ways a person can fail. Benedict seems to expect that you would need it by then.", "ask": "What would change today if this were still true of you?", "themes": ["shame", "beginning", "hope", "habit"], "flags": []}, {"id": "BEN-GRUDGE", "voice": "benedict", "who": "Benedict", "work": "The Rule", "written": "about 530 to 550", "edition": "Leonard J. Doyle translation, 1948 (Project Gutenberg; public domain in the USA)", "origin": "From the Rule itself, which is Benedict’s own work, though he reused a good deal of an older rule. We read it in later copies.", "place": "Chapter 4", "url": "https://www.gutenberg.org/files/50040/50040-h/50040-h.htm#chapter-4", "text": "Not to nurse a grudge.", "then": "One of 72 short “tools” for daily use. Benedict does not say never to feel anger. He says not to feed it.", "ask": "What keeps feeding this one?", "themes": ["anger", "forgive", "conflict"], "flags": []}, {"id": "BEN-HOLY", "voice": "benedict", "who": "Benedict", "work": "The Rule", "written": "about 530 to 550", "edition": "Leonard J. Doyle translation, 1948 (Project Gutenberg; public domain in the USA)", "origin": "From the Rule itself, which is Benedict’s own work, though he reused a good deal of an older rule. We read it in later copies.", "place": "Chapter 4", "url": "https://www.gutenberg.org/files/50040/50040-h/50040-h.htm#chapter-4", "text": "Not to wish to be called holy before one is holy; but first to be holy, that one may be truly so called.", "then": "Another of the 72 tools. A monastery had a reputation, and so did the people in it. Benedict saw how easily the reputation could become the goal.", "ask": "Whose opinion of you is doing too much of the work?", "themes": ["pride", "work", "envy"], "flags": []}, {"id": "BEN-PRAYER", "voice": "benedict", "who": "Benedict", "work": "The Rule", "written": "about 530 to 550", "edition": "Leonard J. Doyle translation, 1948 (Project Gutenberg; public domain in the USA)", "origin": "From the Rule itself, which is Benedict’s own work, though he reused a good deal of an older rule. We read it in later copies.", "place": "Chapter 20", "url": "https://www.gutenberg.org/files/50040/50040-h/50040-h.htm#chapter-20", "text": "And let us be assured that it is not in saying a great deal that we shall be heard, but in purity of heart and in tears of compunction. Our prayer, therefore, ought to be short and pure, unless it happens to be prolonged by an inspiration of divine grace.", "then": "“Compunction” means being pricked by the truth about yourself. Monks sang psalms together many times a day. This short chapter is about something else, the wordless or private prayer in between.", "ask": "What is the one true sentence, if you only had one?", "themes": ["prayer", "doubt", "overload"], "flags": []}, {"id": "BEN-PHYSICIAN", "voice": "benedict", "who": "Benedict", "work": "The Rule", "written": "about 530 to 550", "edition": "Leonard J. Doyle translation, 1948 (Project Gutenberg; public domain in the USA)", "origin": "From the Rule itself, which is Benedict’s own work, though he reused a good deal of an older rule. We read it in later copies.", "place": "Chapter 27", "url": "https://www.gutenberg.org/files/50040/50040-h/50040-h.htm#chapter-27", "text": "Let him know that what he has undertaken is the care of weak souls and not a tyranny over strong ones", "then": "Benedict is warning the abbot about how to treat a monk who has been disciplined. He tells him to send wise older brothers to console the man quietly. The same Rule also allows harsh punishments, including beating.", "ask": "Who in your care is being managed when they need to be looked after?", "themes": ["leading", "parenting", "care", "judging", "work"], "flags": []}, {"id": "BEN-GOODWORD", "voice": "benedict", "who": "Benedict", "work": "The Rule", "written": "about 530 to 550", "edition": "Leonard J. Doyle translation, 1948 (Project Gutenberg; public domain in the USA)", "origin": "From the Rule itself, which is Benedict’s own work, though he reused a good deal of an older rule. We read it in later copies.", "place": "Chapter 31", "url": "https://www.gutenberg.org/files/50040/50040-h/50040-h.htm#chapter-31", "text": "Above all things let him have humility; and if he has nothing else to give let him give a good word in answer", "then": "This is about the cellarer, the monk in charge of food and supplies. People came to him all day wanting things, and often he had to say no.", "ask": "Who is getting a bare “no” from you that could have been a kind one?", "themes": ["work", "overload", "speech", "care", "conflict", "anger"], "flags": []}, {"id": "BEN-TOOLS", "voice": "benedict", "who": "Benedict", "work": "The Rule", "written": "about 530 to 550", "edition": "Leonard J. Doyle translation, 1948 (Project Gutenberg; public domain in the USA)", "origin": "From the Rule itself, which is Benedict’s own work, though he reused a good deal of an older rule. We read it in later copies.", "place": "Chapter 31", "url": "https://www.gutenberg.org/files/50040/50040-h/50040-h.htm#chapter-31", "text": "Let him regard all the utensils of the monastery and its whole property as if they were the sacred vessels of the altar.", "then": "Also about the cellarer. Benedict puts a cooking pot and an altar cup on the same footing, which would have sounded strange to people who thought of kitchen work as low work.", "ask": "Which ordinary thing in your day have you stopped seeing?", "themes": ["work", "ordinary", "gratitude", "money"], "flags": []}, {"id": "BEN-SICK", "voice": "benedict", "who": "Benedict", "work": "The Rule", "written": "about 530 to 550", "edition": "Leonard J. Doyle translation, 1948 (Project Gutenberg; public domain in the USA)", "origin": "From the Rule itself, which is Benedict’s own work, though he reused a good deal of an older rule. We read it in later copies.", "place": "Chapter 36", "url": "https://www.gutenberg.org/files/50040/50040-h/50040-h.htm#chapter-36", "text": "Before all things and above all things, care must be taken of the sick, so that they will be served as if they were Christ in person", "then": "Sick monks got their own room, an attendant, baths, and meat, which healthy monks went without. The strict life bent for them. Benedict also asks the sick to be patient with the people serving them.", "ask": "If you are the one who is unwell, what care have you been refusing? If you are the one caring, who is helping you?", "themes": ["care", "illness", "overload"], "flags": []}, {"id": "BEN-IDLE", "voice": "benedict", "who": "Benedict", "work": "The Rule", "written": "about 530 to 550", "edition": "Leonard J. Doyle translation, 1948 (Project Gutenberg; public domain in the USA)", "origin": "From the Rule itself, which is Benedict’s own work, though he reused a good deal of an older rule. We read it in later copies.", "place": "Chapter 48", "url": "https://www.gutenberg.org/files/50040/50040-h/50040-h.htm#chapter-48", "text": "Idleness is the enemy of the soul. Therefore the brethren should be occupied at certain times in manual labor, and again at fixed hours in sacred reading.", "then": "Benedict divides the day between prayer, work and reading. A few lines later he adds that everything should be done in moderation for the sake of the faint-hearted.", "ask": "What does your day have too much of, and what does it have no room for?", "themes": ["work", "ordinary", "overload"], "flags": ["rest"]}, {"id": "BEN-GUESTS", "voice": "benedict", "who": "Benedict", "work": "The Rule", "written": "about 530 to 550", "edition": "Leonard J. Doyle translation, 1948 (Project Gutenberg; public domain in the USA)", "origin": "From the Rule itself, which is Benedict’s own work, though he reused a good deal of an older rule. We read it in later copies.", "place": "Chapter 53", "url": "https://www.gutenberg.org/files/50040/50040-h/50040-h.htm#chapter-53", "text": "Let all guests who arrive be received like Christ, for He is going to say, “I came as a guest, and you received Me.”", "then": "Travel was dangerous, and a monastery might be the only safe door for miles. Benedict later says that the poor should get the greatest care, since the rich are welcomed out of fear anyway.", "ask": "Who has turned up in your life lately that you have been treating as an interruption?", "themes": ["hospitality", "lonely", "ordinary", "judging"], "flags": []}, {"id": "BEN-RUST", "voice": "benedict", "who": "Benedict", "work": "The Rule", "written": "about 530 to 550", "edition": "Leonard J. Doyle translation, 1948 (Project Gutenberg; public domain in the USA)", "origin": "From the Rule itself, which is Benedict’s own work, though he reused a good deal of an older rule. We read it in later copies.", "place": "Chapter 64", "url": "https://www.gutenberg.org/files/50040/50040-h/50040-h.htm#chapter-64", "text": "In administering correction he should act prudently and not go to excess, lest in seeking too eagerly to scrape off the rust he break the vessel.", "then": "Advice to a new abbot on correcting people. The next sentence tells him to keep his own frailty in view. This sits in the same Rule that allowed physical punishment for some.", "ask": "Is it the rust you are working on, or the vessel?", "themes": ["leading", "parenting", "marriage", "anger", "judging", "work"], "flags": []}, {"id": "BEN-BURDEN", "voice": "benedict", "who": "Benedict", "work": "The Rule", "written": "about 530 to 550", "edition": "Leonard J. Doyle translation, 1948 (Project Gutenberg; public domain in the USA)", "origin": "From the Rule itself, which is Benedict’s own work, though he reused a good deal of an older rule. We read it in later copies.", "place": "Chapter 68", "url": "https://www.gutenberg.org/files/50040/50040-h/50040-h.htm#chapter-68", "text": "But if he sees that the weight of the burden altogether exceeds the limit of his strength, let him submit the reasons for his inability to the one who is over him in a quiet way and at an opportune time", "then": "The chapter is titled “If a Brother Is Commanded to Do Impossible Things.” Benedict gives the monk the right to say it is too much. He then says that if the superior still insists, the monk should obey. That was a vow inside a monastery, and it is not a rule for your job or your home.", "ask": "Who needs to hear that this is too much, and when would they be able to hear it?", "themes": ["overload", "work", "conflict"], "flags": ["endure"]}, {"id": "BEN-BEGINNERS", "voice": "benedict", "who": "Benedict", "work": "The Rule", "written": "about 530 to 550", "edition": "Leonard J. Doyle translation, 1948 (Project Gutenberg; public domain in the USA)", "origin": "From the Rule itself, which is Benedict’s own work, though he reused a good deal of an older rule. We read it in later copies.", "place": "Chapter 73", "url": "https://www.gutenberg.org/files/50040/50040-h/50040-h.htm#chapter-73", "text": "Whoever you are, therefore, who are hastening to the heavenly homeland, fulfil with the help of Christ this minimum Rule which we have written for beginners", "then": "This is from the last chapter. After 72 chapters of detail, Benedict calls the whole thing a starting point and sends readers on to older teachers.", "ask": "What would you attempt if you were allowed to be a beginner at it?", "themes": ["beginning", "shame", "hope", "pride"], "flags": []}, {"id": "FRA-LEPERS", "voice": "francis", "who": "Francis", "edition": "Paschal Robinson translation, 1906 (public domain in the USA)", "work": "The Testament", "written": "1226, the year he died", "url": "https://sacred-texts.com/book/the-writings-of-st-francis-of-assisi/vi-testament-of-the-holy-father-st-francis", "origin": "Francis dictated this near the end of his life. Scholars accept it as his.", "place": "Opening lines", "text": "for when I was in sin it seemed to me very bitter to see lepers, and the Lord Himself led me amongst them and I showed mercy to them. And when I left them, that which had seemed to me bitter was changed for me into sweetness of body and soul.", "then": "When Francis looked back on how his new life began, this is the memory he chose. People with leprosy were made to live outside the town. He does not say he was brave. He says he was led there.", "ask": "What do you keep walking around, and what might it look like up close?", "themes": ["beginning", "fear", "judging", "care"], "flags": []}, {"id": "FRA-PEACE", "voice": "francis", "who": "Francis", "edition": "Paschal Robinson translation, 1906 (public domain in the USA)", "work": "The Testament", "written": "1226, the year he died", "url": "https://sacred-texts.com/book/the-writings-of-st-francis-of-assisi/vi-testament-of-the-holy-father-st-francis", "origin": "Francis dictated this near the end of his life. Scholars accept it as his.", "place": "On greeting people", "text": "The Lord revealed to me this salutation, that we should say: “The Lord give thee peace.”", "then": "Italian towns in his day fought each other and themselves. A greeting of peace from a barefoot stranger was unusual enough that people remembered it.", "ask": "What do people receive from you in the first ten seconds?", "themes": ["conflict", "speech", "ordinary", "anger"], "flags": []}, {"id": "FRA-ILL", "voice": "francis", "who": "Francis", "edition": "Paschal Robinson translation, 1906 (public domain in the USA)", "work": "Admonitions", "written": "before 1226", "url": "https://sacred-texts.com/book/the-writings-of-st-francis-of-assisi/i-words-of-admonition-of-our-holy-father-st-francis", "origin": "One of a set of short talks that friars wrote down. Scholars generally accept them as his, but we have them through his listeners.", "place": "Admonition 25", "text": "Blessed is that brother who would love his brother as much when he is ill and not able to assist him as he loves him when he is well and able to assist him.", "then": "The friars had no property, so a sick brother could give nothing back. Francis was often seriously ill himself.", "ask": "Who can do nothing for you right now?", "themes": ["care", "illness", "ordinary", "marriage"], "flags": []}, {"id": "FRA-BEHIND", "voice": "francis", "who": "Francis", "edition": "Paschal Robinson translation, 1906 (public domain in the USA)", "work": "Admonitions", "written": "before 1226", "url": "https://sacred-texts.com/book/the-writings-of-st-francis-of-assisi/i-words-of-admonition-of-our-holy-father-st-francis", "origin": "One of a set of short talks that friars wrote down. Scholars generally accept them as his, but we have them through his listeners.", "place": "Admonition 25", "text": "and who would not say anything about him Behind his back that he could not with charity say in his presence.", "then": "This finishes a saying about real love between brothers. They travelled in small groups, and talk about whoever was absent travelled with them.", "ask": "What have you said about someone that you would not say to them?", "themes": ["speech", "conflict", "work", "judging"], "flags": []}, {"id": "FRA-CONTENT", "voice": "francis", "who": "Francis", "edition": "Paschal Robinson translation, 1906 (public domain in the USA)", "work": "Admonitions", "written": "before 1226", "url": "https://sacred-texts.com/book/the-writings-of-st-francis-of-assisi/i-words-of-admonition-of-our-holy-father-st-francis", "origin": "One of a set of short talks that friars wrote down. Scholars generally accept them as his, but we have them through his listeners.", "place": "Admonition 13", "text": "How much interior patience and humility a servant of God may have cannot be known so long as he is contented. But when the time comes that those who ought to please him go against him, as much patience and humility as he then shows, so much has he and no more.", "then": "“Interior” means inside, where nobody sees. Francis was watching his own movement grow and argue, and he had seen what disagreement brings out in people.", "ask": "What did this week show you about yourself that a good week would have hidden?", "themes": ["anger", "conflict", "leading", "work", "pride"], "flags": ["endure"]}, {"id": "FRA-SOMUCH", "voice": "francis", "who": "Francis", "edition": "Paschal Robinson translation, 1906 (public domain in the USA)", "work": "Admonitions", "written": "before 1226", "url": "https://sacred-texts.com/book/the-writings-of-st-francis-of-assisi/i-words-of-admonition-of-our-holy-father-st-francis", "origin": "One of a set of short talks that friars wrote down. Scholars generally accept them as his, but we have them through his listeners.", "place": "Admonition 20", "text": "for what a man is in the sight of God, so much he is, and no more.", "then": "Francis was already famous and was treated as a saint while he was alive. This is his answer to praise, and also to contempt.", "ask": "Which would be harder to set down today, the praise or the criticism?", "themes": ["pride", "shame", "envy", "work"], "flags": []}, {"id": "FRA-BORNE", "voice": "francis", "who": "Francis", "edition": "Paschal Robinson translation, 1906 (public domain in the USA)", "work": "Admonitions", "written": "before 1226", "url": "https://sacred-texts.com/book/the-writings-of-st-francis-of-assisi/i-words-of-admonition-of-our-holy-father-st-francis", "origin": "One of a set of short talks that friars wrote down. Scholars generally accept them as his, but we have them through his listeners.", "place": "Admonition 18", "text": "Blessed is the man who bears with his neighbor according to the frailty of his nature as much as he would wish to be borne with by him if he should be in a like case.", "then": "A short saying on “compassion toward one’s neighbor.” Francis measures patience by how much of it you would need yourself.", "ask": "What would you want someone to remember about you on your worst day?", "themes": ["judging", "forgive", "marriage", "anger"], "flags": ["endure"]}, {"id": "FRA-MOREMERCY", "voice": "francis", "who": "Francis", "edition": "Paschal Robinson translation, 1906 (public domain in the USA)", "work": "Letter to a Certain Minister", "written": "about 1223", "url": "https://sacred-texts.com/book/the-writings-of-st-francis-of-assisi/iii-to-a-certain-minister", "origin": "A letter by Francis, known from early manuscript copies. We do not know who received it.", "place": "Middle of the letter", "text": "there be no brother in the world who has sinned, how great soever his sin may be, who after he has seen thy face shall ever go away without thy mercy, if he seek mercy", "then": "A “minister” here is the friar in charge of a region. This one seems to have wanted to escape to a hermitage, away from difficult brothers. Francis tells him that the difficult brothers are the hermitage.", "ask": "Is there someone who has already asked you for mercy and is still waiting?", "themes": ["forgive", "leading", "judging", "conflict", "parenting"], "flags": ["endure", "contact"]}, {"id": "FRA-LEO", "voice": "francis", "who": "Francis", "edition": "Paschal Robinson translation, 1906 (public domain in the USA)", "work": "Letter to Brother Leo", "written": "before 1226", "url": "https://sacred-texts.com/book/the-writings-of-st-francis-of-assisi/vi-to-brother-leo", "origin": "One of only two known texts in Francis’s own handwriting. The original is kept at Spoleto, in Italy.", "place": "Closing lines", "text": "In whatever way it seemeth best to thee to please the Lord God and to follow His footsteps and poverty, so do with the blessing of the Lord God", "then": "Leo was a close friend who kept worrying about whether he was doing it right. Francis stops giving instructions and trusts him to decide. Then he adds that if Leo still wants to come, he should come.", "ask": "What would you do if someone you respect had already said, “I trust you”?", "themes": ["decision", "fear", "doubt", "lonely"], "flags": []}, {"id": "FRA-SUN", "voice": "francis", "who": "Francis", "edition": "Paschal Robinson translation, 1906 (public domain in the USA)", "work": "Canticle of the Sun", "written": "about 1225", "url": "https://sacred-texts.com/book/the-writings-of-st-francis-of-assisi/canticle-of-the-sun", "origin": "Accepted as Francis’s own. He made it in the Italian of his region, not in Latin.", "place": "Second verse", "text": "Praise be to Thee, my Lord, with all Thy creatures, Especially to my worshipful brother sun, The which lights up the day", "then": "Francis was ill and staying in a small hut when he made this song, and early accounts say his eyes could not bear light.", "ask": "What did the light fall on this morning?", "themes": ["gratitude", "ordinary", "illness", "hope"], "flags": []}, {"id": "FRA-GENTLE", "voice": "francis", "who": "Francis", "edition": "Paschal Robinson translation, 1906 (public domain in the USA)", "work": "The Rule of 1223", "written": "1223", "url": "https://sacred-texts.com/book/the-writings-of-st-francis-of-assisi/second-rule-of-the-friars-minor", "origin": "The official Rule of the Franciscan friars. Francis wrote it with help, and the pope approved it.", "place": "Chapter 3", "text": "when they go through the world they be not litigious nor contend in words, nor judge others; but that they be gentle, peaceful, and modest, meek and humble, speaking honestly to all as is fitting.", "then": "“Litigious” means quick to argue or sue. The friars lived on the road, so this is a rule for travelling among people who had not asked for them.", "ask": "Which argument could you put down without giving up the truth?", "themes": ["conflict", "speech", "anger", "judging"], "flags": []}, {"id": "FRA-FINE", "voice": "francis", "who": "Francis", "edition": "Paschal Robinson translation, 1906 (public domain in the USA)", "work": "The Rule of 1223", "written": "1223", "url": "https://sacred-texts.com/book/the-writings-of-st-francis-of-assisi/second-rule-of-the-friars-minor", "origin": "The official Rule of the Franciscan friars. Francis wrote it with help, and the pope approved it.", "place": "Chapter 2", "text": "I admonish and exhort them not to despise or judge men whom they see clothed in fine and showy garments using dainty meats and drinks, but rather let each one judge and despise himself.", "then": "The friars wore patched clothes, and Francis could see that poverty might become its own kind of showing off. “Despise himself” is the harsh language of his time about pride. It is history here, and nobody should take it as advice.", "ask": "What are you quietly proud of not having?", "themes": ["judging", "money", "pride", "envy"], "flags": ["selfhate"]}, {"id": "AUG-RESTLESS", "voice": "augustine", "who": "Augustine", "work": "Confessions", "written": "about 397 to 401", "edition": "J. G. Pilkington translation, Nicene and Post-Nicene Fathers, 1886 (public domain)", "origin": "Written by Augustine himself, looking back on events more than ten years earlier.", "place": "Book 1, chapter 1", "url": "https://ccel.org/ccel/schaff/npnf101/npnf101.vi.I_1.I.html", "text": "for Thou hast formed us for Thyself, and our hearts are restless till they find rest in Thee.", "then": "This is from the first paragraph of the book. Augustine had tried a career, a sect, a long relationship and ambition. He writes the whole book as a prayer, and we overhear it.", "ask": "What have you been asking to give you rest that was never able to?", "themes": ["restless", "beginning", "prayer", "doubt"], "flags": []}, {"id": "AUG-FRIEND", "voice": "augustine", "who": "Augustine", "work": "Confessions", "written": "about 397 to 401", "edition": "J. G. Pilkington translation, Nicene and Post-Nicene Fathers, 1886 (public domain)", "origin": "Written by Augustine himself, looking back on events more than ten years earlier.", "place": "Book 4, chapter 4", "url": "https://ccel.org/ccel/schaff/npnf101/npnf101.vi.IV.IV.html", "text": "At this sorrow my heart was utterly darkened", "then": "A close friend of his youth had died of a fever. Augustine says everywhere they had been together became painful, because his friend was not there. He does not hurry past it, even writing some twenty years later.", "ask": "What do you miss that nobody has asked you about?", "themes": ["grief", "lonely"], "flags": ["heavy"]}, {"id": "AUG-CHAIN", "voice": "augustine", "who": "Augustine", "work": "Confessions", "written": "about 397 to 401", "edition": "J. G. Pilkington translation, Nicene and Post-Nicene Fathers, 1886 (public domain)", "origin": "Written by Augustine himself, looking back on events more than ten years earlier.", "place": "Book 8, chapter 5", "url": "https://ccel.org/ccel/schaff/npnf101/npnf101.vi.VIII.V.html", "text": "Because of a perverse will was lust made; and lust indulged in became custom; and custom not resisted became necessity.", "then": "“Custom” here means habit. Augustine is describing the months before he changed his life, when he already knew what he wanted and still could not do it. He calls the links a chain.", "ask": "Which link is the smallest?", "themes": ["habit", "beginning"], "flags": []}, {"id": "AUG-NOTYET", "voice": "augustine", "who": "Augustine", "work": "Confessions", "written": "about 397 to 401", "edition": "J. G. Pilkington translation, Nicene and Post-Nicene Fathers, 1886 (public domain)", "origin": "Written by Augustine himself, looking back on events more than ten years earlier.", "place": "Book 8, chapter 7", "url": "https://ccel.org/ccel/schaff/npnf101/npnf101.vi.VIII.VII.html", "text": "Grant me chastity and continency, but not yet.", "then": "“Continency” means self-control. Augustine is quoting a prayer from his own youth, and he knows it is embarrassing. He was afraid that he might be heard too soon.", "ask": "What are you asking for with a “not yet” attached?", "themes": ["habit", "beginning", "decision"], "flags": []}, {"id": "AUG-WILL", "voice": "augustine", "who": "Augustine", "work": "Confessions", "written": "about 397 to 401", "edition": "J. G. Pilkington translation, Nicene and Post-Nicene Fathers, 1886 (public domain)", "origin": "Written by Augustine himself, looking back on events more than ten years earlier.", "place": "Book 8, chapter 9", "url": "https://ccel.org/ccel/schaff/npnf101/npnf101.vi.VIII.IX.html", "text": "The mind commands the body, and it obeys forthwith; the mind commands itself, and is resisted.", "then": "Augustine finds it strange that he can lift his hand by deciding to, yet cannot make himself want what he wants to want. He concludes that part of him has not agreed yet.", "ask": "Which part of you has not agreed, and what is it protecting?", "themes": ["habit", "decision", "doubt", "restless"], "flags": []}, {"id": "AUG-LATE", "voice": "augustine", "who": "Augustine", "work": "Confessions", "written": "about 397 to 401", "edition": "J. G. Pilkington translation, Nicene and Post-Nicene Fathers, 1886 (public domain)", "origin": "Written by Augustine himself, looking back on events more than ten years earlier.", "place": "Book 10, chapter 27", "url": "https://ccel.org/ccel/schaff/npnf101/npnf101.vi.X.XXVII.html", "text": "Too late did I love Thee, O Fairness, so ancient, and yet so new! Too late did I love Thee! For behold, Thou wert within, and I without, and there did I seek Thee", "then": "“Fairness” is an old word for beauty. By now he is a bishop in his forties. He is sorry for the lost years, and in the same breath he is glad.", "ask": "What feels too late, and who told you so?", "themes": ["shame", "hope", "beginning", "restless"], "flags": []}, {"id": "AUG-TEARS", "voice": "augustine", "who": "Augustine", "work": "Confessions", "written": "about 397 to 401", "edition": "J. G. Pilkington translation, Nicene and Post-Nicene Fathers, 1886 (public domain)", "origin": "Written by Augustine himself, looking back on events more than ten years earlier.", "place": "Book 3, chapter 12", "url": "https://ccel.org/ccel/schaff/npnf101/npnf101.vi.III.XII.html", "text": "Go thy way, and God bless thee, for it is not possible that the son of these tears should perish.", "then": "A bishop said this to Augustine’s mother, Monica. She had begged him to argue her son out of his beliefs. He refused, told her to let him alone and pray, and lost patience when she kept asking. It is a comfort he gave her. It is not a promise about every child.", "ask": "What would it mean to stop arguing with them and still not let go?", "themes": ["wayward", "parenting", "doubt"], "flags": []}, {"id": "AUG-WEIGHT", "voice": "augustine", "who": "Augustine", "work": "Confessions", "written": "about 397 to 401", "edition": "J. G. Pilkington translation, Nicene and Post-Nicene Fathers, 1886 (public domain)", "origin": "Written by Augustine himself, looking back on events more than ten years earlier.", "place": "Book 13, chapter 9", "url": "https://ccel.org/ccel/schaff/npnf101/npnf101.vi.XIII.IX.html", "text": "My weight is my love; by it am I borne whithersoever I am borne.", "then": "People then thought that everything had a natural place it was drawn to, stones downward and fire upward. Augustine says that for a person the pull is what they love.", "ask": "If you stopped steering, where would you drift?", "themes": ["restless", "decision", "ordinary"], "flags": []}, {"id": "AUG-LOVEDO", "voice": "augustine", "who": "Augustine", "work": "Homilies on the First Letter of John", "written": "about 407", "edition": "H. Browne translation, Nicene and Post-Nicene Fathers, 1888 (public domain)", "origin": "A sermon, taken down as he preached it in Hippo, North Africa.", "place": "Homily 7, section 8", "url": "https://ccel.org/ccel/schaff/npnf107/npnf107.iv.x.html", "text": "Love, and do what thou wilt: whether thou hold thy peace, through love hold thy peace; whether thou cry out, through love cry out; whether thou correct, through love correct; whether thou spare, through love do thou spare", "then": "This is often quoted as “love, and do what you like.” In the sermon he is defending correcting people, and he had the use of force against a rival Christian group, the Donatists, in mind. The words are gentler than the argument around them.", "ask": "If love is really the root here, what does it ask you to say, or not say?", "themes": ["speech", "decision", "conflict", "parenting"], "flags": ["contact"]}];
+const FURTHER=[{"title": "The Life of Benedict (Dialogues, Book 2)", "by": "Pope Gregory the Great, about 593", "about": "Almost everything we know about Benedict’s life comes from this one book. It was written decades after he died, and it is mostly miracle stories.", "url": "https://tertullian.org/fathers/gregory_00_dialogues_intro.htm", "link": "Read about the book"}, {"title": "“Lord, make me an instrument of your peace”", "by": "Not by Francis", "about": "The famous Peace Prayer first appeared without an author in a French magazine in 1912, nearly 700 years after Francis died.", "url": "https://franciscan-archive.org/franciscana/peace.html", "link": "Read how it was traced"}, {"title": "“Preach the gospel at all times. Use words if necessary.”", "by": "Not found in anything by Francis", "about": "It is not in his writings or the early lives of him. His earlier Rule does tell the brothers to preach by their deeds.", "url": "https://www.franciscanmedia.org/ask-a-franciscan/origin-of-saint-francis-peace-prayer", "link": "Read the explanation"}];
+const byId=new Map(LIBRARY.map(p=>[p.id,p]));
+const $=id=>document.getElementById(id);
+const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n};
+// ---- Original illustrations, drawn in code. Each voice has a place or object and not an invented face.
+const ART=(()=>{
+const stars=(n,w,h,s)=>{let o='';for(let i=0;i<n;i++){const x=(i*s*37.7)%w,y=(i*i*13.3+i*29)%h;o+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${(i%3)*.35+.6}" fill="#f4e6c8" opacity="${.35+(i%4)*.15}"/>`;}return o;};
+return{
+scene:`<svg viewBox="0 0 1200 620" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1729"/><stop offset=".72" stop-color="#22355a"/><stop offset="1" stop-color="#4a4a66"/></linearGradient><radialGradient id="glow"><stop offset="0" stop-color="#f2b85c" stop-opacity=".5"/><stop offset="1" stop-color="#f2b85c" stop-opacity="0"/></radialGradient></defs><rect width="1200" height="620" fill="url(#sky)"/>${stars(60,1200,330,3)}
+<path d="M0 470c150-50 260-60 420-30s300 10 430-40 230-50 350-20v240H0z" fill="#1b2a48"/><path d="M0 530c200-50 380-30 560-20s400-60 640-20v130H0z" fill="#7a4a3a"/><path d="M0 575c260-40 480 0 700-10s340-30 500-10v65H0z" fill="#a8674a"/>
+<circle cx="880" cy="452" r="120" fill="url(#glow)"/><path d="M790 505v-66l44-30 44 30v-50l24-34 24 34v116z" fill="#0d1729"/><path d="M824 505v-26a10 10 0 0 1 20 0v26z" fill="#f2b85c"/><path d="M896 420a6 6 0 0 1 12 0v12h-12z" fill="#f2b85c"/>
+<path d="M834 505c-10 22-150 20-200 38s120 26 40 44-220 10-260 33" fill="none" stroke="#edd3a4" stroke-width="7" stroke-linecap="round"/><path d="M834 506c-6 14-60 18-110 24" fill="none" stroke="#f2b85c" stroke-width="3" opacity=".7"/></svg>`,
+benedict:`<svg viewBox="0 0 250 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="250" height="200" fill="#c9a67c"/><path d="M0 0h250v200H0z" fill="#b98d62"/><g stroke="#a87b52" stroke-width="2"><path d="M0 40h250M0 80h250M0 120h250M0 160h250M40 0v40M120 0v40M200 0v40M10 40v40M215 40v40M35 80v40M222 80v40M15 120v40M210 120v40M40 160v40M205 160v40"/></g><path d="M78 200V92a47 47 0 0 1 94 0v108z" fill="#5c3222"/><path d="M88 200V94a37 37 0 0 1 74 0v106z" fill="#f2b85c"/><path d="M125 57a37 37 0 0 1 37 37v106h-37z" fill="#7f3a25"/><path d="M125 57v143" stroke="#5c3222" stroke-width="3"/><circle cx="134" cy="134" r="3.500" fill="#f2b85c"/><path d="M88 200h74l26 0-30-22H88z" fill="#f6cf88" opacity=".55"/><path d="M196 62v14" stroke="#3b2a22" stroke-width="3"/><path d="M186 92c0-10 4-17 10-17s10 7 10 17z" fill="#3d4a5f"/><circle cx="196" cy="95" r="3" fill="#2a3446"/></svg>`,
+francis:`<svg viewBox="0 0 250 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="250" height="200" fill="#f0cf95"/><circle cx="125" cy="92" r="36" fill="#d9713f"/><path d="M0 112c50-22 90-20 130-8s80-6 120-14v110H0z" fill="#b8683f"/><path d="M0 142c70-18 130-4 250-10v68H0z" fill="#8d4a30"/><path d="M126 106c14 8-22 14-14 24s62 10 44 26-80 14-66 44h64c-14-24 60-26 62-48s-60-22-60-32 0-12-18-14z" fill="#f3dcb2"/><path d="M58 62c8-8 14-6 18 0 4-7 11-9 19-2-9 0-14 4-18 10-5-6-11-9-19-8z" fill="#3b2a26"/><path d="M172 40c5-5 9-4 12 0 3-5 7-6 12-1-6 0-9 2-12 6-3-4-7-6-12-5z" fill="#3b2a26"/></svg>`,
+historian:`<svg viewBox="0 0 250 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="250" height="200" fill="#26375a"/><path d="M125 40l86 122H39z" fill="#f2b85c" opacity=".2"/><path d="M0 156h250v44H0z" fill="#7f3a25"/><path d="M46 156c26-12 54-11 79 2 25-13 53-14 79-2v-52c-26-11-54-10-79 3-25-13-53-14-79-3z" fill="#f5ead3"/><path d="M125 107v51" stroke="#c9b58f" stroke-width="2"/><g stroke="#b7a37d" stroke-width="2.500" stroke-linecap="round"><path d="M60 114c18-5 36-4 52 2M60 125c18-5 36-4 52 2M60 136c12-3 24-4 36-1M139 116c17-6 35-7 52-2M139 127c17-6 35-7 52-2"/></g><circle cx="168" cy="118" r="24" fill="#cfe0e6" opacity=".55" stroke="#f2b85c" stroke-width="5"/><path d="M186 136l24 26" stroke="#f2b85c" stroke-width="8" stroke-linecap="round"/><path d="M125 0v22" stroke="#0d1729" stroke-width="3"/><path d="M104 44c0-13 9-22 21-22s21 9 21 22z" fill="#9c4a31"/><path d="M116 44a9 7 0 0 0 18 0z" fill="#ffe0a3"/></svg>`
+};})();
+
+document.querySelectorAll('[data-scene]').forEach((n,i)=>{n.innerHTML=ART.scene.replace(/\b(sky|glow)\b(?=[")])/g,'$1'+i);});
+document.querySelector('.loginart svg').setAttribute('preserveAspectRatio','xMaxYMax slice');
+{const home=document.querySelector('.night svg'),phone=matchMedia('(max-width:700px)').matches;home.querySelectorAll('circle[fill="#f4e6c8"]').forEach(c=>{if(phone||+c.getAttribute('cx')<660)c.remove();});if(phone){home.setAttribute('viewBox','0 0 930 620');home.setAttribute('preserveAspectRatio','xMaxYMax slice');}}
+const VOICES={
+benedict:{name:'Benedict',short:'Running a house full of people, day after day',task:'voice_benedict',ai:'AI interpretation',intro:'Benedict (about 480 to 547) wrote a guide for monks sharing one house in Italy. Ask him about work, tempers, tiredness, being in charge, or beginning again.',starters:['I’m in charge of people and I’m tired of being the one who says no.','How do you pray when you have nothing to say?','What do you do with someone who keeps complaining?'],think:['Finishing a chore first…','Checking who is at the gate…','Choosing fewer words…']},
+francis:{name:'Francis',short:'Giving things up, getting close, travelling light',task:'voice_francis',ai:'AI interpretation',intro:'Francis of Assisi (about 1181 to 1226) gave up his family’s money and lived on the road with the poor. Ask him about fear, possessions, difficult people, or joy when things are hard.',starters:['There’s someone I keep avoiding.','Why give everything away? Wasn’t that reckless?','How were you joyful when you were so ill?'],think:['Shaking the dust off…','Looking for a dry place to sit…','Listening a little longer…']},
+historian:{name:'The Historian',short:'Context, disputes and the hard parts',task:'voice_historian',ai:'AI, speaking from the present day',intro:'The Historian is not a historical person. Ask how we know something, what scholars dispute, or about the parts of the story that are hard to like.',starters:['Did Francis write “make me an instrument of your peace”?','Is Benedict a Church Father?','How much of Benedict’s life story is legend?'],think:['Checking who wrote it down…','Comparing the dates…','Reading the footnotes…']}
+};
+const KIND_NAMES={benedict:'Benedict (AI)',francis:'Francis (AI)',historian:'The Historian (AI)',word:'A word'};
+function giveFile(text,name){const file=new File([text],name,{type:'text/plain'});if(matchMedia('(pointer:coarse)').matches&&navigator.canShare?.({files:[file]})){navigator.share({files:[file]}).catch(()=>{});return'shared';}const a=document.createElement('a');a.href=URL.createObjectURL(file);a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),60000);return'saved';}
+async function callWorker(payload){
+  const post=async force=>fetch(WORKER_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...payload,idToken:await accountSync.token(force)})});
+  // An expired sign-in is renewed once.
+  const send=async()=>{const r=await post(false);return r.status===401?post(true):r;};
+  try{return await send();}catch{await new Promise(r=>setTimeout(r,1200));try{return await send();}catch{throw Error('The connection dropped before an answer came back.');}}
+}
+function sendableHistory(list){return list.slice(-16).map(t=>({role:t.role,content:String(t.content||'').slice(0,2600)}));}
+function safeLoad(key){try{const x=JSON.parse(localStorage.getItem(key)||'[]');return Array.isArray(x)?x:[]}catch{return []}}
+const onPhone=()=>window.matchMedia('(max-width:700px)').matches;
+function sendOnReturn(input,send){input.addEventListener('keydown',e=>{if(e.key!=='Enter'||e.shiftKey||e.isComposing||e.keyCode===229)return;e.preventDefault();if(!e.repeat)send();});}
+const localDay=(d=new Date())=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const makeId=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,8);
+// ---- Passages on screen
+const outside=(url,text)=>{const a=el('a','',text);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a;};
+const open1=t=>(/^[a-z]/.test(t)?'…':'')+t+(/[.!?”]$/.test(t)?'':'…');
+const citeText=p=>p.who+', '+p.work+', '+p.place.charAt(0).toLowerCase()+p.place.slice(1);
+function passageCard(p,opts={}){
+  const c=el('article','passage');c.append(el('p','layer','What a source says'),el('blockquote','',open1(p.text)));
+  const cite=el('p','cite',citeText(p)+' ('+p.written+'). ');cite.append(outside(p.url,'Read it in place'));c.append(cite);
+  const d=el('details');d.append(el('summary','','What it meant then, and how we have it'),el('p','',p.then),el('p','',p.origin),el('p','','Translation: '+p.edition+'.'));if(opts.open)d.open=true;c.append(d);
+  return c;
+}
+function toJournal(p,question){const entry={id:makeId(),title:citeText(p),date:localDay(),body:'“'+open1(p.text)+'”\n'+citeText(p)+'\n'+p.url+'\n\n'+(question?question+'\n\n':''),updated:Date.now()};if(!writeJournal([entry,...journalEntries()]))return;openEntry(entry.id);go('journal');jBody.focus();jBody.setSelectionRange(jBody.value.length,jBody.value.length);}
+function wordCard(w){
+  const p=byId.get(w.id);if(!p)return el('p','small','This passage is no longer in the library.');
+  const c=el('article','word'),top=el('div','said1');top.append(el('p','layer','What a source says'),el('blockquote','',open1(p.text)));const cite=el('p','cite',citeText(p)+' ('+p.written+'). ');cite.append(outside(p.url,'Read it in place'));top.append(cite);
+  const rest=el('div','rest'),a=el('section'),b=el('section');a.append(el('p','layer','What it meant then'),el('p','',p.then),el('p','small',p.origin));
+  b.append(el('p','layer',w.questionBy==='ai'?'A question to sit with, written by the AI':'A question to sit with'),el('p','sit',w.question));
+  const row=el('div','row'),j=el('button','btn quiet','Write about this');j.type='button';j.onclick=()=>toJournal(p,w.question);row.append(j);b.append(row);rest.append(a,b);c.append(top,rest);return c;
+}
+function normalizeAssistantText(value){return String(value??'').replace(/\\r\\n/g,'\n').replace(/\\n/g,'\n').replace(/\\r/g,'\n').replace(/\\t/g,'  ').replace(/\r\n?/g,'\n').trim();}
+function appendInlineFormatted(parent,line){
+  const re=/(\*\*([^*]+)\*\*|__([^_]+)__|\*([^*]+)\*|_([^_]+)_|`([^`]+)`)/g;
+  let at=0,m;
+  while((m=re.exec(line))){if(m.index>at)parent.append(document.createTextNode(line.slice(at,m.index)));let node;if(m[2]||m[3]){node=document.createElement('strong');node.textContent=m[2]||m[3];}else if(m[4]||m[5]){node=document.createElement('em');node.textContent=m[4]||m[5];}else{node=document.createElement('code');node.textContent=m[6];}parent.append(node);at=re.lastIndex;}
+  if(at<line.length)parent.append(document.createTextNode(line.slice(at)));
+}
+function appendFormattedText(parent,value){
+  const text=normalizeAssistantText(value);const lines=text.split('\n');let paragraph=[];let list=null;let listType='';
+  const flushParagraph=()=>{if(!paragraph.length)return;const p=document.createElement('p');paragraph.forEach((line,i)=>{if(i)p.append(document.createTextNode(' '));appendInlineFormatted(p,line);});parent.append(p);paragraph=[];};
+  const flushList=()=>{if(!list)return;parent.append(list);list=null;listType='';};
+  for(const raw of lines){const line=raw.trim();if(!line){flushParagraph();flushList();continue;}
+    const bullet=line.match(/^[-*•]\s+(.+)$/);const numbered=line.match(/^\d+[.)]\s+(.+)$/);const heading=line.match(/^#{1,4}\s+(.+)$/);
+    if(bullet||numbered){flushParagraph();const type=bullet?'ul':'ol';if(!list||listType!==type){flushList();list=document.createElement(type);listType=type;}const li=document.createElement('li');appendInlineFormatted(li,(bullet||numbered)[1]);list.append(li);continue;}
+    flushList();if(heading){flushParagraph();const h=document.createElement('h4');appendInlineFormatted(h,heading[1]);parent.append(h);continue;}paragraph.push(line);
+  }
+  flushParagraph();flushList();
+}
+const CHATS_KEY='rule-road-chats-v1';
+const currentChat={},chatUI={};
+const allChats=()=>safeLoad(CHATS_KEY).filter(c=>c&&c.id&&c.kind&&Array.isArray(c.turns));
+function writeChats(list){try{localStorage.setItem(CHATS_KEY,JSON.stringify(list));return true;}catch{return false;}}
+function chatTitle(list){const first=String(list.find(t=>t.role==='user')?.content||'Conversation').replace(/\s+/g,' ').trim();return first.length>70?first.slice(0,67)+'…':first;}
+function saveChat(kind,list,extra={}){
+  const id=currentChat[kind];const others=allChats().filter(c=>c.id!==id);
+  if(!list.length){if(id){writeChats(others);currentChat[kind]=null;}renderSaved(kind);return true;}
+  if(!id)currentChat[kind]=makeId();
+  const ok=writeChats([{id:currentChat[kind],kind,title:chatTitle(list),updated:Date.now(),turns:list,...extra},...others]);
+  renderSaved(kind);return ok;
+}
+const SAVE_FAILED='This browser could not save the conversation. Its storage may be full or turned off. Deleting old conversations can free up space.';
+const shortDate=t=>new Date(t).toLocaleDateString(undefined,{month:'short',day:'numeric',year:'numeric'});
+function renderSaved(kind){
+  const box=$(kind==='word'?'wordSaved':'talkSaved');if(kind!=='word'&&kind!==voice)return;box.replaceChildren();
+  const list=allChats().filter(c=>c.kind===kind).sort((a,b)=>b.updated-a.updated);
+  if(!list.length){box.append(el('p','small',kind==='word'?'None yet. Each one is saved here, locked, when it arrives.':'None yet. Conversations save by themselves.'));return;}
+  list.forEach(c=>{const row=el('div','saved'),open=el('button',c.id===currentChat[kind]?'cur':'',c.title);open.type='button';open.append(el('span','',shortDate(c.updated)+(c.id===currentChat[kind]?' · open now':'')));open.onclick=()=>{openChat(kind,c.id);if(kind==='word')$('wordOut').scrollIntoView({block:'start'});else if(onPhone())$('talkIntro').scrollIntoView({block:'start'});};const del=el('button','del','Delete');del.type='button';del.setAttribute('aria-label','Delete: '+c.title);del.onclick=()=>{if(chatUI[kind].busy()||!confirm('Delete this? It cannot be undone.'))return;writeChats(allChats().filter(x=>x.id!==c.id));if(currentChat[kind]===c.id)startFresh(kind);else renderSaved(kind);};row.append(open,del);box.append(row);});
+}
+function openChat(kind,id){if(chatUI[kind].busy())return;const c=allChats().find(x=>x.id===id);if(!c)return;currentChat[kind]=id;chatUI[kind].show(c);renderSaved(kind);}
+function startFresh(kind){if(chatUI[kind].busy())return;currentChat[kind]=null;chatUI[kind].show({turns:[]});renderSaved(kind);}
+const plainBubble=text=>{const b=el('div','said ai plain');b.setAttribute('role','alert');b.append(el('p','layer','A plain word'));const w=el('div','words');appendFormattedText(w,text);b.append(w);return b;};
+function bubble(kind,t){
+  if(t.role==='user')return el('div','said you',t.content);
+  if(t.speaker==='A plain word')return plainBubble(t.content);
+  const v=VOICES[kind],b=el('div','said ai'),who=el('div','who'),face=el('span','face');face.innerHTML=ART[t.speaker?'historian':kind];who.append(face);const label=el('span');label.append(el('b','',t.speaker||v.name),document.createElement('br'),document.createTextNode(t.speaker?'AI, stepping in because this needs a present-day voice':v.ai));who.append(label);b.append(who);
+  const w=el('div','words');appendFormattedText(w,t.content);b.append(w);
+  const sources=(t.sources||[]).map(id=>byId.get(id)).filter(Boolean);
+  if(sources.length)sources.forEach(p=>b.append(passageCard(p)));else b.append(el('p','ground','From the AI’s general knowledge. No checked passage was used.'));
+  return b;
+}
+// ---- Talk
+let voice='benedict';const talkTurns={benedict:[],francis:[],historian:[]},talkBusy={},drafts={};
+const chatBox=$('chat'),talkAsk=$('talkAsk');
+function drawTalk(){
+  const v=VOICES[voice],list=talkTurns[voice];document.querySelectorAll('#pick button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.v===voice)));
+  $('talkIntro').replaceChildren();chatBox.replaceChildren();$('talkGo').disabled=!!talkBusy[voice];$('talkLabel').textContent=list.length?'Your reply':'Your message';$('savedHead').textContent='Saved with '+v.name.replace('The H','the H');
+  if(!list.length){$('talkIntro').append(el('p','',v.intro));const s=el('div','starters');v.starters.forEach(q=>{const b=el('button','',q);b.type='button';b.onclick=()=>{talkAsk.value=q;sendTalk();};s.append(b);});$('talkIntro').append(s);}
+  list.forEach(t=>chatBox.append(bubble(voice,t)));if(talkBusy[voice])chatBox.append(waiting(v));renderSaved(voice);
+}
+let thinkTimer=null;
+function waiting(v){const b=el('div','said ai thinking'),w=el('div','words',v.think[0]);let i=0;clearInterval(thinkTimer);thinkTimer=setInterval(()=>{if(!w.isConnected)return clearInterval(thinkTimer);w.textContent=v.think[++i%v.think.length];},2600);b.append(w);return b;}
+function pickVoice(k){drafts[voice]=talkAsk.value;voice=k;talkAsk.value=drafts[k]||'';setStatus('talkStatus','');drawTalk();}
+const setStatus=(id,text,bad=false)=>{const n=$(id);n.textContent=text;n.className='status'+(bad?' error':'');};
+async function sendTalk(){
+  const kind=voice,q=talkAsk.value.trim(),list=talkTurns[kind];if(talkBusy[kind])return;if(!q){setStatus('talkStatus','Write something first.');talkAsk.focus();return;}
+  talkBusy[kind]=true;setStatus('talkStatus','');talkAsk.value='';const history=sendableHistory(list);list.push({role:'user',content:q});drawTalk();if(onPhone())talkAsk.blur();chatBox.lastElementChild?.scrollIntoView({block:'center'});
+  try{
+    const r=await callWorker({task:VOICES[kind].task,problem:q,history}),d=await r.json();if(!r.ok)throw Error(d.error||'The AI could not answer.');
+    list.push({role:'assistant',content:d.answer,sources:d.sources||[],...(d.speaker?{speaker:d.speaker}:{})});talkBusy[kind]=false;
+    if(!saveChat(kind,list))setStatus('talkStatus',SAVE_FAILED,true);
+  }catch(e){talkBusy[kind]=false;list.pop();if(voice===kind)talkAsk.value=q;else drafts[kind]=q;setStatus('talkStatus',(e.message||'Something went wrong.')+' Your message is still here.',true);}
+  if(voice===kind){drawTalk();const mine=[...chatBox.querySelectorAll('.you')].pop();if($('p-talk').classList.contains('on')&&mine)mine.scrollIntoView({block:'start',behavior:'smooth'});}
+}
+for(const k of Object.keys(VOICES))chatUI[k]={busy:()=>!!talkBusy[k],show(c){talkTurns[k]=[...(c.turns||[])];if(voice===k)drawTalk();}};
+Object.entries(VOICES).forEach(([k,v])=>{
+  const b=el('button');b.type='button';b.dataset.v=k;const f=el('span','face');f.innerHTML=ART[k];b.append(f,document.createTextNode(v.name.replace('The ','')));b.onclick=()=>pickVoice(k);$('pick').append(b);
+  const p=el('button','person');p.type='button';const a=el('span','art');a.innerHTML=ART[k];const t=el('span');t.append(el('strong','',v.name),el('span','d',v.short));p.append(a,t);p.onclick=()=>{pickVoice(k);go('talk');};$('people').append(p);
+});
+$('talkGo').onclick=sendTalk;sendOnReturn(talkAsk,sendTalk);$('talkNew').onclick=()=>{startFresh(voice);talkAsk.focus();};
+// ---- Bring me a word
+let wordBusy=false;
+chatUI.word={busy:()=>wordBusy,show(c){const out=$('wordOut');out.replaceChildren();const t=c.turns||[];if(!t.length)return;const last=t[t.length-1];if(last.word)out.append(wordCard(last.word));if(last.note)out.append(plainBubble(last.note));if(!last.word&&last.content)out.append(plainBubble(last.content));}};
+async function askWord(){
+  const box=$('wordAsk'),q=box.value.trim();if(wordBusy)return;if(!q){setStatus('wordStatus','Say what you’re facing first.');box.focus();return;}
+  wordBusy=true;$('wordGo').disabled=$('homeGo').disabled=true;setStatus('wordStatus','Looking along the shelf…');currentChat.word=null;$('wordOut').replaceChildren();if(onPhone())box.blur();
+  try{
+    const seen=allChats().filter(c=>c.kind==='word').sort((a,b)=>b.updated-a.updated).slice(0,12).map(c=>c.turns.at(-1)?.word?.id).filter(Boolean);
+    const r=await callWorker({task:'word',problem:q,seen}),d=await r.json();if(!r.ok)throw Error(d.error||'The AI could not answer.');
+    const p=d.word&&byId.get(d.word.id),turn=d.word&&p?{role:'assistant',content:p.text+'\n'+d.word.question,word:d.word,...(d.note?{note:d.note}:{})}:{role:'assistant',content:d.answer||'',speaker:'A plain word'};
+    const turns=[{role:'user',content:q},turn];wordBusy=false;chatUI.word.show({turns});setStatus('wordStatus','');box.value='';if(!saveChat('word',turns))setStatus('wordStatus',SAVE_FAILED,true);
+    $('wordOut').scrollIntoView({block:'start',behavior:'smooth'});
+  }catch(e){setStatus('wordStatus',(e.message||'Something went wrong.')+' What you wrote is still here.',true);}
+  finally{wordBusy=false;$('wordGo').disabled=$('homeGo').disabled=false;}
+}
+$('wordGo').onclick=askWord;sendOnReturn($('wordAsk'),askWord);
+const fromHome=()=>{const q=$('homeAsk').value.trim();if(!q){$('homeAsk').focus();return;}$('wordAsk').value=q;$('homeAsk').value='';go('word');askWord();};
+$('homeGo').onclick=fromHome;sendOnReturn($('homeAsk'),fromHome);
+renderSaved('word');
+// ---- Sources
+let shown='';
+function drawSources(){
+  document.querySelectorAll('#filters button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.v===shown)));const q=$('sourceSearch').value.trim().toLowerCase();
+  const list=LIBRARY.filter(p=>(!shown||p.voice===shown)&&(!q||[p.text,p.then,p.work,p.place,p.who].join(' ').toLowerCase().includes(q)));
+  $('sourceList').replaceChildren(el('p','small',list.length===1?'1 passage':list.length+' passages'),...list.map(p=>passageCard(p)));
+}
+[['','Everyone'],['benedict','Benedict'],['francis','Francis'],['augustine','Augustine']].forEach(([v,t])=>{const b=el('button','',t);b.type='button';b.dataset.v=v;b.onclick=()=>{shown=v;drawSources();};$('filters').append(b);});
+$('sourceSearch').addEventListener('input',drawSources);drawSources();
+FURTHER.forEach(f=>{const d=el('div');d.append(el('h3','',f.title),el('p','small',f.by),el('p','',f.about),outside(f.url,f.link));$('further').append(d);});
+{const n=new Date(),day=Math.floor((Date.UTC(n.getFullYear(),n.getMonth(),n.getDate()))/864e5),calm=LIBRARY.filter(p=>!p.flags.length);$('today').append(passageCard(calm[day*7%calm.length],{open:true}));}
+const JOURNAL_KEY='rule-road-journal-v1';
+const jTitle=document.getElementById('journalTitle'),jDate=document.getElementById('journalDate'),jBody=document.getElementById('journalBody'),jSearch=document.getElementById('journalSearch'),jList=document.getElementById('journalList'),jStatus=document.getElementById('journalStatus'),jDelete=document.getElementById('journalDelete');
+let journalId=null;
+const journalEntries=()=>safeLoad(JOURNAL_KEY).filter(e=>e&&e.id&&typeof e.body==='string');
+function writeJournal(list){try{localStorage.setItem(JOURNAL_KEY,JSON.stringify(list));return true;}catch{return false;}}
+function renderJournal(){
+  const q=jSearch.value.trim().toLowerCase();const all=journalEntries();
+  const list=all.filter(e=>!q||(e.title+' '+e.body).toLowerCase().includes(q)).sort((a,b)=>(b.date||'').localeCompare(a.date||'')||b.updated-a.updated);
+  jList.replaceChildren();if(!list.length)jList.append(el('p','small',all.length?'No entries match that search.':'No entries yet. Start writing and your first one saves itself.'));
+  list.forEach(e=>{const b=el('button','jitem');b.type='button';if(e.id===journalId)b.setAttribute('aria-current','true');b.append(el('strong','',e.title||e.body.trim().split('\n')[0].slice(0,60)||'Untitled entry'),el('span','',(e.date?shortDate(e.date+'T12:00:00'):'')+(e.title&&e.body.trim()?' · '+e.body.trim().slice(0,80):'')));b.onclick=()=>openEntry(e.id);jList.append(b);});
+  jDelete.disabled=!journalId;
+}
+function openEntry(id){const e=journalEntries().find(x=>x.id===id);journalId=e?e.id:null;jTitle.value=e?.title||'';jDate.value=e?.date||localDay();jBody.value=e?.body||'';jStatus.textContent=e?'Changes save as you type.':'Entries save as you type.';renderJournal();}
+function saveEntry(){
+  if(!journalId&&!jTitle.value.trim()&&!jBody.value.trim())return;
+  if(!journalId)journalId=makeId();
+  const entry={...(journalEntries().find(e=>e.id===journalId)||{}),id:journalId,title:jTitle.value.trim(),date:jDate.value||localDay(),body:jBody.value,updated:Date.now()};
+  const ok=writeJournal([entry,...journalEntries().filter(e=>e.id!==journalId)]);
+  jStatus.textContent=ok?'Saved '+new Date().toLocaleTimeString([],{hour:'numeric',minute:'2-digit'})+'.':'This entry could not be saved. Copy your text before leaving this page.';renderJournal();
+}
+[jTitle,jDate,jBody].forEach(n=>n.addEventListener('input',saveEntry));jSearch.addEventListener('input',renderJournal);
+document.getElementById('journalNew').onclick=()=>{jSearch.value='';openEntry(null);jBody.focus();};
+jDelete.onclick=()=>{if(!journalId||!confirm('Delete this journal entry? This cannot be undone.'))return;writeJournal(journalEntries().filter(e=>e.id!==journalId));openEntry(null);jStatus.textContent='Entry deleted.';};
+openEntry(null);
+// Courses come in a later version. The saving code already has room for them.
+const CLASS_KEY='rule-road-courses-v1',LESSONS=[],directorBusy=false;let study={level:'level1',active:null,done:{},work:{}};const renderCourses=()=>{},renderLesson=()=>{};
+// ---- Moving between pages
+const PAGES=['home','word','talk','sources','journal'];
+function showPage(name){const t=PAGES.includes(name)?name:'home';PAGES.forEach(p=>$('p-'+p).classList.toggle('on',p===t));document.querySelectorAll('.nav [data-to]').forEach(a=>{if(a.dataset.to===t)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});window.scrollTo(0,0);}
+function go(name){if(location.hash!=='#'+name)history.pushState(null,'','#'+name);showPage(name);}
+document.querySelectorAll('[data-to]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();go(a.dataset.to);}));
+const fromHash=()=>showPage(location.hash.slice(1));window.addEventListener('hashchange',fromHash);window.addEventListener('popstate',fromHash);
+drawTalk();fromHash();
+</script>
+<script>
+(function(){
+const box=document.getElementById('privacyBox'),note=document.getElementById('privacyStatus');
+document.querySelectorAll('[data-privacy]').forEach(b=>b.addEventListener('click',()=>{note.textContent='';document.getElementById('deleteAccountBox').hidden=true;document.getElementById('deletePassword').value='';document.getElementById('privacyTools').hidden=document.getElementById('appShell').classList.contains('hidden');box.showModal();box.scrollTop=0;}));
+document.getElementById('privacyClose').onclick=()=>box.close();
+document.getElementById('saveCopy').onclick=()=>{
+  const names=KIND_NAMES;
+  const out=['THE RULE AND THE ROAD','Saved '+new Date().toLocaleString(),'','JOURNAL',''];
+  const entries=journalEntries(),chats=allChats();
+  if(!entries.length)out.push('No entries.','');
+  entries.forEach(e=>out.push((e.date||'')+'  '+(e.title||'Untitled'),e.body||'',''));
+  out.push('CONVERSATIONS','');if(!chats.length)out.push('No conversations.','');
+  chats.forEach(c=>{out.push('--- '+(names[c.kind]||c.kind)+' ---');(c.turns||[]).forEach(t=>out.push((t.role==='user'?'You: ':(names[c.kind]||'Reply')+': ')+t.content,''));});
+  if(giveFile(out.join('\n'),'rule-and-road-copy.txt')==='shared')return;
+  note.textContent='Your copy was sent to this device’s downloads.';
+};
+document.getElementById('newCode').onclick=async()=>{box.close();try{await accountSync.newCode();note.textContent='Your new recovery code is ready.';}catch(e){const b=document.getElementById('vaultBox');if(b.open)b.close();note.textContent='A new code could not be made just now. Your old code still works. Please try again.';}box.showModal();};
+const tools=['newCode','saveCopy','eraseAll','deleteAccountOpen','deleteAccountGo','deleteAccountStop'].map(id=>document.getElementById(id)),lock=v=>tools.forEach(b=>b.disabled=v);
+document.getElementById('eraseAll').onclick=async()=>{
+  if(!confirm('Erase all your saved conversations and journal entries from your account and every device? This cannot be undone.'))return;
+  lock(true);note.textContent='Erasing…';
+  if(await accountSync.eraseAll())location.reload();else{lock(false);note.textContent='Not everything could be erased yet. Check your connection and try again.';}
+};
+const del=document.getElementById('deleteAccountBox'),pass=document.getElementById('deletePassword');
+document.getElementById('deleteAccountOpen').onclick=()=>{del.hidden=false;pass.focus();};
+document.getElementById('deleteAccountStop').onclick=()=>{del.hidden=true;pass.value='';note.textContent='';};
+document.getElementById('deleteAccountGo').onclick=async()=>{
+  if(!pass.value){note.textContent='Enter your password to confirm.';return;}
+  lock(true);note.textContent='Deleting your account…';
+  try{await window.deleteMyAccount(pass.value);location.reload();}catch(e){lock(false);pass.value='';note.textContent=e.message;}
+};
+})();
+</script>
+<script>
+// ---- The lock. Writing is locked here, on the device, before it is saved to the account.
+// The account holds only locked text and a locked copy of the key. The password and the recovery code never leave this page's sign-in.
+const vault=(function(){
+const enc=new TextEncoder(),dec=new TextDecoder(),ROUNDS=600000;
+const b64=u=>{let s='';for(let i=0;i<u.length;i+=32768)s+=String.fromCharCode(...u.subarray(i,i+32768));return btoa(s);},un64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+const LETTERS='ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+let key=null,uid=null;
+// The key is remembered on this device until sign-out.
+function shelf(mode,run){return new Promise((ok,no)=>{const o=indexedDB.open('rule-road-lock',1);o.onupgradeneeded=()=>o.result.createObjectStore('keys');o.onerror=()=>no(o.error);o.onsuccess=()=>{const t=o.result.transaction('keys',mode),q=run(t.objectStore('keys'));t.oncomplete=()=>{o.result.close();ok(q.result);};t.onabort=t.onerror=()=>{o.result.close();no(t.error);};};});}
+const remember=()=>shelf('readwrite',s=>s.put(key,uid)).catch(()=>{}),recall=id=>shelf('readonly',s=>s.get(id)).catch(()=>null);
+const forget=()=>{key=null;return shelf('readwrite',s=>s.clear()).catch(()=>{});};
+const importKey=raw=>crypto.subtle.importKey('raw',raw,'AES-GCM',true,['encrypt','decrypt']);
+async function fromPassword(password,salt,rounds){const base=await crypto.subtle.importKey('raw',enc.encode(password.normalize('NFKC')),'PBKDF2',false,['deriveKey']);return crypto.subtle.deriveKey({name:'PBKDF2',hash:'SHA-256',salt,iterations:rounds},base,{name:'AES-GCM',length:256},false,['encrypt','decrypt']);}
+const cleanCode=c=>c.toUpperCase().replace(/O/g,'0').replace(/[^A-Z0-9]/g,'').replace(/0/g,'').replace(/1/g,'');
+async function fromCode(code,salt){const base=await crypto.subtle.importKey('raw',enc.encode(cleanCode(code)),'HKDF',false,['deriveKey']);return crypto.subtle.deriveKey({name:'HKDF',hash:'SHA-256',salt,info:enc.encode('rule-road recovery')},base,{name:'AES-GCM',length:256},false,['encrypt','decrypt']);}
+function newCode(){const u=crypto.getRandomValues(new Uint8Array(28));return[...u].map(x=>LETTERS[x%32]).join('').replace(/(.{4})(?=.)/g,'$1-');}
+async function seal(k,bytes,label){const iv=crypto.getRandomValues(new Uint8Array(12));const body=new Uint8Array(await crypto.subtle.encrypt({name:'AES-GCM',iv,additionalData:enc.encode(label)},k,bytes));const all=new Uint8Array(12+body.length);all.set(iv);all.set(body,12);return b64(all);}
+async function unseal(k,text,label){const all=un64(text);return new Uint8Array(await crypto.subtle.decrypt({name:'AES-GCM',iv:all.subarray(0,12),additionalData:enc.encode(label)},k,all.subarray(12)));}
+const salt=()=>crypto.getRandomValues(new Uint8Array(16));
+async function passwordPart(raw,password){const s=salt();return{salt:b64(s),rounds:ROUNDS,box:await seal(await fromPassword(password,s,ROUNDS),raw,'password:'+uid)};}
+async function codePart(raw,code){const s=salt();return{salt:b64(s),box:await seal(await fromCode(code,s),raw,'recovery:'+uid)};}
+const openWithPassword=async(rec,password)=>{try{return await unseal(await fromPassword(password,un64(rec.password.salt),rec.password.rounds),rec.password.box,'password:'+uid);}catch{return null;}};
+const openWithCode=async(rec,code)=>{try{return await unseal(await fromCode(code,un64(rec.code.salt)),rec.code.box,'recovery:'+uid);}catch{return null;}};
+const rawKey=async()=>new Uint8Array(await crypto.subtle.exportKey('raw',key));
+// ---- The window that asks for things
+const ui=id=>document.getElementById(id),box=ui('vaultBox');
+box.addEventListener('cancel',e=>e.preventDefault());
+let answer=null;
+function ask({title,text,code,label,type,go='Continue',other}){
+  ui('vaultTitle').textContent=title;ui('vaultText').replaceChildren(...text.map(t=>el('p','',t)));ui('vaultNote').textContent='';
+  ui('vaultCodeShown').hidden=!code;ui('vaultCode').textContent=code||'';ui('vaultKept').checked=false;
+  ui('vaultAsk').hidden=!label;ui('vaultLabel').textContent=label||'';ui('vaultInput').value='';ui('vaultInput').type=type||'text';ui('vaultInput').autocomplete=type==='password'?'current-password':'off';
+  ui('vaultGo').textContent=go;ui('vaultGo').disabled=Boolean(code);ui('vaultOther').hidden=!other;ui('vaultOther').textContent=other||'';
+  if(!box.open)box.showModal();box.scrollTop=0;if(label)ui('vaultInput').focus();
+  return new Promise(ok=>{answer=ok;});
+}
+const reply=v=>{const f=answer;answer=null;if(f){ui('vaultGo').disabled=true;f(v);}};
+ui('vaultGo').onclick=()=>{if(!ui('vaultAsk').hidden&&!ui('vaultInput').value.trim()){ui('vaultNote').textContent='Please fill this in first.';return;}reply({go:true,value:ui('vaultInput').value});};
+ui('vaultOther').onclick=()=>reply({go:false});ui('vaultInput').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();ui('vaultGo').click();}};
+ui('vaultKept').onchange=()=>{ui('vaultGo').disabled=!ui('vaultKept').checked;};
+ui('vaultCopy').onclick=async()=>{try{await navigator.clipboard.writeText(ui('vaultCode').textContent);ui('vaultNote').textContent='Copied. Paste it somewhere safe, such as a password manager.';}catch{ui('vaultNote').textContent='Copying did not work. Please write the code down.';}};
+ui('vaultSave').onclick=()=>{giveFile(['The Rule and the Road: recovery code','',ui('vaultCode').textContent,'','You need this only if you reset your password. Keep it private. Anyone with this code and your sign-in could read your writing.'].join('\n'),'rule-and-road-recovery-code.txt');};
+const showCode=(code,first)=>ask({title:'Save your recovery code',text:[first?'Your conversations and journal are now locked so that only you can open them. Not even the person who runs this app can read what you save.':'This new code replaces your old one.','If you ever reset your password, this code is the only way to open your writing again. No one can look it up for you.'],code});
+const stay=t=>{ui('vaultNote').textContent=t;};
+// Makes the lock ready. Returns false when the person signs out instead.
+async function open(id,held,tools){
+  uid=id;
+  key=await recall(id);
+  if(key&&!held)return true;
+  let found=await tools.keyRecord({}),rec=found.data?JSON.parse(found.data):null,password=held;
+  if(rec&&password){const raw=await openWithPassword(rec,password);if(raw){key=await importKey(raw);await remember();return true;}
+    // The password was reset, but this device still has the key, so the new password takes over.
+    if(key){rec.password=await passwordPart(await rawKey(),password);await tools.keyRecord({data:JSON.stringify(rec),base:found.seq});return true;}}
+  key=null;
+  while(!password){
+    const a=await ask({title:rec?'Unlock your writing':'Lock your writing',text:[rec?'Enter your password to open your saved writing on this device.':'Your saved writing will now be locked so that only you can read it. Enter your password to set this up.'],label:'Password',type:'password',other:'Sign out'});
+    if(!a.go){box.close();return false;}
+    stay('Checking…');const wrong=await tools.checkPassword(a.value);
+    if(!wrong)password=a.value;else{await new Promise(r=>setTimeout(r,0));ui('vaultGo').disabled=false;const b=await ask({title:'That did not work',text:[wrong],go:'Try again',other:'Sign out'});if(!b.go){box.close();return false;}}
+  }
+  if(rec){
+    const raw=await openWithPassword(rec,password);
+    if(raw){key=await importKey(raw);await remember();if(box.open)box.close();return true;}
+    for(let missed=false;;missed=true){
+      const a=await ask({title:'Enter your recovery code',text:[missed?'That code did not open your writing. Check it and try again.':'Your password has changed since you last locked your writing. Your recovery code will open it again.','It is 28 letters and numbers in groups of four.'],label:'Recovery code',other:'I do not have my code'});
+      if(a.go){stay('Checking…');const got=await openWithCode(rec,a.value);if(!got)continue;
+        key=await importKey(got);rec.password=await passwordPart(got,password);await tools.keyRecord({data:JSON.stringify(rec),base:found.seq});await remember();box.close();return true;}
+      const b=await ask({title:'Without your code',text:['Your old writing cannot be opened by anyone without the code. You can look for it and come back later, and nothing will be lost.','Or you can start over. That permanently deletes everything saved in this account.'],go:'I will look for it. Sign me out',other:'Delete my old writing and start over'});
+      if(b.go){box.close();return false;}
+      if(confirm('Permanently delete everything saved in this account and start over? This cannot be undone.')){await tools.keyRecord({startOver:true});found={seq:0};break;}
+    }
+  }
+  const raw=crypto.getRandomValues(new Uint8Array(32)),code=newCode();
+  const made=JSON.stringify({v:1,password:await passwordPart(raw,password),code:await codePart(raw,code)});
+  await showCode(code,true);stay('Setting up…');
+  const saved=await tools.keyRecord({data:made,base:0});
+  if(saved.data!==made){box.close();return open(id,password,tools);} // Another device set it up first.
+  key=await importKey(raw);await remember();box.close();return true;
+}
+async function newRecoveryCode(tools){
+  const found=await tools.keyRecord({});if(!key||!found.data)throw Error('locked');
+  const rec=JSON.parse(found.data),code=newCode();rec.code=await codePart(await rawKey(),code);
+  await showCode(code,false);stay('Saving…');const made=JSON.stringify(rec),saved=await tools.keyRecord({data:made,base:found.seq});box.close();if(saved.data!==made)throw Error('newer');
+}
+return{open,forget,newRecoveryCode,ready:()=>Boolean(key),
+  lock:async(id,text)=>'e1:'+await seal(key,enc.encode(text),uid+':'+id),
+  unlock:async(id,text)=>dec.decode(await unseal(key,text.slice(3),uid+':'+id))};
+})();
+</script>
+<script>
+// ---- Saving to the account. This device keeps a working copy; the account keeps the lasting one.
+const accountSync=(function(){
+const KEY='rule-road-sync-v1',LESSON_IDS=new Set(LESSONS.map(l=>l.id));
+let tokenFor=null,running=null,stopped=true,failures=0,nextTry=0,lastSeen='',lastChange=0,waitingSince=0,lastPull=0,allSaved=false;
+const say=text=>document.querySelectorAll('.syncnote').forEach(n=>{if(n.textContent!==text)n.textContent=text;});
+const read=()=>{try{const s=JSON.parse(localStorage.getItem(KEY)||'null');if(s&&s.known)return{cursor:s.cursor||0,known:s.known,drop:s.drop||[]};}catch{}return{cursor:0,known:{},drop:[]};};
+const write=s=>localStorage.setItem(KEY,JSON.stringify(s));
+function mark(text){let a=0xdeadbeef,b=0x41c6ce57;for(let i=0;i<text.length;i++){const c=text.charCodeAt(i);a=Math.imul(a^c,2654435761);b=Math.imul(b^c,1597334677);}a=Math.imul(a^(a>>>16),2246822507)^Math.imul(b^(b>>>13),3266489909);b=Math.imul(b^(b>>>16),2246822507)^Math.imul(a^(a>>>13),3266489909);return(4294967296*(2097151&b)+(a>>>0)).toString(36)+'.'+text.length;}
+const lessonHas=id=>{const w=study.work[id];return Boolean(study.done[id]||(w&&(w.step||w.feedback||(w.history||[]).length||Object.keys(w.quiz||{}).length)));};
+const lessonText=id=>JSON.stringify({done:study.done[id]||null,work:study.work[id]||null});
+// null means the browser lost this list; an empty list means the person emptied it.
+function rawList(key){const raw=localStorage.getItem(key);if(raw===null)return null;const x=JSON.parse(raw);if(!Array.isArray(x))throw Error('unreadable');return x;}
+function here(){
+  const out=new Map(),lost=[];
+  const chats=rawList(CHATS_KEY),journal=rawList(JOURNAL_KEY);
+  if(chats)allChats().forEach(c=>out.set('chat:'+c.id,JSON.stringify(c)));else lost.push('chat:');
+  if(journal)journalEntries().forEach(e=>out.set('journal:'+e.id,JSON.stringify(e)));else lost.push('journal:');
+  [...LESSON_IDS].filter(lessonHas).forEach(id=>out.set('lesson:'+id,lessonText(id)));
+  return{out,lost};
+}
+const put=(key,ok)=>{if(!ok)throw Error('space');};
+const split=id=>[id.slice(0,id.indexOf(':')),id.slice(id.indexOf(':')+1)];
+const touched=new Set();
+function store(id,value){
+  const[kind,key]=split(id);touched.add(id);
+  if(kind==='chat')put(id,writeChats([...allChats().filter(c=>c.id!==key),...(value?[value]:[])]));
+  else if(kind==='journal')put(id,writeJournal([...(value?[value]:[]),...journalEntries().filter(e=>e.id!==key)]));
+  else if(LESSON_IDS.has(key)){
+    if(value?.done)study.done[key]=value.done;else delete study.done[key];
+    if(value?.work)study.work[key]=value.work;else delete study.work[key];
+    localStorage.setItem(CLASS_KEY,JSON.stringify(study));
+  }
+}
+const asIs=(kind,v)=>kind==='chat'?v&&v.id&&v.kind&&Array.isArray(v.turns):kind==='journal'?v&&v.id&&typeof v.body==='string':Boolean(v&&typeof v==='object');
+const startsWith=(long,short)=>short.every((t,i)=>long[i]&&long[i].role===t.role&&long[i].content===t.content);
+// Both sides changed. Keep the fuller one, and when they truly differ keep both.
+function combine(id,mine,theirs){
+  const[kind,key]=split(id);
+  if(kind==='lesson'){
+    const a=mine.work,b=theirs.work,done=[mine.done,theirs.done].filter(Boolean).sort((x,y)=>(y.result==='SOLID')-(x.result==='SOLID')||(y.date||0)-(x.date||0))[0]||null;
+    const size=w=>w?(w.history||[]).length*100+(w.feedback?50:0)+Object.keys(w.quiz||{}).length*5+(w.step||0):-1;
+    store(id,{done,work:size(a)>=size(b)?a:b});return;
+  }
+  if(kind==='chat'){
+    if(startsWith(mine.turns,theirs.turns))return;
+    if(startsWith(theirs.turns,mine.turns)){store(id,theirs);return;}
+    const copy={...mine,id:makeId()};store('chat:'+copy.id,copy);if(currentChat[mine.kind]===key)currentChat[mine.kind]=copy.id;store(id,theirs);return;
+  }
+  if(mine.title===theirs.title&&mine.date===theirs.date&&(mine.body.startsWith(theirs.body)||theirs.body.startsWith(mine.body))){if(theirs.body.length>mine.body.length)store(id,theirs);return;}
+  const copy={...mine,id:makeId(),title:(mine.title||'Untitled')+' (other version)'};
+  store('journal:'+copy.id,copy);if(journalId===key){journalId=copy.id;jTitle.value=copy.title;}store(id,theirs);
+}
+function take(change,state){
+  const id=change.id,[kind]=split(id),known=state.known[id];
+  if(known&&change.seq<=known.seq)return;
+  const text=here().out.get(id),changed=text===undefined?Boolean(known&&known.h):!known||mark(text)!==known.h;
+  if(change.deleted){
+    if(text!==undefined&&changed&&known){state.known[id]={h:'',seq:change.seq};return;}
+    if(text!==undefined)store(id,null);
+    delete state.known[id];return;
+  }
+  let theirs;try{theirs=JSON.parse(change.data);}catch{return;}
+  if(!asIs(kind,theirs))return;
+  if(kind==='lesson'&&!LESSON_IDS.has(split(id)[1]))return;
+  if(text===undefined||!changed||text===change.data)store(id,theirs);else combine(id,JSON.parse(text),theirs);
+  // Compared with this mark, anything still different here is sent back up.
+  state.known[id]={h:mark(change.data),seq:change.seq};
+}
+const busyNow=()=>directorBusy||Object.values(chatUI).some(u=>u.busy());
+function show(){
+  if(!touched.size)return;const ids=[...touched];touched.clear();
+  if(ids.some(i=>i.startsWith('chat:')))for(const kind of Object.keys(chatUI)){
+    const open=currentChat[kind];
+    if(open&&ids.includes('chat:'+open)){const c=allChats().find(x=>x.id===open);if(c)chatUI[kind].show(c);else{currentChat[kind]=null;chatUI[kind].show({turns:[]});}}
+    else if(!open)chatUI[kind].show({turns:[]});
+    renderSaved(kind);
+  }
+  if(ids.some(i=>i.startsWith('journal:'))){if(journalId&&ids.includes('journal:'+journalId)&&jBody.value!==journalEntries().find(e=>e.id===journalId)?.body)openEntry(journalId);else renderJournal();}
+  if(ids.some(i=>i.startsWith('lesson:'))){if(!$('courseHome').classList.contains('hidden'))renderCourses();else if(ids.includes('lesson:'+study.active))renderLesson();}
+}
+async function post(path,body,again=true){
+  const token=await tokenFor(!again);if(!token)throw Error('signed_out');
+  const text=JSON.stringify({...body,idToken:token});
+  const r=await fetch(WORKER_URL+path,{method:'POST',headers:{'Content-Type':'application/json'},body:text,keepalive:text.length<60000});
+  if(r.status===401&&again)return post(path,body,false);
+  const d=await r.json().catch(()=>({}));if(!r.ok){const e=Error(d.code||'http_'+r.status);e.item=d.id;throw e;}return d;
+}
+async function work(){
+  const state=read();
+  {const{lost}=here();for(const prefix of lost){let gone=false;for(const id of Object.keys(state.known))if(id.startsWith(prefix)){delete state.known[id];gone=true;}if(gone)state.cursor=0;}
+   if(lost.includes('chat:'))put('',writeChats([]));if(lost.includes('journal:'))put('',writeJournal([]));}
+  for(let round=0;round<400;round++){
+    const d=await post('/sync',{since:state.cursor});
+    if(stopped)return;
+    if(busyNow())throw Error('busy');
+    // Unlock first. Older entries that were saved before locking are read as they are, then sent back locked.
+    for(const c of d.changes)if(!c.deleted){if(c.data.startsWith('e1:')){try{c.data=await vault.unlock(c.id,c.data);}catch{c.bad=true;}}else c.plain=true;}
+    if(stopped)return;if(busyNow())throw Error('busy');
+    for(const c of d.changes){if(!c.bad)take(c,state);if(c.plain&&state.known[c.id])state.known[c.id].h='';state.cursor=Math.max(state.cursor,c.seq);}
+    write(state);show();
+    if(!d.more)break;
+  }
+  lastPull=Date.now();
+  // Send what is new or different here, in small groups.
+  const{out}=here(),send=[],tooBig=[];
+  for(const[id,text]of out){const k=state.known[id],h=mark(text);if(k&&k.h===h)continue;if(text.length>400000){tooBig.push(id);continue;}send.push({id,data:text,deleted:false,base:k?.seq||0,h});}
+  for(const[id,k]of Object.entries(state.known))if(!out.has(id)&&(!id.startsWith('lesson:')||state.drop.includes(id)))send.push({id,data:'',deleted:true,base:k.seq,h:null});
+  let missed=tooBig.length;
+  while(send.length){
+    const group=[];let size=0;
+    while(send.length&&group.length<20&&(!group.length||size+send[0].data.length<180000)){const x=send.shift();size+=x.data.length;group.push(x);}
+    for(const x of group)if(!x.deleted)x.data=await vault.lock(x.id,x.data);
+    const d=await post('/sync',{pull:false,items:group.map(({id,data,deleted,base})=>({id,data,deleted,base}))});
+    if(stopped)return;
+    for(const x of group){const seq=d.saved[x.id];if(!seq){missed++;continue;}if(x.deleted){delete state.known[x.id];state.drop=state.drop.filter(i=>i!==x.id);}else state.known[x.id]={h:x.h,seq};}
+    write(state);
+  }
+  allSaved=!missed;
+  if(missed&&!tooBig.length)throw Error('newer');
+  say(tooBig.length?'One item is too large to save to your account. It is saved on this device only.':'Locked and saved to your account.');
+}
+function run(){
+  if(stopped||!tokenFor||!vault.ready())return Promise.resolve(false);
+  if(running)return running;
+  const go=async()=>{try{await work();failures=0;nextTry=0;return allSaved;}
+    catch(e){allSaved=false;if(e.message==='busy'||e.message==='newer'){nextTry=Date.now()+1500;return false;}
+      failures++;nextTry=Date.now()+Math.min(120000,4000*2**Math.min(failures,5));
+      say(e.message==='space'?'This device is out of space, so it may not show everything in your account.':e.message==='full'?'Your account is full. New writing is saved on this device only. Deleting old conversations frees up space.':'Not saved to your account yet. It is safe on this device, and the app will keep trying.');return false;}};
+  running=(navigator.locks?navigator.locks.request('rule-road-sync',go):go()).finally(()=>{running=null;});
+  return running;
+}
+const snapshot=()=>[CHATS_KEY,JOURNAL_KEY,CLASS_KEY].map(k=>{const v=localStorage.getItem(k);return v===null?'-':mark(v);}).join('|');
+function tick(){
+  if(stopped||busyNow())return;const now=Date.now(),seen=snapshot();
+  if(seen!==lastSeen){lastSeen=seen;lastChange=now;waitingSince=waitingSince||now;return;}
+  if(now<nextTry)return;
+  if(waitingSince&&(now-lastChange>2500||now-waitingSince>20000)){waitingSince=0;run().then(()=>{lastSeen=snapshot();});}
+  else if(nextTry||(document.visibilityState==='visible'&&now-lastPull>60000))run();
+}
+document.addEventListener('visibilitychange',()=>{if(!stopped){if(document.visibilityState==='hidden'&&!waitingSince&&lastSeen===snapshot())return;run();}});
+window.addEventListener('online',()=>{nextTry=0;run();});
+// Another tab changed the lessons, so do not overwrite them from this one.
+window.addEventListener('storage',e=>{if(e.key!==CLASS_KEY||!e.newValue||directorBusy)return;try{const x=JSON.parse(e.newValue);study={...study,done:x.done||{},work:x.work||{}};if(!$('courseHome').classList.contains('hidden'))renderCourses();else renderLesson();}catch{}});
+setInterval(tick,1500);
+return{
+  // Waits for the lock before anything is saved to the account.
+  async begin(getToken,uid,password,tools){
+    tokenFor=getToken;const all={...tools,keyRecord:async body=>{for(let i=0;;i++)try{return await post('/account/key',body);}catch(e){if(i===3)throw e;await new Promise(r=>setTimeout(r,800*(i+1)));}}};
+    for(let wait=3000;;wait=Math.min(wait*2,60000)){
+      try{if(!await vault.open(uid,password,all)){tools.signOut();return;}break;}
+      catch(e){console.error(e);const b=document.getElementById('vaultBox');if(b.open)b.close();say('Not saved to your account yet. It is safe on this device, and the app will keep trying.');await new Promise(r=>setTimeout(r,wait));if(!await tokenFor())return;}
+    }
+    return this.start(getToken);
+  },
+  newCode:()=>vault.newRecoveryCode({keyRecord:body=>post('/account/key',body)}),
+  start(getToken){tokenFor=getToken;stopped=false;say('Checking your account…');lastSeen=snapshot();return run();},
+  // Waits for a run that includes everything written so far.
+  async finish(ms=8000){const all=(async()=>{if(running)await running;for(let i=0;i<3;i++)if(await run())return true;return false;})();return Promise.race([all,new Promise(r=>setTimeout(()=>r(false),ms))]);},
+  stop(){stopped=true;},
+  async eraseAll(){
+    if(busyNow()||!await this.finish(20000))return false;
+    const s=read();s.drop=Object.keys(s.known).filter(i=>i.startsWith('lesson:'));write(s);
+    writeChats([]);writeJournal([]);study={level:study.level,active:null,done:{},work:{}};localStorage.setItem(CLASS_KEY,JSON.stringify(study));
+    return this.finish(20000);
+  },
+  deleteStored:()=>post('/account/delete',{}),
+  token:force=>tokenFor?tokenFor(force):Promise.resolve(null)
+};
+})();
+</script>
+<script>
+// ---- Home screen help, shown only on phones and tablets that have not added the app yet.
+(function(){
+const box=document.getElementById('installBox'),steps=document.getElementById('installSteps');
+const added=matchMedia('(display-mode:standalone)').matches||navigator.standalone===true;
+const apple=/iPhone|iPad|iPod/.test(navigator.userAgent)||(/Macintosh/.test(navigator.userAgent)&&navigator.maxTouchPoints>1),android=/Android/.test(navigator.userAgent);
+if(added||(!apple&&!android))return;
+steps.innerHTML=(apple?'<ol><li>Open this page in <strong>Safari</strong>.</li><li>Tap the <strong>Share</strong> button (a square with an arrow pointing up). You may need to tap the three dots first.</li><li>Scroll down and tap <strong>Add to Home Screen</strong>, then <strong>Add</strong>.</li></ol>':'<ol><li>Open this page in <strong>Chrome</strong> and tap the three dots.</li><li>Tap <strong>Add to Home screen</strong>, then <strong>Install</strong>.</li></ol>')+'<p>You may need to sign in once more the first time you open it from the icon.</p>';
+box.hidden=false;
+let ask=null;
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();ask=e;const b=document.createElement('button');b.type='button';b.className='btn';b.textContent='Add it now';b.onclick=async()=>{if(!ask)return;ask.prompt();await ask.userChoice;ask=null;box.hidden=true;};steps.replaceChildren(b);});
+window.addEventListener('appinstalled',()=>{box.hidden=true;});
+})();
+</script>
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js";
+import { getAuth, onAuthStateChanged, createUserWithEmailAndPassword, signInWithEmailAndPassword, sendPasswordResetEmail, sendEmailVerification, signOut, EmailAuthProvider, reauthenticateWithCredential, deleteUser } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-auth.js";
+
+const emailField=document.getElementById("authEmail");
+const passwordField=document.getElementById("authPassword");
+const authStatus=document.getElementById("authStatus");
+const loginScreen=document.getElementById("loginScreen");
+const appShell=document.getElementById("appShell");
+const signInBtn=document.getElementById("signInBtn");
+const createBtn=document.getElementById("createAccountBtn");
+const resetBtn=document.getElementById("resetPasswordBtn");
+const signOutBtn=document.getElementById("signOutBtn");
+function status(message,error=false){authStatus.textContent=message;authStatus.className="status"+(error?" error":"");}
+function friendly(error){
+ const map={
+  "auth/email-already-in-use":"An account already exists for this email. Please sign in.",
+  "auth/invalid-email":"Please enter a valid email address.",
+  "auth/weak-password":"Choose a stronger password, with at least 10 characters.",
+  "auth/invalid-credential":"The email address or password is incorrect.",
+  "auth/user-not-found":"No account was found for that email address.",
+  "auth/too-many-requests":"Too many attempts. Please wait and try again.",
+  "auth/network-request-failed":"Connection failed. Check your internet connection.",
+  "auth/operation-not-allowed":"Email sign-in is not turned on in Firebase yet."
+ };
+ return map[error?.code]||"We couldn't complete that request. Please try again.";
+}
+function setBusy(value){[signInBtn,createBtn,resetBtn,signOutBtn].forEach(x=>{if(x)x.disabled=value;});}
+function getEmail(){const email=emailField.value.trim();if(!email){status("Enter your email address.",true);emailField.focus();return null;}return email;}
+// Study data on this device is kept separate for each account.
+const OWNER_KEY="rule-road-owner";
+const STUDY_KEYS=["rule-road-sync-v1","rule-road-chats-v1","rule-road-journal-v1","rule-road-courses-v1"];
+const accountKey=(uid,key)=>"rule-road-account:"+uid+":"+key;
+function putAway(uid){
+ for(const key of STUDY_KEYS){
+  const value=localStorage.getItem(key);
+  if(value===null){localStorage.removeItem(accountKey(uid,key));continue;}
+  // Remove first so the move never needs twice the space.
+  localStorage.removeItem(key);
+  localStorage.setItem(accountKey(uid,key),value);
+ }
+ localStorage.removeItem(OWNER_KEY);
+}
+function bringBack(uid){
+ let restored=false;
+ for(const key of STUDY_KEYS){
+  const value=localStorage.getItem(accountKey(uid,key));
+  if(value===null)continue;
+  localStorage.removeItem(accountKey(uid,key));
+  localStorage.setItem(key,value);restored=true;
+ }
+ localStorage.setItem(OWNER_KEY,uid);
+ return restored;
+}
+// Returns true when the page must reload to show the right account's data.
+function switchAccount(uid){
+ const owner=localStorage.getItem(OWNER_KEY);
+ if(owner===uid||(!owner&&!uid))return false;
+ if(owner)putAway(owner);
+ const restored=uid?bringBack(uid):false;
+ return Boolean(owner)||restored;
+}
+function clearThisDevice(){accountSync.stop();for(const key of [...STUDY_KEYS,OWNER_KEY])localStorage.removeItem(key);}
+window.deleteMyAccount=async password=>{
+ const user=auth?.currentUser;if(!user)throw Error("Please sign in again first.");
+ try{await reauthenticateWithCredential(user,EmailAuthProvider.credential(user.email,password));}catch(error){throw Error(friendly(error)==="The email address or password is incorrect."||error?.code==="auth/wrong-password"?"That password is not right.":friendly(error));}
+ await accountSync.finish(4000);accountSync.stop();
+ try{await accountSync.deleteStored();}catch{location.reload();throw Error("Your saved writing could not be deleted. Nothing was changed. Please try again.");}
+ clearThisDevice();await vault.forget();
+ try{await deleteUser(user);}catch(error){throw Error("Your saved writing was deleted, but the sign-in could not be removed. Refresh the page and try again.");}
+};
+let auth,heldPassword=null;
+try{
+ if(typeof firebaseConfig==='undefined'||!WORKER_URL.startsWith('https://')&&!WORKER_URL.startsWith('http://localhost')||/PASTE/.test(firebaseConfig.apiKey))throw Error('setup');
+ const app=initializeApp(firebaseConfig);
+ auth=getAuth(app);
+ [signInBtn,createBtn,resetBtn].forEach(x=>x.disabled=false);
+ status("Checking whether you are signed in…");
+ // The form appears once the check is done, or after a few seconds if it is slow.
+ setTimeout(()=>document.getElementById("loginFields").classList.remove("hidden"),4000);
+}catch(error){console.error(error);document.getElementById("loginFields").classList.remove("hidden");status(error.message==="setup"?"This app isn’t connected yet. Finish filling in config.js, then reload.":"Sign-in could not start. Please reload, or tell the person who shared this app.",true);}
+
+signInBtn.addEventListener("click",async()=>{
+ if(!auth)return;const email=getEmail();if(!email)return;
+ if(!passwordField.value){status("Enter your password.",true);passwordField.focus();return;}
+ setBusy(true);status("Signing you in…");
+ heldPassword=passwordField.value;
+ try{await signInWithEmailAndPassword(auth,email,passwordField.value);passwordField.value="";}
+ catch(error){heldPassword=null;status(friendly(error),true);}finally{setBusy(false);}
+});
+createBtn.addEventListener("click",async()=>{
+ if(!auth)return;const email=getEmail();if(!email)return;
+ if(passwordField.value.length<10){status("Use a password with at least 10 characters. It also locks your private writing, so make it hard to guess. A few unrelated words work well.",true);passwordField.focus();return;}
+ setBusy(true);status("Creating your account…");
+ heldPassword=passwordField.value;
+ try{const made=await createUserWithEmailAndPassword(auth,email,passwordField.value);passwordField.value="";await sendEmailVerification(made.user).catch(error=>console.error(error));}
+ catch(error){heldPassword=null;status(friendly(error),true);}finally{setBusy(false);}
+});
+resetBtn.addEventListener("click",async()=>{
+ if(!auth)return;const email=getEmail();if(!email)return;
+ setBusy(true);status("Sending password-reset email…");
+ try{await sendPasswordResetEmail(auth,email);status("If an account exists for that address, a reset email has been sent. Check your inbox and spam folder. After you choose a new password, you will also need your recovery code to open your saved writing.");}
+ catch(error){status(friendly(error),true);}finally{setBusy(false);}
+});
+signOutBtn.addEventListener("click",async()=>{
+ if(!auth)return;setBusy(true);signOutBtn.textContent="Saving…";
+ // Once everything is in the account, nothing needs to stay on this device.
+ if(await accountSync.finish())clearThisDevice();
+ await vault.forget();
+ try{await signOut(auth);}catch(error){location.reload();}
+});
+const verifyBox=document.getElementById("verifyBox"),loginFields=document.getElementById("loginFields");
+const showFields=()=>{verifyBox.classList.add("hidden");loginFields.classList.remove("hidden");};
+function askToVerify(user){loginScreen.classList.remove("hidden");appShell.classList.add("hidden");loginFields.classList.add("hidden");verifyBox.classList.remove("hidden");document.getElementById("verifyEmail").textContent=user.email;status("");}
+// Opens the app once the email is confirmed and approved. The Worker checks both again on every request.
+async function enter(user){
+ if(!user.emailVerified){askToVerify(user);return;}
+ status("Opening your study…");
+ for(const fresh of [false,true]){
+  try{
+   const r=await fetch(WORKER_URL+"/account/check",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({idToken:await user.getIdToken(fresh)})});
+   if(r.ok)break;const d=await r.json().catch(()=>({}));
+   if(d.code==="not_invited"){sessionStorage.setItem("rule-road-why",d.error);await vault.forget();await signOut(auth);return;}
+   if(d.code!=="verify_email"&&d.code!=="sign_in")break;
+   if(fresh&&d.code==="verify_email"){askToVerify(user);return;}
+  }catch(error){console.error(error);break;}
+ }
+ const held=heldPassword;heldPassword=null;
+ accountSync.begin(force=>auth.currentUser?auth.currentUser.getIdToken(Boolean(force)):Promise.resolve(null),user.uid,held,{
+  checkPassword:async password=>{try{await reauthenticateWithCredential(auth.currentUser,EmailAuthProvider.credential(auth.currentUser.email,password));return"";}catch(error){return error?.code==="auth/wrong-password"||error?.code==="auth/invalid-credential"?"That password is not right.":friendly(error);}},
+  signOut:()=>signOut(auth).catch(()=>location.reload())
+ });
+ verifyBox.classList.add("hidden");loginScreen.classList.add("hidden");appShell.classList.remove("hidden");status("");
+}
+document.getElementById("verifiedBtn").onclick=async()=>{status("Checking…");try{await auth.currentUser.reload();if(auth.currentUser.emailVerified)await enter(auth.currentUser);else status("That address isn’t confirmed yet. Open the link in the email, then try again.",true);}catch(error){status(friendly(error),true);}};
+document.getElementById("resendBtn").onclick=async()=>{try{await sendEmailVerification(auth.currentUser);status("Sent. It can take a minute or two to arrive.");}catch(error){status(friendly(error),true);}};
+document.getElementById("verifyOut").onclick=()=>signOut(auth).catch(()=>location.reload());
+if(auth){
+ let shownUid=null;
+ onAuthStateChanged(auth,user=>{
+  const signedIn=Boolean(user);
+  // Another tab may have signed out or switched accounts, so never leave someone else's study on screen.
+  if(shownUid&&shownUid!==user?.uid){try{switchAccount(user?user.uid:null);}catch(error){console.error(error);}location.reload();return;}
+  try{if(switchAccount(user?user.uid:null)){location.reload();return;}}catch(error){console.error("Could not switch study data between accounts:",error);}
+  shownUid=user?user.uid:null;
+  if(user){enter(user);return;}
+  loginScreen.classList.remove("hidden");appShell.classList.add("hidden");showFields();
+  const why=sessionStorage.getItem("rule-road-why");sessionStorage.removeItem("rule-road-why");status(why||"Sign in, or create your account.",Boolean(why));
+ });
+}
+</script>
+</body></html>
