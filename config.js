@@ -1,12 +1,11 @@
-// The only file you need to edit. Keep the quotation marks.
+// Connects the page to its Worker and to Firebase sign-in. These values are public by design.
+const workerUrl = "https://ruleandroad.doylewyoungiii.workers.dev";
 
-// 1. Your Cloudflare Worker's address. It ends in .workers.dev
-const workerUrl = "PASTE-YOUR-WORKER-ADDRESS-HERE";
-
-// 2. Replace everything below this line with the firebaseConfig block that Firebase shows you.
 const firebaseConfig = {
-  apiKey: "PASTE-HERE",
-  authDomain: "PASTE-HERE",
-  projectId: "PASTE-HERE",
-  appId: "PASTE-HERE"
+  apiKey: "AIzaSyDcuZvY7lCthWmD3prPb3JZ3F8SeJRlto4",
+  authDomain: "ruleandroad-2bd57.firebaseapp.com",
+  projectId: "ruleandroad-2bd57",
+  storageBucket: "ruleandroad-2bd57.firebasestorage.app",
+  messagingSenderId: "771287982848",
+  appId: "1:771287982848:web:2b93309f0b60ce155189e5"
 };
