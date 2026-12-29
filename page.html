@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Rule and the Road</title>
+<meta name="description" content="Benedict, Francis and the people around them, in their own words and in plain English.">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#14213a">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Rule &amp; Road">
+<style>
+:root{--night:#14213a;--deep:#0d1729;--dusk:#2b3d5e;--sand:#ede1cb;--paper:#faf4e8;--clay:#9c4a31;--clay2:#7f3a25;--lamp:#f2b85c;--ink:#262833;--soft:#635b4f;--line:#d9c9ac;--serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;--sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box}[hidden],.hidden{display:none!important}
+html{-webkit-text-size-adjust:100%}body{margin:0;background:var(--sand);color:var(--ink);font:17px/1.6 var(--sans);overflow-wrap:break-word}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.15;margin:0;text-wrap:balance}
+p{margin:0 0 .8em}a{color:var(--clay2)}button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer}button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid var(--lamp);outline-offset:2px;border-radius:4px}
+.btn{border:0;border-radius:999px;padding:12px 22px;min-height:46px;background:var(--clay);color:#fff;font-weight:650}
+.btn:hover:not(:disabled){background:var(--clay2)}
+.btn.quiet{background:transparent;color:var(--clay2);box-shadow:inset 0 0 0 1.5px var(--line)}.btn.quiet:hover:not(:disabled){background:#fff8}
+.link{border:0;background:none;padding:8px 0;color:var(--clay2);text-decoration:underline;text-underline-offset:3px;min-height:40px}
+input:not([type=checkbox]),textarea{width:100%;border:1.5px solid var(--line);background:#fffdf8;border-radius:12px;padding:12px 14px;font-size:17px}
+textarea{resize:vertical;min-height:104px;line-height:1.5}label{display:block;font-weight:650;font-size:15px;margin:0 0 6px}
+.small{font-size:14.5px;color:var(--soft);line-height:1.5}.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:14px}
+.status{min-height:1.4em;font-size:15px;margin:10px 0 0;color:var(--soft)}.status.error{color:#8e2318;font-weight:600}
+/* A straight rule that turns into a road */
+.ruleroad{display:block;width:100%;height:26px;margin:0;color:var(--clay)}
+/* Sign-in */
+#loginScreen{min-height:100vh;min-height:100dvh;background:var(--deep);color:#f4ead7;display:grid;grid-template-columns:1.2fr 1fr}
+.loginart{position:relative;overflow:hidden}.loginart svg{position:absolute;inset:0;width:100%;height:100%}
+.logincard{padding:clamp(28px,6vw,72px);display:flex;flex-direction:column;justify-content:center;max-width:520px;width:100%;position:relative}
+.logincard h1{font-size:clamp(36px,5vw,52px)}.logincard .lede{color:#cdbfa5;margin:14px 0 26px;max-width:32ch}
+.logincard input{background:#f8f1e2;color:var(--ink);border-color:transparent;margin-bottom:14px}.logincard .btn{background:var(--lamp);color:#2a1c05}.logincard .btn:hover:not(:disabled){background:#ffcb78}
+.logincard .btn.quiet{background:transparent;color:#f4ead7;box-shadow:inset 0 0 0 1.5px #5b6b89}.logincard .link{color:#e9cf9c}.logincard .status{color:#d9ccb3}.logincard .status.error{color:#ffc0a8}
+/* Frame */
+.top{background:var(--night);color:#f4ead7}.topin{max-width:1080px;margin:auto;padding:12px 24px;display:flex;align-items:center;gap:26px}
+.brand{font:600 20px/1.1 var(--serif);color:inherit;text-decoration:none;white-space:nowrap}
+.nav{display:flex;gap:4px;margin-left:auto}.nav a{color:#d6c9b0;text-decoration:none;padding:10px 13px;border-radius:999px;font-size:15.5px;display:flex;align-items:center;gap:7px}.nav a:hover{color:#fff}.nav a[aria-current]{background:#ffffff17;color:var(--lamp)}.nav svg{display:none}
+.top .out{border:0;background:none;color:#b9ad97;font-size:14.5px;padding:10px 0;min-height:40px}
+main{max-width:1080px;margin:auto;padding:0 24px 90px}.page{display:none}.page.on{display:block}
+.pagehead{padding:44px 0 22px;max-width:40rem}.pagehead h1{font-size:clamp(30px,4.6vw,42px)}.pagehead p{margin:12px 0 0;color:var(--soft)}
+/* Home */
+.night{background:var(--night);color:#f4ead7;position:relative;overflow:hidden;margin:0 calc(50% - 50vw);isolation:isolate}
+.night [data-scene]>svg{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.nightin{max-width:1080px;margin:auto;padding:clamp(44px,8vw,92px) 24px clamp(150px,20vw,210px)}
+.night h1{font-size:clamp(36px,6.4vw,62px);max-width:13ch}.night .lede{color:#d3c6ac;max-width:36ch;margin:16px 0 26px;font-size:18px}
+.askbox{max-width:540px}.askbox label{color:#f4ead7}.askbox textarea{border-color:transparent;background:#f8f1e2;min-height:92px}.askbox .btn{background:var(--lamp);color:#2a1c05}.askbox .btn:hover:not(:disabled){background:#ffcb78}
+.people{display:grid;align-items:start;grid-template-columns:repeat(3,1fr);gap:28px;padding:52px 0 40px}
+.person{border:0;background:none;padding:0;text-align:left;display:block}.person .art{display:block;border-radius:18px;overflow:hidden;aspect-ratio:5/4}.person svg{display:block;width:100%;height:100%}
+.person strong{display:block;font:600 24px/1.2 var(--serif);margin:14px 0 4px}.person span.d{color:var(--soft);font-size:16px;line-height:1.45;display:block}.person:hover strong{color:var(--clay2)}
+.shelf{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:30px;padding:34px 0 10px}.shelf h2{font-size:26px}
+/* Talk */
+.pick{display:flex;gap:10px;flex-wrap:wrap}.pick button{display:flex;align-items:center;gap:10px;border:1.5px solid var(--line);background:transparent;border-radius:999px;padding:5px 18px 5px 5px;min-height:50px;font-weight:600}
+.pick .face,.who .face{width:38px;height:38px;border-radius:50%;overflow:hidden;flex:none;display:block}.pick .face svg,.who .face svg{width:100%;height:100%;display:block;transform:scale(1.35)}.pick button[aria-pressed=true]{background:var(--night);color:#f8efdd;border-color:var(--night)}
+.talk{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:44px;margin-top:22px}.talk aside{font-size:15.5px}
+.chat{display:flex;flex-direction:column;gap:24px;padding:8px 0 22px}
+.said{max-width:88%}.said.you{align-self:flex-end;background:#dccaa9;border-radius:18px 18px 4px 18px;padding:12px 17px;white-space:pre-wrap}
+.said.ai .words{font-family:var(--serif);font-size:19px;line-height:1.55}.said.ai .words p:last-child{margin-bottom:0}.said.plain{background:#fffdf8;border-left:0;border-radius:16px;padding:18px 20px;box-shadow:0 0 0 2px var(--clay)}.said.plain .words{font-family:var(--sans);font-size:17px}
+.who{display:flex;align-items:center;gap:10px;font-size:14.5px;margin-bottom:8px;color:var(--soft)}.who b{color:var(--ink);font-size:16px}
+.ground{font-size:14px;color:var(--soft);margin:8px 0 0}.thinking .words{color:var(--soft);font-style:italic}
+.starters{display:flex;flex-direction:column;align-items:flex-start;gap:8px;margin-top:4px}.starters button{border:0;background:#fffaf0;border-radius:14px;padding:11px 16px;text-align:left;min-height:44px;color:var(--clay2)}.starters button:hover{background:#fff}
+.saved{display:flex;align-items:center;gap:8px;border-top:1px solid var(--line);padding:4px 0}.saved button:first-child{flex:1;min-width:0;border:0;background:none;text-align:left;padding:8px 0;line-height:1.35}.saved button:first-child span{display:block;font-size:13.5px;color:var(--soft)}.saved .del{border:0;background:none;color:var(--soft);font-size:14px;padding:10px 4px;min-height:44px}.saved .cur{font-weight:650}
+aside h2{font-size:19px;margin-bottom:8px}
+/* Passage */
+.passage{background:var(--paper);border-radius:18px;padding:22px 24px;margin:14px 0 0}.passage blockquote{margin:6px 0 12px;font:500 20px/1.5 var(--serif);text-wrap:pretty}
+.layer{font-size:14px;font-weight:700;color:var(--clay2);margin:0}.cite{font-size:15px;margin:0 0 6px}.passage details{font-size:15px;color:var(--soft)}.passage summary{cursor:pointer;padding:8px 0;min-height:40px;color:var(--clay2)}.passage .row{margin-top:4px}
+.word{background:var(--paper);border-radius:22px;overflow:hidden;margin:20px 0 8px}.word .said1{background:var(--night);color:#f8efdd;padding:clamp(24px,5vw,44px)}.word blockquote{margin:10px 0 18px;font:500 clamp(22px,3.4vw,30px)/1.4 var(--serif);text-wrap:pretty}.word .said1 .layer{color:var(--lamp)}.word .said1 .cite{color:#d3c6ac}.word .said1 a{color:#f0cf95}
+.word .rest{padding:clamp(20px,4vw,34px) clamp(24px,5vw,44px)}.word .sit{font:500 clamp(21px,3vw,26px)/1.35 var(--serif);margin:4px 0 6px}.word .rest section+section{margin-top:24px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}.filters button{border:1.5px solid var(--line);background:transparent;border-radius:999px;padding:8px 16px;min-height:44px}.filters button[aria-pressed=true]{background:var(--night);border-color:var(--night);color:#f8efdd}
+.further{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:16px}.further h3{font-size:19px;margin-bottom:6px}.further p{font-size:15.5px}
+dl.plainwords{display:grid;grid-template-columns:max-content 1fr;gap:8px 22px;margin:14px 0 0}dl.plainwords dt{font:600 18px var(--serif)}dl.plainwords dd{margin:0}
+.section{padding-top:46px}.section>h2{font-size:27px}
+/* Journal */
+.journal{display:grid;grid-template-columns:270px minmax(0,1fr);gap:40px}.jitem{display:block;width:100%;border:0;border-top:1px solid var(--line);background:none;text-align:left;padding:12px 0;line-height:1.35}.jitem strong{display:block}.jitem span{font-size:14px;color:var(--soft);display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.jitem[aria-current]{color:var(--clay2)}
+.jmeta{display:grid;grid-template-columns:1fr 180px;gap:14px;margin-bottom:14px}#journalBody{min-height:44vh;font:18px/1.65 var(--serif);background:var(--paper)}
+footer{border-top:1px solid var(--line);margin-top:60px;padding-top:18px}
+dialog{border:0;border-radius:22px;padding:clamp(22px,5vw,38px);max-width:600px;width:calc(100% - 28px);max-height:88dvh;overflow:auto;background:var(--paper);color:var(--ink)}dialog::backdrop{background:#0d1729cc}dialog h2{font-size:27px;margin-bottom:12px}dialog h3{font-size:19px;margin:20px 0 6px}dialog ul{padding-left:20px;margin:0}dialog li{margin-bottom:9px}
+.vaultcode{font:700 19px/1.7 ui-monospace,Menlo,monospace;background:var(--sand);border-radius:12px;padding:14px;text-align:center;user-select:all}.vaultcheck{display:flex;gap:10px;align-items:center;margin:14px 0 0;font-weight:500;min-height:44px}.vaultcheck input{width:22px;height:22px;flex:none}
+@media(max-width:820px){.talk,.journal,.shelf{grid-template-columns:minmax(0,1fr);gap:26px}.further{grid-template-columns:1fr;gap:22px}#loginScreen{grid-template-columns:1fr;grid-template-rows:minmax(170px,30vh) auto}.logincard{max-width:none;justify-content:flex-start;padding-top:24px}}
+@media(max-width:700px){
+body{font-size:17px}main{padding:0 18px 110px}.topin{padding:10px 18px}.top .out{margin-left:auto}
+.nav{position:fixed;z-index:20;left:0;right:0;bottom:0;background:var(--night);margin:0;padding:6px 6px calc(6px + env(safe-area-inset-bottom));justify-content:space-around;gap:0}.nav a{flex:1;flex-direction:column;gap:2px;font-size:12.5px;padding:7px 2px;border-radius:12px}.nav a[aria-current]{background:none}.nav svg{display:block;width:23px;height:23px}
+.nightin{padding-left:18px;padding-right:18px;padding-bottom:140px}.people{grid-template-columns:1fr;gap:20px;padding:34px 0 22px}.person{display:grid;grid-template-columns:104px 1fr;gap:16px;align-items:center}.person .art{aspect-ratio:1}.person strong{margin:0 0 3px;font-size:22px}
+.pagehead{padding:30px 0 18px}.said{max-width:94%}.jmeta{grid-template-columns:1fr}.pick{flex-wrap:nowrap;overflow-x:auto;margin:0 -18px;padding:4px 18px}.pick{gap:6px}.pick button{flex:none;font-size:15px;padding-right:12px;gap:7px;min-height:44px}.pick .face{width:32px;height:32px}dl.plainwords{grid-template-columns:1fr;gap:2px}dl.plainwords dd{margin-bottom:12px}}
+@media(prefers-reduced-motion:no-preference){.word{animation:rise .5s ease-out}@keyframes rise{from{opacity:0;transform:translateY(14px)}}}
+</style>
+</head>
+<body>
+<section id="loginScreen">
+ <div class="loginart" data-scene aria-hidden="true"></div>
+ <div class="logincard">
+  <h1>The Rule and the Road</h1>
+  <p class="lede">Benedict wrote a rule for staying put. Francis took to the road. Read them in their own words, and talk it over.</p>
+  <div id="loginFields" class="hidden">
+   <label for="authEmail">Email</label><input id="authEmail" type="email" autocomplete="email" autocapitalize="off">
+   <label for="authPassword">Password</label><input id="authPassword" type="password" autocomplete="current-password">
+   <div class="row" style="margin-top:4px"><button class="btn" id="signInBtn" type="button" disabled>Sign in</button><button class="btn quiet" id="createAccountBtn" type="button" disabled>Create account</button></div>
+   <button class="link" id="resetPasswordBtn" type="button" disabled>Forgot your password?</button>
+  </div>
+  <div id="verifyBox" class="hidden">
+   <h2 style="font-size:25px;margin-bottom:10px">Check your email</h2>
+   <p>We sent a link to <strong id="verifyEmail"></strong>. Open it, then come back here. If you don’t see it, look in your spam folder.</p>
+   <div class="row"><button class="btn" id="verifiedBtn" type="button">I’ve opened the link</button><button class="btn quiet" id="resendBtn" type="button">Send it again</button></div>
+   <button class="link" id="verifyOut" type="button">Use a different email</button>
+  </div>
+  <p id="authStatus" class="status" role="status" aria-live="polite">Getting ready…</p>
+  <div><button class="link" data-privacy type="button">How your information is handled</button></div>
+ </div>
+</section>
+<div id="appShell" class="hidden">
+<header class="top"><div class="topin"><a class="brand" href="#home" data-to="home">The Rule and the Road</a>
+<nav class="nav" aria-label="Main">
+<a href="#home" data-to="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20V11l8-7 8 7v9M10 20v-6h4v6"/></svg>Home</a>
+<a href="#word" data-to="word"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3c-3 4-4 6-4 8a4 4 0 0 0 8 0c0-2-1-4-4-8zM6 19h12M9 15.500v3.500M15 15.500v3.500"/></svg>A word</a>
+<a href="#talk" data-to="talk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5h16v11H10l-5 4v-4H4z"/></svg>Talk</a>
+<a href="#sources" data-to="sources"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 6c-2-1.500-5-2-8-1.500V19c3-.5 6 0 8 1.500 2-1.500 5-2 8-1.500V4.500C17 4 14 4.500 12 6zm0 0v14"/></svg>Sources</a>
+<a href="#journal" data-to="journal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3h12v18H6zM9 3v18M12 8h3.500M12 12h3.500"/></svg>Journal</a>
+</nav><button class="out" id="signOutBtn" type="button">Sign out</button></div></header>
+<main>
+<section class="page" id="p-home">
+ <div class="night"><div data-scene style="display:contents"></div><div class="nightin"><h1>What are you facing?</h1><p class="lede">Describe it in a sentence or two. You’ll get one short, real passage, what it meant then, and a question to sit with.</p>
+ <div class="askbox"><label for="homeAsk">In your own words</label><textarea id="homeAsk" maxlength="4000" placeholder="I snapped at someone at work and I can’t let it go."></textarea><div class="row"><button class="btn" id="homeGo" type="button">Bring me a word</button></div></div></div></div>
+ <div class="people" id="people"></div>
+ <svg class="ruleroad" viewBox="0 0 1000 26" preserveAspectRatio="none" aria-hidden="true"><path d="M0 13H520c60 0 70-10 130-9s70 19 140 17 90-15 210-9" fill="none" stroke="currentColor" stroke-width="1.6" vector-effect="non-scaling-stroke"/></svg>
+ <div class="shelf"><div><h2>From the shelf today</h2><p class="small" style="margin-top:8px">A passage chosen by the calendar. The AI has no part in it.</p></div><div id="today"></div></div>
+ <div id="installBox" class="passage" hidden><h2 style="font-size:21px;margin-bottom:8px">Keep it on your home screen</h2><div id="installSteps"></div></div>
+</section>
+<section class="page" id="p-word">
+ <div class="pagehead"><h1>Bring me a word</h1><p>Visitors used to walk for days to ask a monk for “a word,” meaning one short thing to live by. Say what you’re facing and get one.</p></div>
+ <div style="max-width:640px"><label for="wordAsk">What are you facing?</label><textarea id="wordAsk" maxlength="4000"></textarea><div class="row"><button class="btn" id="wordGo" type="button">Bring me a word</button></div><p class="status" id="wordStatus" role="status"></p></div>
+ <div id="wordOut" style="max-width:760px" aria-live="polite"></div>
+ <div class="section" style="max-width:640px"><h2>Words you’ve been given</h2><div id="wordSaved" style="margin-top:10px"></div></div>
+</section>
+<section class="page" id="p-talk">
+ <div class="pagehead"><h1>Talk it over</h1><p>These are AI interpretations, built from what each person wrote and what historians know. They are not the real people, and they can be wrong.</p></div>
+ <div class="pick" id="pick" role="group" aria-label="Choose who to talk with"></div>
+ <div class="talk"><div><div id="talkIntro"></div><div class="chat" id="chat" aria-live="polite"></div>
+ <label for="talkAsk" id="talkLabel">Your message</label><textarea id="talkAsk" maxlength="6000"></textarea><div class="row"><button class="btn" id="talkGo" type="button">Send</button><button class="btn quiet" id="talkNew" type="button">Start a new conversation</button></div><p class="status" id="talkStatus" role="status"></p></div>
+ <aside><h2 id="savedHead">Saved conversations</h2><div id="talkSaved"></div></aside></div>
+</section>
+<section class="page" id="p-sources">
+ <div class="pagehead"><h1>Every source, and where to check it</h1><p>Each passage was compared word for word with the page it links to. The app’s quotations come only from this list.</p></div>
+ <div class="filters" id="filters" role="group" aria-label="Show"></div><div style="max-width:420px"><label for="sourceSearch">Search the passages</label><input id="sourceSearch" type="search" autocomplete="off"></div>
+ <div id="sourceList" style="max-width:760px;margin-top:18px"></div>
+ <div class="section"><h2>Not quoted, and why</h2><div class="further" id="further"></div></div>
+ <div class="section"><h2>Plain words for old ones</h2><dl class="plainwords"><dt>Monk</dt><dd>A man who lives under vows of prayer, usually settled in one community.</dd><dt>Friar</dt><dd>“Brother.” Like a monk, but on the move, living and preaching among ordinary people.</dd><dt>Rule</dt><dd>The written agreement a community lives by. It covers prayer, meals, sleep, work and quarrels.</dd><dt>Abbot</dt><dd>The elected head of a monastery. The word comes from “father.”</dd><dt>Cellarer</dt><dd>The monk in charge of food, tools and supplies.</dd><dt>Admonition</dt><dd>A short talk meant to correct or encourage.</dd><dt>Compunction</dt><dd>Being pricked by the truth about yourself, in a way that leads somewhere good.</dd><dt>Church Father</dt><dd>A title for early teachers whose writings shaped Christian belief. Augustine is one. Francis, who lived much later, is not.</dd></dl></div>
+</section>
+<section class="page" id="p-journal">
+ <div class="pagehead"><h1>Journal</h1><p>Only you can read this. It is locked before it leaves your device, and it is never sent to the AI.</p></div>
+ <div class="journal"><div><button class="btn" id="journalNew" type="button">New entry</button><div style="margin:18px 0 10px"><label for="journalSearch">Find an entry</label><input id="journalSearch" type="search" autocomplete="off"></div><div id="journalList"></div></div>
+ <div><div class="jmeta"><div><label for="journalTitle">Title (optional)</label><input id="journalTitle" type="text" maxlength="160"></div><div><label for="journalDate">Date</label><input id="journalDate" type="date"></div></div><label for="journalBody">Entry</label><textarea id="journalBody"></textarea><div class="row" style="justify-content:space-between"><span class="small" id="journalStatus" aria-live="polite">Entries save as you type.</span><button class="link" id="journalDelete" type="button">Delete entry</button></div></div></div>
+</section>
+<footer class="small"><p>This app is for study. It does not replace a pastor, counselor or doctor. In the United States, call or text 988 in a crisis, or call 911 in an emergency.</p><p>Independent, and not connected with any church or religious order. <button class="link" data-privacy type="button" style="font-size:inherit">How your information is handled</button><br><span class="syncnote" role="status"></span></p></footer>
+</main></div>
+<dialog id="privacyBox" aria-labelledby="privacyTitle"><h2 id="privacyTitle">How your information is handled</h2>
+<ul>
+<li><strong>Your conversations and journal are locked.</strong> They are scrambled on your device before they are saved. Only your password or your recovery code opens them. The person who runs this app cannot read them in the database, and neither can Cloudflare, which stores them.</li>
+<li><strong>Keep your recovery code.</strong> If you reset your password and don’t have the code, nobody can open your old writing.</li>
+<li><strong>Messages you send to a voice, or to “Bring me a word,”</strong> have to be readable for a moment so that Cloudflare’s AI can answer. The app does not record them. Cloudflare explains <a href="https://developers.cloudflare.com/workers-ai/privacy/" target="_blank" rel="noopener noreferrer">how it treats AI messages</a>.</li>
+<li><strong>Your journal is never sent to the AI.</strong></li>
+<li><strong>Your password</strong> is handled by Google Firebase, a sign-in service. The app does not save it.</li>
+<li><strong>What the person who runs this app can see:</strong> your email address, how many things you have saved and when, and how many replies you used. That person also controls the app’s code, so this protection depends on their not changing it.</li>
+<li>While you’re signed in, a working copy is on this device. Always sign out on a shared computer.</li>
+<li><strong>No one is watching these chats.</strong> In the United States, call or text 988 in a crisis, or call 911 in an emergency.</li>
+</ul>
+<div id="privacyTools"><h3>Your choices</h3><p class="small syncnote"></p><div class="row"><button class="btn quiet" id="saveCopy" type="button">Save a copy</button><button class="btn quiet" id="newCode" type="button">Get a new recovery code</button><button class="btn quiet" id="eraseAll" type="button">Erase my conversations and journal</button><button class="btn quiet" id="deleteAccountOpen" type="button">Delete my account</button></div>
+<div id="deleteAccountBox" hidden><p style="margin-top:16px">This permanently deletes your sign-in and everything saved to your account. It cannot be undone. Enter your password to confirm.</p><label for="deletePassword">Password</label><input id="deletePassword" type="password" autocomplete="current-password"><div class="row"><button class="btn" id="deleteAccountGo" type="button">Delete my account for good</button><button class="btn quiet" id="deleteAccountStop" type="button">Keep my account</button></div></div>
+<p class="status" id="privacyStatus" role="status"></p></div>
+<div class="row"><button class="btn" id="privacyClose" type="button">Close</button></div></dialog>
+<dialog id="vaultBox" aria-labelledby="vaultTitle"><h2 id="vaultTitle"></h2><div id="vaultText"></div>
+<div id="vaultCodeShown" hidden><p class="vaultcode" id="vaultCode"></p><div class="row"><button class="btn quiet" id="vaultCopy" type="button">Copy code</button><button class="btn quiet" id="vaultSave" type="button">Save as a file</button></div><label class="vaultcheck"><input type="checkbox" id="vaultKept"> I have saved my recovery code somewhere safe.</label></div>
+<div id="vaultAsk" hidden><label for="vaultInput" id="vaultLabel"></label><input id="vaultInput" autocomplete="off" autocapitalize="off" spellcheck="false"></div><p class="status" id="vaultNote" role="status"></p>
+<div class="row"><button class="btn" id="vaultGo" type="button">Continue</button><button class="btn quiet" id="vaultOther" type="button"></button></div></dialog>
+<script src="config.js"></script>
+<script>
+'use strict';
+const APP_NAME='The Rule and the Road';
+const WORKER_URL=(typeof workerUrl==='string'?workerUrl:'').trim().replace(/\/+$/,'');
+const LIBRARY=/*LIB*/;
+const FURTHER=/*FUR*/;
+const byId=new Map(LIBRARY.map(p=>[p.id,p]));
+const $=id=>document.getElementById(id);
+const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n};
+/*ART*/
+document.querySelectorAll('[data-scene]').forEach((n,i)=>{n.innerHTML=ART.scene.replace(/\b(sky|glow)\b(?=[")])/g,'$1'+i);});
+document.querySelector('.loginart svg').setAttribute('preserveAspectRatio','xMaxYMax slice');
+{const home=document.querySelector('.night svg'),phone=matchMedia('(max-width:700px)').matches;home.querySelectorAll('circle[fill="#f4e6c8"]').forEach(c=>{if(phone||+c.getAttribute('cx')<660)c.remove();});if(phone){home.setAttribute('viewBox','0 0 930 620');home.setAttribute('preserveAspectRatio','xMaxYMax slice');}}
+const VOICES={
+benedict:{name:'Benedict',short:'Running a house full of people, day after day',task:'voice_benedict',ai:'AI interpretation',intro:'Benedict (about 480 to 547) wrote a guide for monks sharing one house in Italy. Ask him about work, tempers, tiredness, being in charge, or beginning again.',starters:['I’m in charge of people and I’m tired of being the one who says no.','How do you pray when you have nothing to say?','What do you do with someone who keeps complaining?'],think:['Finishing a chore first…','Checking who is at the gate…','Choosing fewer words…']},
+francis:{name:'Francis',short:'Giving things up, getting close, travelling light',task:'voice_francis',ai:'AI interpretation',intro:'Francis of Assisi (about 1181 to 1226) gave up his family’s money and lived on the road with the poor. Ask him about fear, possessions, difficult people, or joy when things are hard.',starters:['There’s someone I keep avoiding.','Why give everything away? Wasn’t that reckless?','How were you joyful when you were so ill?'],think:['Shaking the dust off…','Looking for a dry place to sit…','Listening a little longer…']},
+historian:{name:'The Historian',short:'Context, disputes and the hard parts',task:'voice_historian',ai:'AI, speaking from the present day',intro:'The Historian is not a historical person. Ask how we know something, what scholars dispute, or about the parts of the story that are hard to like.',starters:['Did Francis write “make me an instrument of your peace”?','Is Benedict a Church Father?','How much of Benedict’s life story is legend?'],think:['Checking who wrote it down…','Comparing the dates…','Reading the footnotes…']}
+};
+const KIND_NAMES={benedict:'Benedict (AI)',francis:'Francis (AI)',historian:'The Historian (AI)',word:'A word'};
+/*HELPERS*/
+// ---- Passages on screen
+const outside=(url,text)=>{const a=el('a','',text);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a;};
+const open1=t=>(/^[a-z]/.test(t)?'…':'')+t+(/[.!?”]$/.test(t)?'':'…');
+const citeText=p=>p.who+', '+p.work+', '+p.place.charAt(0).toLowerCase()+p.place.slice(1);
+function passageCard(p,opts={}){
+  const c=el('article','passage');c.append(el('p','layer','What a source says'),el('blockquote','',open1(p.text)));
+  const cite=el('p','cite',citeText(p)+' ('+p.written+'). ');cite.append(outside(p.url,'Read it in place'));c.append(cite);
+  const d=el('details');d.append(el('summary','','What it meant then, and how we have it'),el('p','',p.then),el('p','',p.origin),el('p','','Translation: '+p.edition+'.'));if(opts.open)d.open=true;c.append(d);
+  return c;
+}
+function toJournal(p,question){const entry={id:makeId(),title:citeText(p),date:localDay(),body:'“'+open1(p.text)+'”\n'+citeText(p)+'\n'+p.url+'\n\n'+(question?question+'\n\n':''),updated:Date.now()};if(!writeJournal([entry,...journalEntries()]))return;openEntry(entry.id);go('journal');jBody.focus();jBody.setSelectionRange(jBody.value.length,jBody.value.length);}
+function wordCard(w){
+  const p=byId.get(w.id);if(!p)return el('p','small','This passage is no longer in the library.');
+  const c=el('article','word'),top=el('div','said1');top.append(el('p','layer','What a source says'),el('blockquote','',open1(p.text)));const cite=el('p','cite',citeText(p)+' ('+p.written+'). ');cite.append(outside(p.url,'Read it in place'));top.append(cite);
+  const rest=el('div','rest'),a=el('section'),b=el('section');a.append(el('p','layer','What it meant then'),el('p','',p.then),el('p','small',p.origin));
+  b.append(el('p','layer',w.questionBy==='ai'?'A question to sit with, written by the AI':'A question to sit with'),el('p','sit',w.question));
+  const row=el('div','row'),j=el('button','btn quiet','Write about this');j.type='button';j.onclick=()=>toJournal(p,w.question);row.append(j);b.append(row);rest.append(a,b);c.append(top,rest);return c;
+}
+/*FORMAT*/
+/*CHATS*/
+const plainBubble=text=>{const b=el('div','said ai plain');b.setAttribute('role','alert');b.append(el('p','layer','A plain word'));const w=el('div','words');appendFormattedText(w,text);b.append(w);return b;};
+function bubble(kind,t){
+  if(t.role==='user')return el('div','said you',t.content);
+  if(t.speaker==='A plain word')return plainBubble(t.content);
+  const v=VOICES[kind],b=el('div','said ai'),who=el('div','who'),face=el('span','face');face.innerHTML=ART[t.speaker?'historian':kind];who.append(face);const label=el('span');label.append(el('b','',t.speaker||v.name),document.createElement('br'),document.createTextNode(t.speaker?'AI, stepping in because this needs a present-day voice':v.ai));who.append(label);b.append(who);
+  const w=el('div','words');appendFormattedText(w,t.content);b.append(w);
+  const sources=(t.sources||[]).map(id=>byId.get(id)).filter(Boolean);
+  if(sources.length)sources.forEach(p=>b.append(passageCard(p)));else b.append(el('p','ground','From the AI’s general knowledge. No checked passage was used.'));
+  return b;
+}
+// ---- Talk
+let voice='benedict';const talkTurns={benedict:[],francis:[],historian:[]},talkBusy={},drafts={};
+const chatBox=$('chat'),talkAsk=$('talkAsk');
+function drawTalk(){
+  const v=VOICES[voice],list=talkTurns[voice];document.querySelectorAll('#pick button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.v===voice)));
+  $('talkIntro').replaceChildren();chatBox.replaceChildren();$('talkGo').disabled=!!talkBusy[voice];$('talkLabel').textContent=list.length?'Your reply':'Your message';$('savedHead').textContent='Saved with '+v.name.replace('The H','the H');
+  if(!list.length){$('talkIntro').append(el('p','',v.intro));const s=el('div','starters');v.starters.forEach(q=>{const b=el('button','',q);b.type='button';b.onclick=()=>{talkAsk.value=q;sendTalk();};s.append(b);});$('talkIntro').append(s);}
+  list.forEach(t=>chatBox.append(bubble(voice,t)));if(talkBusy[voice])chatBox.append(waiting(v));renderSaved(voice);
+}
+let thinkTimer=null;
+function waiting(v){const b=el('div','said ai thinking'),w=el('div','words',v.think[0]);let i=0;clearInterval(thinkTimer);thinkTimer=setInterval(()=>{if(!w.isConnected)return clearInterval(thinkTimer);w.textContent=v.think[++i%v.think.length];},2600);b.append(w);return b;}
+function pickVoice(k){drafts[voice]=talkAsk.value;voice=k;talkAsk.value=drafts[k]||'';setStatus('talkStatus','');drawTalk();}
+const setStatus=(id,text,bad=false)=>{const n=$(id);n.textContent=text;n.className='status'+(bad?' error':'');};
+async function sendTalk(){
+  const kind=voice,q=talkAsk.value.trim(),list=talkTurns[kind];if(talkBusy[kind])return;if(!q){setStatus('talkStatus','Write something first.');talkAsk.focus();return;}
+  talkBusy[kind]=true;setStatus('talkStatus','');talkAsk.value='';const history=sendableHistory(list);list.push({role:'user',content:q});drawTalk();if(onPhone())talkAsk.blur();chatBox.lastElementChild?.scrollIntoView({block:'center'});
+  try{
+    const r=await callWorker({task:VOICES[kind].task,problem:q,history}),d=await r.json();if(!r.ok)throw Error(d.error||'The AI could not answer.');
+    list.push({role:'assistant',content:d.answer,sources:d.sources||[],...(d.speaker?{speaker:d.speaker}:{})});talkBusy[kind]=false;
+    if(!saveChat(kind,list))setStatus('talkStatus',SAVE_FAILED,true);
+  }catch(e){talkBusy[kind]=false;list.pop();if(voice===kind)talkAsk.value=q;else drafts[kind]=q;setStatus('talkStatus',(e.message||'Something went wrong.')+' Your message is still here.',true);}
+  if(voice===kind){drawTalk();const mine=[...chatBox.querySelectorAll('.you')].pop();if($('p-talk').classList.contains('on')&&mine)mine.scrollIntoView({block:'start',behavior:'smooth'});}
+}
+for(const k of Object.keys(VOICES))chatUI[k]={busy:()=>!!talkBusy[k],show(c){talkTurns[k]=[...(c.turns||[])];if(voice===k)drawTalk();}};
+Object.entries(VOICES).forEach(([k,v])=>{
+  const b=el('button');b.type='button';b.dataset.v=k;const f=el('span','face');f.innerHTML=ART[k];b.append(f,document.createTextNode(v.name.replace('The ','')));b.onclick=()=>pickVoice(k);$('pick').append(b);
+  const p=el('button','person');p.type='button';const a=el('span','art');a.innerHTML=ART[k];const t=el('span');t.append(el('strong','',v.name),el('span','d',v.short));p.append(a,t);p.onclick=()=>{pickVoice(k);go('talk');};$('people').append(p);
+});
+$('talkGo').onclick=sendTalk;sendOnReturn(talkAsk,sendTalk);$('talkNew').onclick=()=>{startFresh(voice);talkAsk.focus();};
+// ---- Bring me a word
+let wordBusy=false;
+chatUI.word={busy:()=>wordBusy,show(c){const out=$('wordOut');out.replaceChildren();const t=c.turns||[];if(!t.length)return;const last=t[t.length-1];if(last.word)out.append(wordCard(last.word));if(last.note)out.append(plainBubble(last.note));if(!last.word&&last.content)out.append(plainBubble(last.content));}};
+async function askWord(){
+  const box=$('wordAsk'),q=box.value.trim();if(wordBusy)return;if(!q){setStatus('wordStatus','Say what you’re facing first.');box.focus();return;}
+  wordBusy=true;$('wordGo').disabled=$('homeGo').disabled=true;setStatus('wordStatus','Looking along the shelf…');currentChat.word=null;$('wordOut').replaceChildren();if(onPhone())box.blur();
+  try{
+    const seen=allChats().filter(c=>c.kind==='word').sort((a,b)=>b.updated-a.updated).slice(0,12).map(c=>c.turns.at(-1)?.word?.id).filter(Boolean);
+    const r=await callWorker({task:'word',problem:q,seen}),d=await r.json();if(!r.ok)throw Error(d.error||'The AI could not answer.');
+    const p=d.word&&byId.get(d.word.id),turn=d.word&&p?{role:'assistant',content:p.text+'\n'+d.word.question,word:d.word,...(d.note?{note:d.note}:{})}:{role:'assistant',content:d.answer||'',speaker:'A plain word'};
+    const turns=[{role:'user',content:q},turn];wordBusy=false;chatUI.word.show({turns});setStatus('wordStatus','');box.value='';if(!saveChat('word',turns))setStatus('wordStatus',SAVE_FAILED,true);
+    $('wordOut').scrollIntoView({block:'start',behavior:'smooth'});
+  }catch(e){setStatus('wordStatus',(e.message||'Something went wrong.')+' What you wrote is still here.',true);}
+  finally{wordBusy=false;$('wordGo').disabled=$('homeGo').disabled=false;}
+}
+$('wordGo').onclick=askWord;sendOnReturn($('wordAsk'),askWord);
+const fromHome=()=>{const q=$('homeAsk').value.trim();if(!q){$('homeAsk').focus();return;}$('wordAsk').value=q;$('homeAsk').value='';go('word');askWord();};
+$('homeGo').onclick=fromHome;sendOnReturn($('homeAsk'),fromHome);
+renderSaved('word');
+// ---- Sources
+let shown='';
+function drawSources(){
+  document.querySelectorAll('#filters button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.v===shown)));const q=$('sourceSearch').value.trim().toLowerCase();
+  const list=LIBRARY.filter(p=>(!shown||p.voice===shown)&&(!q||[p.text,p.then,p.work,p.place,p.who].join(' ').toLowerCase().includes(q)));
+  $('sourceList').replaceChildren(el('p','small',list.length===1?'1 passage':list.length+' passages'),...list.map(p=>passageCard(p)));
+}
+[['','Everyone'],['benedict','Benedict'],['francis','Francis'],['augustine','Augustine']].forEach(([v,t])=>{const b=el('button','',t);b.type='button';b.dataset.v=v;b.onclick=()=>{shown=v;drawSources();};$('filters').append(b);});
+$('sourceSearch').addEventListener('input',drawSources);drawSources();
+FURTHER.forEach(f=>{const d=el('div');d.append(el('h3','',f.title),el('p','small',f.by),el('p','',f.about),outside(f.url,f.link));$('further').append(d);});
+{const n=new Date(),day=Math.floor((Date.UTC(n.getFullYear(),n.getMonth(),n.getDate()))/864e5),calm=LIBRARY.filter(p=>!p.flags.length);$('today').append(passageCard(calm[day*7%calm.length],{open:true}));}
+/*JOURNAL*/
+// Courses come in a later version. The saving code already has room for them.
+const CLASS_KEY='rule-road-courses-v1',LESSONS=[],directorBusy=false;let study={level:'level1',active:null,done:{},work:{}};const renderCourses=()=>{},renderLesson=()=>{};
+// ---- Moving between pages
+const PAGES=['home','word','talk','sources','journal'];
+function showPage(name){const t=PAGES.includes(name)?name:'home';PAGES.forEach(p=>$('p-'+p).classList.toggle('on',p===t));document.querySelectorAll('.nav [data-to]').forEach(a=>{if(a.dataset.to===t)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});window.scrollTo(0,0);}
+function go(name){if(location.hash!=='#'+name)history.pushState(null,'','#'+name);showPage(name);}
+document.querySelectorAll('[data-to]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();go(a.dataset.to);}));
+const fromHash=()=>showPage(location.hash.slice(1));window.addEventListener('hashchange',fromHash);window.addEventListener('popstate',fromHash);
+drawTalk();fromHash();
+</script>
+/*TAIL*/
+</body></html>
