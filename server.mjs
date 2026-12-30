@@ -2,9 +2,9 @@ import http from 'node:http';import fs from 'node:fs';import W from './w.mjs';im
 const PORT=8123,O='http://localhost:'+PORT,users={};
 const ai=async(m,o)=>{const sys=o.messages[0].content,q=o.messages.at(-1).content;await new Promise(r=>setTimeout(r,250));if(sys.includes('safety classifier'))return{response:'{"risk":"NO"}'};
  if(/fail please/.test(q))throw Error('down');
- if(sys.includes('PICK:')){const id=sys.match(/\n((?:BEN|FRA|AUG)-[A-Z]+) \|/)[1];return{response:'PICK: '+id+'\nQUESTION: What would it cost you to say one kind sentence before the meeting starts?'};}
+ if(sys.includes('PICK:')){const id=sys.match(/\n((?:BEN|FRA|DOM|AUG|JOS)-[A-Z]+) \|/)[1];return{response:'PICK: '+id+'\nQUESTION: What would it cost you to say one kind sentence before the meeting starts?'};}
  if(sys.includes('present-day historian. The reader'))return{response:'Benedict’s Rule was written for men, and it says little about women.\n\n**Scholars think** women’s houses adapted it freely. **The Church later taught** by example more than by rule, as whole communities of women took it up.'};
- const id=(sys.match(/- ((?:BEN|FRA|AUG)-[A-Z]+) \|/)||[])[1];
+ const id=(sys.match(/- ((?:BEN|FRA|DOM|AUG|JOS)-[A-Z]+) \|/)||[])[1];
  return{response:'You are not the first person to run out of kind ways to say no. In my house the man with the keys to the food heard “I need” from dawn to dark, and most days the honest answer was no.\n\nSo I asked one thing of him. If the shelf is empty, let the answer still have something in it. Whose name could you use tomorrow when you turn them down?'+(id?'\n@@SOURCE '+id:'')};};
 const E=env(ai,{ALLOWED_ORIGIN:O});
 http.createServer(async(q,s)=>{const u=new URL(q.url,O);const chunks=[];for await(const c of q)chunks.push(c);const body=Buffer.concat(chunks);

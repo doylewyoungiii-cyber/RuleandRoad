@@ -3,9 +3,9 @@ W=open('/mnt/user-data/uploads/598f4625-attachment.txt').read().split('\n')
 def cut(a,b):return '\n'.join(W[a-1:b])
 def rep(s,a,b,n=1):
     assert s.count(a)>=1,('missing',a[:80]);return s.replace(a,b) if n==0 else s.replace(a,b,n)
-lib=subprocess.check_output(['node','-e',"import('/home/claude/rr/src/library.mjs').then(m=>process.stdout.write(JSON.stringify([m.LIBRARY,m.FURTHER])))"],text=True)
-LIB,FUR=json.loads(lib)
-one='const LIBRARY=[\n'+',\n'.join(json.dumps(x,ensure_ascii=False) for x in LIB)+'\n];'
+lib=subprocess.check_output(['node','-e',"import('/home/claude/rr/src/library.mjs').then(m=>process.stdout.write(JSON.stringify([m.LIBRARY,m.FURTHER,m.WORKS])))"],text=True)
+LIB,FUR,WRK=json.loads(lib)
+one='const LIBRARY=[\n'+',\n'.join(json.dumps(x,ensure_ascii=False) for x in LIB)+'\n];\n// What each person wrote, and the main books about them.\nconst WORKS=[\n'+',\n'.join(json.dumps(x,ensure_ascii=False) for x in WRK)+'\n];'
 c=[]
 c.append(cut(411,428))
 auth=cut(429,461)
@@ -56,5 +56,5 @@ w=rep(w,'/*CARRIED*/','\n'.join(c))
 for bad in ['atter-day answ','lamp','Lamp','bishop','Bishop AI','churchofjesus','LDS','Restoration']:
     assert bad not in re.sub(r'const LIBRARY=\[.*?\n\];','',w,flags=re.S) or bad=='bishop',bad
 open('out/worker.js','w').write(w)
-json.dump([LIB,FUR],open('src/lib.json','w'),ensure_ascii=False)
+json.dump([LIB,FUR,WRK],open('src/lib.json','w'),ensure_ascii=False)
 print('worker',len(w))

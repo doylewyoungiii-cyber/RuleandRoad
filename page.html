@@ -4,104 +4,105 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>The Rule and the Road</title>
-<meta name="description" content="Benedict, Francis and the people around them, in their own words and in plain English.">
+<meta name="description" content="Augustine, Benedict, Dominic, Francis and Josemaría, in plain English, with every source linked.">
 <meta name="robots" content="noindex">
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#14213a">
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Rule &amp; Road">
 <style>
-:root{--night:#14213a;--deep:#0d1729;--dusk:#2b3d5e;--sand:#ede1cb;--paper:#faf4e8;--clay:#9c4a31;--clay2:#7f3a25;--lamp:#f2b85c;--ink:#262833;--soft:#635b4f;--line:#d9c9ac;--serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;--sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+:root{--night:#14213a;--deep:#0d1729;--dusk:#2b3d5e;--sand:#efe5d2;--paper:#fffaf0;--clay:#9c4a31;--clay2:#7f3a25;--lamp:#d99a45;--glow:#f2c577;--ink:#262833;--soft:#625a4e;--line:#dccfb6;--wash:#f4ebd9;--serif:Georgia,"Iowan Old Style","Palatino Linotype",serif;--sans:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
 *{box-sizing:border-box}[hidden],.hidden{display:none!important}
-html{-webkit-text-size-adjust:100%}body{margin:0;background:var(--sand);color:var(--ink);font:17px/1.6 var(--sans);overflow-wrap:break-word}
-h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.15;margin:0;text-wrap:balance}
-p{margin:0 0 .8em}a{color:var(--clay2)}button,input,textarea{font:inherit;color:inherit}
-button{cursor:pointer}button:disabled{opacity:.5;cursor:default}
-:focus-visible{outline:3px solid var(--lamp);outline-offset:2px;border-radius:4px}
-.btn{border:0;border-radius:999px;padding:12px 22px;min-height:46px;background:var(--clay);color:#fff;font-weight:650}
-.btn:hover:not(:disabled){background:var(--clay2)}
-.btn.quiet{background:transparent;color:var(--clay2);box-shadow:inset 0 0 0 1.5px var(--line)}.btn.quiet:hover:not(:disabled){background:#fff8}
+html{-webkit-text-size-adjust:100%}body{margin:0;background:var(--sand);color:var(--ink);font:16.5px/1.62 var(--sans);overflow-wrap:break-word}
+h1,h2,h3{font-family:var(--serif);font-weight:700;line-height:1.18;margin:0;text-wrap:balance}
+p{margin:0 0 .8em}a{color:var(--clay2)}button,input,textarea{font:inherit;color:inherit}button{cursor:pointer;touch-action:manipulation}button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid var(--lamp);outline-offset:2px}
+.btn{border:0;border-bottom:3px solid var(--lamp);border-radius:2px;padding:11px 20px;min-height:46px;background:var(--night);color:#fff;font-weight:700}.btn:hover:not(:disabled){background:var(--dusk)}
+.btn.quiet{background:var(--paper);color:var(--night);border:1px solid #bfb196}.btn.quiet:hover:not(:disabled){background:#fff}
 .link{border:0;background:none;padding:8px 0;color:var(--clay2);text-decoration:underline;text-underline-offset:3px;min-height:40px}
-input:not([type=checkbox]),textarea{width:100%;border:1.5px solid var(--line);background:#fffdf8;border-radius:12px;padding:12px 14px;font-size:17px}
-textarea{resize:vertical;min-height:104px;line-height:1.5}label{display:block;font-weight:650;font-size:15px;margin:0 0 6px}
-.small{font-size:14.5px;color:var(--soft);line-height:1.5}.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:14px}
+input:not([type=checkbox]),textarea{width:100%;border:1px solid #c6b797;background:#fffefa;border-radius:2px;padding:12px 13px;font-size:16.5px}input:focus,textarea:focus{outline:3px solid #ecd1a3;outline-offset:1px}
+textarea{resize:vertical;min-height:104px;line-height:1.5}label{display:block;font-weight:700;font-size:14.5px;margin:0 0 6px}
+.small{font-size:14.5px;color:var(--soft);line-height:1.5}.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:12px}.keyhint{font-size:14px;color:var(--soft)}
 .status{min-height:1.4em;font-size:15px;margin:10px 0 0;color:var(--soft)}.status.error{color:#8e2318;font-weight:600}
-/* A straight rule that turns into a road */
-.ruleroad{display:block;width:100%;height:26px;margin:0;color:var(--clay)}
+.eyebrow{font-size:14px;letter-spacing:.4px;color:var(--glow);font-weight:600}
 /* Sign-in */
-#loginScreen{min-height:100vh;min-height:100dvh;background:var(--deep);color:#f4ead7;display:grid;grid-template-columns:1.2fr 1fr}
-.loginart{position:relative;overflow:hidden}.loginart svg{position:absolute;inset:0;width:100%;height:100%}
-.logincard{padding:clamp(28px,6vw,72px);display:flex;flex-direction:column;justify-content:center;max-width:520px;width:100%;position:relative}
-.logincard h1{font-size:clamp(36px,5vw,52px)}.logincard .lede{color:#cdbfa5;margin:14px 0 26px;max-width:32ch}
-.logincard input{background:#f8f1e2;color:var(--ink);border-color:transparent;margin-bottom:14px}.logincard .btn{background:var(--lamp);color:#2a1c05}.logincard .btn:hover:not(:disabled){background:#ffcb78}
-.logincard .btn.quiet{background:transparent;color:#f4ead7;box-shadow:inset 0 0 0 1.5px #5b6b89}.logincard .link{color:#e9cf9c}.logincard .status{color:#d9ccb3}.logincard .status.error{color:#ffc0a8}
+#loginScreen{min-height:100vh;min-height:100dvh;background:var(--deep);display:grid;place-items:center;padding:28px 18px;position:relative;isolation:isolate}
+.loginart{position:absolute;inset:0;overflow:hidden;z-index:-1}.loginart svg{position:absolute;inset:0;width:100%;height:100%}
+.logincard{width:min(100%,440px);background:var(--paper);padding:34px 36px 24px;border-top:5px solid var(--lamp);box-shadow:0 24px 70px #0007}
+.logincard h1{font-size:clamp(33px,8vw,41px);color:var(--night);margin:16px 0 10px;line-height:1.08}.logincard .lede{font:16.5px/1.55 var(--serif);color:var(--soft);margin:0 0 20px;padding-bottom:20px;border-bottom:1px solid var(--line)}.logincard input{margin-bottom:14px}.loginacts{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:4px}.logincard .btn{padding-left:10px;padding-right:10px}
 /* Frame */
-.top{background:var(--night);color:#f4ead7}.topin{max-width:1080px;margin:auto;padding:12px 24px;display:flex;align-items:center;gap:26px}
-.brand{font:600 20px/1.1 var(--serif);color:inherit;text-decoration:none;white-space:nowrap}
-.nav{display:flex;gap:4px;margin-left:auto}.nav a{color:#d6c9b0;text-decoration:none;padding:10px 13px;border-radius:999px;font-size:15.5px;display:flex;align-items:center;gap:7px}.nav a:hover{color:#fff}.nav a[aria-current]{background:#ffffff17;color:var(--lamp)}.nav svg{display:none}
-.top .out{border:0;background:none;color:#b9ad97;font-size:14.5px;padding:10px 0;min-height:40px}
-main{max-width:1080px;margin:auto;padding:0 24px 90px}.page{display:none}.page.on{display:block}
-.pagehead{padding:44px 0 22px;max-width:40rem}.pagehead h1{font-size:clamp(30px,4.6vw,42px)}.pagehead p{margin:12px 0 0;color:var(--soft)}
-/* Home */
-.night{background:var(--night);color:#f4ead7;position:relative;overflow:hidden;margin:0 calc(50% - 50vw);isolation:isolate}
-.night [data-scene]>svg{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
-.nightin{max-width:1080px;margin:auto;padding:clamp(44px,8vw,92px) 24px clamp(150px,20vw,210px)}
-.night h1{font-size:clamp(36px,6.4vw,62px);max-width:13ch}.night .lede{color:#d3c6ac;max-width:36ch;margin:16px 0 26px;font-size:18px}
-.askbox{max-width:540px}.askbox label{color:#f4ead7}.askbox textarea{border-color:transparent;background:#f8f1e2;min-height:92px}.askbox .btn{background:var(--lamp);color:#2a1c05}.askbox .btn:hover:not(:disabled){background:#ffcb78}
-.people{display:grid;align-items:start;grid-template-columns:repeat(3,1fr);gap:28px;padding:52px 0 40px}
-.person{border:0;background:none;padding:0;text-align:left;display:block}.person .art{display:block;border-radius:18px;overflow:hidden;aspect-ratio:5/4}.person svg{display:block;width:100%;height:100%}
-.person strong{display:block;font:600 24px/1.2 var(--serif);margin:14px 0 4px}.person span.d{color:var(--soft);font-size:16px;line-height:1.45;display:block}.person:hover strong{color:var(--clay2)}
-.shelf{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:30px;padding:34px 0 10px}.shelf h2{font-size:26px}
-/* Talk */
-.pick{display:flex;gap:10px;flex-wrap:wrap}.pick button{display:flex;align-items:center;gap:10px;border:1.5px solid var(--line);background:transparent;border-radius:999px;padding:5px 18px 5px 5px;min-height:50px;font-weight:600}
-.pick .face,.who .face{width:38px;height:38px;border-radius:50%;overflow:hidden;flex:none;display:block}.pick .face svg,.who .face svg{width:100%;height:100%;display:block;transform:scale(1.35)}.pick button[aria-pressed=true]{background:var(--night);color:#f8efdd;border-color:var(--night)}
-.talk{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:44px;margin-top:22px}.talk aside{font-size:15.5px}
-.chat{display:flex;flex-direction:column;gap:24px;padding:8px 0 22px}
-.said{max-width:88%}.said.you{align-self:flex-end;background:#dccaa9;border-radius:18px 18px 4px 18px;padding:12px 17px;white-space:pre-wrap}
-.said.ai .words{font-family:var(--serif);font-size:19px;line-height:1.55}.said.ai .words p:last-child{margin-bottom:0}.said.plain{background:#fffdf8;border-left:0;border-radius:16px;padding:18px 20px;box-shadow:0 0 0 2px var(--clay)}.said.plain .words{font-family:var(--sans);font-size:17px}
-.who{display:flex;align-items:center;gap:10px;font-size:14.5px;margin-bottom:8px;color:var(--soft)}.who b{color:var(--ink);font-size:16px}
-.ground{font-size:14px;color:var(--soft);margin:8px 0 0}.thinking .words{color:var(--soft);font-style:italic}
-.starters{display:flex;flex-direction:column;align-items:flex-start;gap:8px;margin-top:4px}.starters button{border:0;background:#fffaf0;border-radius:14px;padding:11px 16px;text-align:left;min-height:44px;color:var(--clay2)}.starters button:hover{background:#fff}
-.saved{display:flex;align-items:center;gap:8px;border-top:1px solid var(--line);padding:4px 0}.saved button:first-child{flex:1;min-width:0;border:0;background:none;text-align:left;padding:8px 0;line-height:1.35}.saved button:first-child span{display:block;font-size:13.5px;color:var(--soft)}.saved .del{border:0;background:none;color:var(--soft);font-size:14px;padding:10px 4px;min-height:44px}.saved .cur{font-weight:650}
-aside h2{font-size:19px;margin-bottom:8px}
-/* Passage */
-.passage{background:var(--paper);border-radius:18px;padding:22px 24px;margin:14px 0 0}.passage blockquote{margin:6px 0 12px;font:500 20px/1.5 var(--serif);text-wrap:pretty}
-.layer{font-size:14px;font-weight:700;color:var(--clay2);margin:0}.cite{font-size:15px;margin:0 0 6px}.passage details{font-size:15px;color:var(--soft)}.passage summary{cursor:pointer;padding:8px 0;min-height:40px;color:var(--clay2)}.passage .row{margin-top:4px}
-.word{background:var(--paper);border-radius:22px;overflow:hidden;margin:20px 0 8px}.word .said1{background:var(--night);color:#f8efdd;padding:clamp(24px,5vw,44px)}.word blockquote{margin:10px 0 18px;font:500 clamp(22px,3.4vw,30px)/1.4 var(--serif);text-wrap:pretty}.word .said1 .layer{color:var(--lamp)}.word .said1 .cite{color:#d3c6ac}.word .said1 a{color:#f0cf95}
-.word .rest{padding:clamp(20px,4vw,34px) clamp(24px,5vw,44px)}.word .sit{font:500 clamp(21px,3vw,26px)/1.35 var(--serif);margin:4px 0 6px}.word .rest section+section{margin-top:24px}
-.filters{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}.filters button{border:1.5px solid var(--line);background:transparent;border-radius:999px;padding:8px 16px;min-height:44px}.filters button[aria-pressed=true]{background:var(--night);border-color:var(--night);color:#f8efdd}
-.further{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:16px}.further h3{font-size:19px;margin-bottom:6px}.further p{font-size:15.5px}
-dl.plainwords{display:grid;grid-template-columns:max-content 1fr;gap:8px 22px;margin:14px 0 0}dl.plainwords dt{font:600 18px var(--serif)}dl.plainwords dd{margin:0}
-.section{padding-top:46px}.section>h2{font-size:27px}
+header.top{background:var(--night);color:#fff;border-bottom:4px solid var(--lamp)}.head{max-width:1120px;margin:auto;padding:17px 22px;display:flex;align-items:center;gap:15px}
+.seal{width:49px;height:49px;border:1px solid var(--glow);border-radius:50%;display:grid;place-items:center;color:var(--glow);flex:none}.seal svg{width:31px}.logincard .seal{color:var(--clay);border-color:var(--lamp)}
+.brand{font:700 clamp(20px,3vw,27px)/1.15 var(--serif);color:inherit;text-decoration:none;display:block}.tag{font-size:14px;color:#c9c3b4;margin-top:3px}
+.headnote{margin-left:auto;text-align:right;font-size:14px;line-height:1.35;color:#c9c3b4;border-right:1px solid #ffffff30;padding-right:16px}.out{background:transparent;color:#f3eee2;border:1px solid #ffffff55;border-radius:2px;padding:8px 13px;font-size:14px;font-weight:650;white-space:nowrap;min-height:40px}.out:hover{background:#ffffff14}
+.topnav{background:var(--deep);position:sticky;top:0;z-index:20}.topnavin{max-width:1120px;margin:auto;padding:0 22px;display:flex;justify-content:space-between;gap:6px}
+.topnav a{color:#d3cbb9;text-decoration:none;font-size:14.5px;font-weight:650;padding:13px 3px 10px;border-bottom:3px solid transparent}.topnav a:hover{color:#fff}.topnav a[aria-current]{color:#fff;border-color:var(--lamp)}
+main{max-width:1120px;margin:auto;padding:26px 22px 60px}.page{display:none}.page.on{display:block}
+/* Heroes */
+.hero{color:#fff;border-radius:3px;padding:clamp(26px,4.5vw,46px);margin-bottom:22px;position:relative;overflow:hidden;isolation:isolate;background:linear-gradient(115deg,var(--h1,#14213a),var(--h2,#35507a))}
+.hero h1{font-size:clamp(31px,5vw,47px);max-width:850px;margin:10px 0 11px}.hero p{max-width:62ch;margin:0;color:#f2ebdd}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.chips span{border:1px solid #ffffff45;padding:5px 11px;font-size:14px;color:#f6efdf}
+.homehero{padding-bottom:clamp(150px,17vw,190px);margin-bottom:0}.homehero>[data-scene]>svg{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.dash{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:-92px 20px 0;position:relative}
+.dashcard{display:flex;align-items:center;gap:16px;text-align:left;background:var(--paper);border:1px solid var(--line);border-top:3px solid var(--lamp);border-radius:2px;padding:17px 18px;box-shadow:0 5px 18px #14213a1c}.dashcard:hover{background:#fff}.dashcard strong{display:block;font:700 21px/1.2 var(--serif);color:var(--night)}.dashcard .d{display:block;font-size:15px;color:var(--soft);line-height:1.42;margin-top:3px}.dashcard.full{grid-column:1/-1}
+.face{border-radius:50%;overflow:hidden;flex:none;display:block;border:2px solid var(--lamp)}.face svg{width:100%;height:100%;display:block}.dashcard .face{width:62px;height:62px}.dashcard.full .face{width:74px;height:74px}
+/* Panels */
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:20px;align-items:start}.maincol,.sidecol{min-width:0}
+.panel{background:var(--paper);border:1px solid var(--line);border-top:3px solid var(--dusk);padding:22px;margin-bottom:18px}.panel h2{font-size:24px;color:var(--night);margin-bottom:8px}.sidecol .panel h2,.panel.sub h2{font-size:20px}.panel.sub{background:var(--wash);margin:20px 0 0}
+.sidecard{background:var(--night);color:#efe8d9;padding:20px;margin-bottom:18px;border-top:3px solid var(--lamp)}.sidecard h2{font-size:21px;margin-bottom:6px}.sidecard p{font-size:15px;color:#cfc8b8}.sidecard button{display:block;width:100%;text-align:left;background:#ffffff0f;border:1px solid #ffffff2e;border-radius:2px;color:#fff;padding:11px 13px;margin-top:8px;font-size:15px;line-height:1.4;min-height:44px}.sidecard button:hover{background:#ffffff20}
+.rolehead{display:flex;align-items:center;gap:16px;margin-bottom:14px}.rolehead .face{width:78px;height:78px;border-width:3px}.rolehead h2{margin:0 0 2px}.rolehead p{margin:0;color:var(--soft);font-size:15px;line-height:1.4}
+.rolenote{background:var(--wash);border-left:3px solid var(--lamp);padding:11px 14px;font-size:14.5px;line-height:1.5;margin:0 0 16px}
+.notice{font-size:14.5px;line-height:1.5;color:var(--soft);border-top:1px solid var(--line);padding-top:14px;margin:18px 0 0}
+/* Chat */
+.chat{display:flex;flex-direction:column;gap:13px;margin:0 0 18px}.said{max-width:92%;padding:14px 17px;scroll-margin-top:70px}.said.you{align-self:flex-end;background:var(--night);color:#fff;white-space:pre-wrap}
+.said.ai{align-self:flex-start;background:#f7efdf;border-left:4px solid var(--lamp)}.said.ai .words{font:17.5px/1.6 var(--serif)}.said.ai .words p:last-child{margin-bottom:0}
+.said.plain{background:#fff;border:2px solid var(--clay)}.said.plain .words{font:16.5px/1.6 var(--sans)}
+.who{display:flex;align-items:center;gap:10px;font-size:14px;margin-bottom:8px;color:var(--soft);line-height:1.35}.who b{color:var(--night);font-size:15.5px}.who .face{width:36px;height:36px}
+.ground{font-size:14px;color:var(--soft);margin:11px 0 0;padding-top:9px;border-top:1px solid var(--line)}.ground button{border:0;background:none;padding:5px 0;min-height:36px;text-align:left;color:var(--clay2);text-decoration:underline;text-underline-offset:3px;display:block}.thinking .words{color:var(--soft);font-style:italic}
+.saved{display:flex;align-items:center;gap:6px;border-top:1px solid var(--line);padding:3px 0}.saved button:first-child{flex:1;min-width:0;border:0;background:none;text-align:left;padding:8px 4px;line-height:1.35;font-size:15px}.saved button:first-child:hover,.saved .cur{background:var(--wash)}.saved button:first-child span{display:block;font-size:14px;color:var(--soft)}.saved .del{border:0;background:none;color:#7b3426;font-size:14px;padding:10px 4px;min-height:44px}.saved .cur{font-weight:650}
+.scroller{max-height:360px;overflow:auto}
+/* Passages */
+.passage{background:#fff;border:1px solid var(--line);border-left:4px solid var(--lamp);padding:17px 19px;margin:12px 0 0;scroll-margin-top:110px}.passage blockquote,.passage .retold{margin:5px 0 10px;font:19px/1.52 var(--serif);text-wrap:pretty}.passage.lit{background:#fff3d9}
+.layer{font-size:14px;font-weight:700;color:var(--clay2);margin:0}.cite{font-size:15px;margin:0 0 4px}.passage details{font-size:15px;color:var(--soft)}.passage summary{cursor:pointer;padding:8px 0;min-height:40px;color:var(--clay2)}.passage details p{margin-bottom:.6em}
+.word{border:1px solid var(--line);border-top:3px solid var(--lamp);background:var(--paper);margin:0 0 18px;scroll-margin-top:70px}.word .said1{background:var(--night);color:#f8efdd;padding:clamp(22px,4vw,36px)}.word blockquote,.word .retold{margin:9px 0 16px;font:clamp(21px,3vw,27px)/1.42 var(--serif);text-wrap:pretty}.word .said1 .layer{color:var(--glow)}.word .said1 .cite{color:#d3c6ac}.word .said1 a{color:var(--glow)}
+.word .rest{padding:clamp(20px,3.6vw,32px) clamp(22px,4vw,36px)}.word .sit{font:clamp(20px,2.7vw,24px)/1.38 var(--serif);margin:4px 0 6px;color:var(--night)}.word .rest section+section{margin-top:22px}
+.tabs,.filters{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}.tabs button,.filters button{background:var(--wash);border:1px solid #cdbf9f;border-radius:2px;color:var(--night);padding:9px 14px;font-weight:700;font-size:15px;min-height:44px}.tabs button[aria-pressed=true],.filters button[aria-pressed=true]{background:var(--night);color:#fff;border-color:var(--night);border-bottom:3px solid var(--lamp)}.filters button{font-weight:600}
+.entry{border-top:1px solid var(--line);padding:15px 0}.entry h3{font-size:18.5px;color:var(--night)}.entry p{font-size:15.5px;margin:4px 0}.entry .small{margin:2px 0}
+dl.plainwords{display:grid;grid-template-columns:max-content 1fr;gap:9px 22px;margin:14px 0 0}dl.plainwords dt{font:700 17px var(--serif);color:var(--night)}dl.plainwords dd{margin:0}
 /* Journal */
-.journal{display:grid;grid-template-columns:270px minmax(0,1fr);gap:40px}.jitem{display:block;width:100%;border:0;border-top:1px solid var(--line);background:none;text-align:left;padding:12px 0;line-height:1.35}.jitem strong{display:block}.jitem span{font-size:14px;color:var(--soft);display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.jitem[aria-current]{color:var(--clay2)}
-.jmeta{display:grid;grid-template-columns:1fr 180px;gap:14px;margin-bottom:14px}#journalBody{min-height:44vh;font:18px/1.65 var(--serif);background:var(--paper)}
-footer{border-top:1px solid var(--line);margin-top:60px;padding-top:18px}
-dialog{border:0;border-radius:22px;padding:clamp(22px,5vw,38px);max-width:600px;width:calc(100% - 28px);max-height:88dvh;overflow:auto;background:var(--paper);color:var(--ink)}dialog::backdrop{background:#0d1729cc}dialog h2{font-size:27px;margin-bottom:12px}dialog h3{font-size:19px;margin:20px 0 6px}dialog ul{padding-left:20px;margin:0}dialog li{margin-bottom:9px}
-.vaultcode{font:700 19px/1.7 ui-monospace,Menlo,monospace;background:var(--sand);border-radius:12px;padding:14px;text-align:center;user-select:all}.vaultcheck{display:flex;gap:10px;align-items:center;margin:14px 0 0;font-weight:500;min-height:44px}.vaultcheck input{width:22px;height:22px;flex:none}
-@media(max-width:820px){.talk,.journal,.shelf{grid-template-columns:minmax(0,1fr);gap:26px}.further{grid-template-columns:1fr;gap:22px}#loginScreen{grid-template-columns:1fr;grid-template-rows:minmax(170px,30vh) auto}.logincard{max-width:none;justify-content:flex-start;padding-top:24px}}
+.journal{display:grid;grid-template-columns:260px minmax(0,1fr);gap:22px}#journalList{max-height:520px;overflow:auto;border-top:1px solid var(--line)}.jitem{display:block;width:100%;border:0;border-bottom:1px solid var(--line);border-left:3px solid transparent;background:none;text-align:left;padding:11px 10px;line-height:1.35}.jitem:hover{background:var(--wash)}.jitem strong{display:block;font:700 16px var(--serif);color:var(--night)}.jitem span{font-size:14px;color:var(--soft);display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.jitem[aria-current=true]{background:var(--wash);border-left-color:var(--lamp)}
+.jmeta{display:grid;grid-template-columns:1fr 175px;gap:12px;margin-bottom:12px}#journalBody{min-height:360px;font:17px/1.72 var(--serif);background:#fffefa}
+footer{border-top:1px solid #cfc0a2;margin-top:34px;padding-top:16px}
+dialog{border:0;border-top:5px solid var(--lamp);padding:clamp(22px,5vw,36px);max-width:600px;width:calc(100% - 28px);max-height:88dvh;overflow:auto;background:var(--paper);color:var(--ink)}dialog::backdrop{background:#0d1729cc}dialog h2{font-size:26px;margin-bottom:12px;color:var(--night)}dialog h3{font-size:19px;margin:20px 0 6px}dialog ul{padding-left:20px;margin:0}dialog li{margin-bottom:9px}
+.vaultcode{font:700 19px/1.7 ui-monospace,Menlo,monospace;background:var(--sand);padding:14px;text-align:center;user-select:all}.vaultcheck{display:flex;gap:10px;align-items:center;margin:14px 0 0;font-weight:500;min-height:44px}.vaultcheck input{width:22px;height:22px;flex:none}
+@media(max-width:900px){.headnote{display:none}.out{margin-left:auto}.topnav a{font-size:14px}}
+@media(max-width:820px){.layout,.journal{grid-template-columns:minmax(0,1fr)}#journalList{max-height:230px}}
+@media(max-width:700px),(pointer:coarse){.keyhint{display:none}}
 @media(max-width:700px){
-body{font-size:17px}main{padding:0 18px 110px}.topin{padding:10px 18px}.top .out{margin-left:auto}
-.nav{position:fixed;z-index:20;left:0;right:0;bottom:0;background:var(--night);margin:0;padding:6px 6px calc(6px + env(safe-area-inset-bottom));justify-content:space-around;gap:0}.nav a{flex:1;flex-direction:column;gap:2px;font-size:12.5px;padding:7px 2px;border-radius:12px}.nav a[aria-current]{background:none}.nav svg{display:block;width:23px;height:23px}
-.nightin{padding-left:18px;padding-right:18px;padding-bottom:140px}.people{grid-template-columns:1fr;gap:20px;padding:34px 0 22px}.person{display:grid;grid-template-columns:104px 1fr;gap:16px;align-items:center}.person .art{aspect-ratio:1}.person strong{margin:0 0 3px;font-size:22px}
-.pagehead{padding:30px 0 18px}.said{max-width:94%}.jmeta{grid-template-columns:1fr}.pick{flex-wrap:nowrap;overflow-x:auto;margin:0 -18px;padding:4px 18px}.pick{gap:6px}.pick button{flex:none;font-size:15px;padding-right:12px;gap:7px;min-height:44px}.pick .face{width:32px;height:32px}dl.plainwords{grid-template-columns:1fr;gap:2px}dl.plainwords dd{margin-bottom:12px}}
-@media(prefers-reduced-motion:no-preference){.word{animation:rise .5s ease-out}@keyframes rise{from{opacity:0;transform:translateY(14px)}}}
+.tag{display:none}.head{padding:9px 14px;gap:10px}.seal{width:36px;height:36px}.seal svg{width:23px}.logincard .seal{width:46px;height:46px}.brand{font-size:19px}
+.topnavin{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;padding:0 3px}.topnav a{font-size:clamp(12px,3.4vw,14px);text-align:center;padding:10px 0 7px;min-height:41px}
+main{padding:12px 12px 40px}.panel{padding:16px}
+.hero:not(.homehero){padding:13px 16px;margin-bottom:12px}.hero:not(.homehero) h1{font-size:20px;line-height:1.25;margin:0}.hero:not(.homehero) p,.hero:not(.homehero) .eyebrow,.hero:not(.homehero) .chips{display:none}
+.homehero{padding:26px 18px 235px}.homehero h1{font-size:32px}.homehero p{font-size:16px}.dash{grid-template-columns:minmax(0,1fr);gap:9px;margin:-84px 8px 0}.dashcard{padding:12px 14px;gap:13px}.dashcard .face,.dashcard.full .face{width:54px;height:54px}.dashcard strong{font-size:19px}
+.rolehead{gap:12px;margin-bottom:11px}.rolehead .face{width:58px;height:58px}.rolenote{padding:9px 12px;margin-bottom:12px}.said{max-width:100%;scroll-margin-top:100px}.said.you{max-width:92%}.word,.passage{scroll-margin-top:100px}
+#talkAsk,#wordAsk{min-height:82px}.jmeta{grid-template-columns:1fr}#journalBody{min-height:44vh}dl.plainwords{grid-template-columns:1fr;gap:2px}dl.plainwords dd{margin-bottom:12px}.logincard{padding:26px 22px 20px}}
+@media(prefers-reduced-motion:no-preference){.word{animation:rise .5s ease-out}@keyframes rise{from{opacity:0;transform:translateY(12px)}}}
 </style>
 </head>
 <body>
 <section id="loginScreen">
  <div class="loginart" data-scene aria-hidden="true"></div>
- <div class="logincard">
+ <div class="logincard"><div class="seal" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><path d="M12 54V28a20 20 0 0 1 40 0v26"/><path d="M8 54h48"/><path d="M32 14c-4 5-5 8-5 11a5 5 0 0 0 10 0c0-3-1-6-5-11z"/><path d="M30 38c4 4-7 5-4 9 2 3 9 3 8 7"/><path d="M38 38c5 5-3 6 0 10 2 2 5 3 5 6"/></svg></div>
   <h1>The Rule and the Road</h1>
-  <p class="lede">Benedict wrote a rule for staying put. Francis took to the road. Read them in their own words, and talk it over.</p>
+  <p class="lede">Five teachers from fifteen centuries, in plain English. Read them, question them, and write down what stays with you.</p>
   <div id="loginFields" class="hidden">
    <label for="authEmail">Email</label><input id="authEmail" type="email" autocomplete="email" autocapitalize="off">
    <label for="authPassword">Password</label><input id="authPassword" type="password" autocomplete="current-password">
-   <div class="row" style="margin-top:4px"><button class="btn" id="signInBtn" type="button" disabled>Sign in</button><button class="btn quiet" id="createAccountBtn" type="button" disabled>Create account</button></div>
+   <div class="loginacts"><button class="btn" id="signInBtn" type="button" disabled>Sign in</button><button class="btn quiet" id="createAccountBtn" type="button" disabled>Create account</button></div>
    <button class="link" id="resetPasswordBtn" type="button" disabled>Forgot your password?</button>
   </div>
   <div id="verifyBox" class="hidden">
-   <h2 style="font-size:25px;margin-bottom:10px">Check your email</h2>
+   <h2 style="font-size:23px;margin-bottom:10px">Check your email</h2>
    <p>We sent a link to <strong id="verifyEmail"></strong>. Open it, then come back here. If you don’t see it, look in your spam folder.</p>
    <div class="row"><button class="btn" id="verifiedBtn" type="button">I’ve opened the link</button><button class="btn quiet" id="resendBtn" type="button">Send it again</button></div>
    <button class="link" id="verifyOut" type="button">Use a different email</button>
@@ -111,47 +112,51 @@ body{font-size:17px}main{padding:0 18px 110px}.topin{padding:10px 18px}.top .out
  </div>
 </section>
 <div id="appShell" class="hidden">
-<header class="top"><div class="topin"><a class="brand" href="#home" data-to="home">The Rule and the Road</a>
-<nav class="nav" aria-label="Main">
-<a href="#home" data-to="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20V11l8-7 8 7v9M10 20v-6h4v6"/></svg>Home</a>
-<a href="#word" data-to="word"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3c-3 4-4 6-4 8a4 4 0 0 0 8 0c0-2-1-4-4-8zM6 19h12M9 15.500v3.500M15 15.500v3.500"/></svg>A word</a>
-<a href="#talk" data-to="talk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5h16v11H10l-5 4v-4H4z"/></svg>Talk</a>
-<a href="#sources" data-to="sources"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 6c-2-1.500-5-2-8-1.500V19c3-.5 6 0 8 1.500 2-1.500 5-2 8-1.500V4.500C17 4 14 4.500 12 6zm0 0v14"/></svg>Sources</a>
-<a href="#journal" data-to="journal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3h12v18H6zM9 3v18M12 8h3.500M12 12h3.500"/></svg>Journal</a>
-</nav><button class="out" id="signOutBtn" type="button">Sign out</button></div></header>
+<header class="top"><div class="head"><div class="seal" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><path d="M12 54V28a20 20 0 0 1 40 0v26"/><path d="M8 54h48"/><path d="M32 14c-4 5-5 8-5 11a5 5 0 0 0 10 0c0-3-1-6-5-11z"/><path d="M30 38c4 4-7 5-4 9 2 3 9 3 8 7"/><path d="M38 38c5 5-3 6 0 10 2 2 5 3 5 6"/></svg></div><div><a class="brand" href="#home" data-to="home">The Rule and the Road</a><div class="tag">Five teachers, their books, and your questions</div></div><div class="headnote">An independent<br>study resource</div><button class="out" id="signOutBtn" type="button">Sign out</button></div></header>
+<nav class="topnav" aria-label="Main"><div class="topnavin"><a href="#home" data-to="home">Home</a><a href="#word" data-to="word">A Word</a><a href="#augustine" data-to="augustine">Augustine</a><a href="#benedict" data-to="benedict">Benedict</a><a href="#dominic" data-to="dominic">Dominic</a><a href="#francis" data-to="francis">Francis</a><a href="#josemaria" data-to="josemaria">Josemaría</a><a href="#historian" data-to="historian">Historian</a><a href="#sources" data-to="sources">Sources</a><a href="#journal" data-to="journal">Journal</a></div></nav>
 <main>
 <section class="page" id="p-home">
- <div class="night"><div data-scene style="display:contents"></div><div class="nightin"><h1>What are you facing?</h1><p class="lede">Describe it in a sentence or two. You’ll get one short, real passage, what it meant then, and a question to sit with.</p>
- <div class="askbox"><label for="homeAsk">In your own words</label><textarea id="homeAsk" maxlength="4000" placeholder="I snapped at someone at work and I can’t let it go."></textarea><div class="row"><button class="btn" id="homeGo" type="button">Bring me a word</button></div></div></div></div>
- <div class="people" id="people"></div>
- <svg class="ruleroad" viewBox="0 0 1000 26" preserveAspectRatio="none" aria-hidden="true"><path d="M0 13H520c60 0 70-10 130-9s70 19 140 17 90-15 210-9" fill="none" stroke="currentColor" stroke-width="1.6" vector-effect="non-scaling-stroke"/></svg>
- <div class="shelf"><div><h2>From the shelf today</h2><p class="small" style="margin-top:8px">A passage chosen by the calendar. The AI has no part in it.</p></div><div id="today"></div></div>
- <div id="installBox" class="passage" hidden><h2 style="font-size:21px;margin-bottom:8px">Keep it on your home screen</h2><div id="installSteps"></div></div>
+ <div class="hero homehero"><div data-scene style="display:contents"></div><div class="eyebrow">An independent place for old wisdom and honest history</div><h1>Five teachers. Fifteen centuries. Your question.</h1><p>Bring them a question about work, anger, money, love or God. See what the sources say, and what is still argued about.</p></div>
+ <div class="dash" id="people"></div>
+ <section class="panel" style="margin-top:24px"><h2>From the shelf today</h2><p class="small">A passage chosen by the calendar. The AI has no part in it.</p><div id="today"></div></section>
+ <section id="installBox" class="panel" hidden><h2>Keep it on your home screen</h2><div id="installSteps"></div></section>
 </section>
 <section class="page" id="p-word">
- <div class="pagehead"><h1>Bring me a word</h1><p>Visitors used to walk for days to ask a monk for “a word,” meaning one short thing to live by. Say what you’re facing and get one.</p></div>
- <div style="max-width:640px"><label for="wordAsk">What are you facing?</label><textarea id="wordAsk" maxlength="4000"></textarea><div class="row"><button class="btn" id="wordGo" type="button">Bring me a word</button></div><p class="status" id="wordStatus" role="status"></p></div>
- <div id="wordOut" style="max-width:760px" aria-live="polite"></div>
- <div class="section" style="max-width:640px"><h2>Words you’ve been given</h2><div id="wordSaved" style="margin-top:10px"></div></div>
+ <div class="hero" style="--h1:#14213a;--h2:#3a4c74"><div class="eyebrow">One short saying, and one question</div><h1>Bring me a word</h1><p>People once walked for days to ask a monk for “a word,” meaning one short thing to live by. Say what you’re facing and get yours.</p><div class="chips"><span>A real passage</span><span>What it meant then</span><span>One question</span></div></div>
+ <div class="layout"><div class="maincol">
+  <section class="panel"><div class="rolehead"><span class="face" data-face="word"></span><div><h2>What are you facing?</h2><p>A sentence or two is plenty.</p></div></div>
+  <label for="wordAsk">In your own words</label><textarea id="wordAsk" maxlength="4000" placeholder="I snapped at someone at work and I can’t let it go."></textarea><div class="row"><button class="btn" id="wordGo" type="button">Bring me a word</button><span class="keyhint">Press Return to send</span></div><p class="status" id="wordStatus" role="status"></p></section>
+  <div id="wordOut" aria-live="polite"></div></div>
+ <aside class="sidecol"><section class="sidecard"><h2>Or start here</h2><div id="wordStarters"></div></section><section class="panel"><h2>Words you’ve been given</h2><div id="wordSaved" class="scroller"></div></section></aside></div>
 </section>
 <section class="page" id="p-talk">
- <div class="pagehead"><h1>Talk it over</h1><p>These are AI interpretations, built from what each person wrote and what historians know. They are not the real people, and they can be wrong.</p></div>
- <div class="pick" id="pick" role="group" aria-label="Choose who to talk with"></div>
- <div class="talk"><div><div id="talkIntro"></div><div class="chat" id="chat" aria-live="polite"></div>
- <label for="talkAsk" id="talkLabel">Your message</label><textarea id="talkAsk" maxlength="6000"></textarea><div class="row"><button class="btn" id="talkGo" type="button">Send</button><button class="btn quiet" id="talkNew" type="button">Start a new conversation</button></div><p class="status" id="talkStatus" role="status"></p></div>
- <aside><h2 id="savedHead">Saved conversations</h2><div id="talkSaved"></div></aside></div>
+ <div class="hero" id="voiceHero"></div>
+ <div class="layout"><div class="maincol"><section class="panel">
+  <div class="rolehead"><span class="face" id="voiceFace"></span><div><h2 id="voiceName"></h2><p id="voiceSub"></p></div></div>
+  <p class="rolenote" id="voiceNote"></p>
+  <div id="talkIntro"></div><div class="chat" id="chat" aria-live="polite"></div>
+  <label for="talkAsk" id="talkLabel">What’s on your mind?</label><textarea id="talkAsk" maxlength="6000"></textarea><div class="row"><button class="btn" id="talkGo" type="button">Send</button><button class="btn quiet" id="talkNew" type="button">New conversation</button><span class="keyhint">Press Return to send · Shift+Return for a new line</span></div><p class="status" id="talkStatus" role="status"></p>
+  <section class="panel sub"><h2>Passages to read and reflect on</h2><p class="small" id="readNote"></p><div id="reading"></div></section>
+ </section></div>
+ <aside class="sidecol"><section class="sidecard"><h2>How would you like to begin?</h2><div id="starters"></div></section>
+  <section class="panel"><h2 id="savedHead">Past conversations</h2><div id="talkSaved" class="scroller"></div></section>
+  <section class="panel"><h2 id="worksHead"></h2><div id="voiceWorks"></div></section>
+  <section class="panel"><h2>A note on this resource</h2><p class="small">It is for study. It cannot speak for God, and it does not replace a pastor, a counselor, a doctor or emergency help.</p></section></aside></div>
 </section>
 <section class="page" id="p-sources">
- <div class="pagehead"><h1>Every source, and where to check it</h1><p>Each passage was compared word for word with the page it links to. The app’s quotations come only from this list.</p></div>
- <div class="filters" id="filters" role="group" aria-label="Show"></div><div style="max-width:420px"><label for="sourceSearch">Search the passages</label><input id="sourceSearch" type="search" autocomplete="off"></div>
- <div id="sourceList" style="max-width:760px;margin-top:18px"></div>
- <div class="section"><h2>Not quoted, and why</h2><div class="further" id="further"></div></div>
- <div class="section"><h2>Plain words for old ones</h2><dl class="plainwords"><dt>Monk</dt><dd>A man who lives under vows of prayer, usually settled in one community.</dd><dt>Friar</dt><dd>“Brother.” Like a monk, but on the move, living and preaching among ordinary people.</dd><dt>Rule</dt><dd>The written agreement a community lives by. It covers prayer, meals, sleep, work and quarrels.</dd><dt>Abbot</dt><dd>The elected head of a monastery. The word comes from “father.”</dd><dt>Cellarer</dt><dd>The monk in charge of food, tools and supplies.</dd><dt>Admonition</dt><dd>A short talk meant to correct or encourage.</dd><dt>Compunction</dt><dd>Being pricked by the truth about yourself, in a way that leads somewhere good.</dd><dt>Church Father</dt><dd>A title for early teachers whose writings shaped Christian belief. Augustine is one. Francis, who lived much later, is not.</dd></dl></div>
+ <div class="hero" style="--h1:#5a2a1c;--h2:#a3603c"><div class="eyebrow">Check everything</div><h1>Every source, and where to read it</h1><p>Each quotation was compared letter for letter with the page it links to. Retellings are in our own words and say so.</p></div>
+ <section class="panel"><div class="tabs" id="tabs" role="group" aria-label="What to look at"></div>
+ <div class="filters" id="filters" role="group" aria-label="Show"></div>
+ <div data-tab="passages"><div style="max-width:420px"><label for="sourceSearch">Search the passages</label><input id="sourceSearch" type="search" autocomplete="off"></div><div id="sourceList" style="margin-top:14px"></div></div>
+ <div data-tab="works" hidden><p class="small">What each of them wrote, and the main books others wrote about them. The links open the full text or its contents page.</p><div id="worksList"></div></div>
+ <div data-tab="further" hidden><p class="small">Famous things we leave out, or can only link to.</p><div id="further"></div></div>
+ <div data-tab="words" hidden><dl class="plainwords"><dt>Monk</dt><dd>A man who lives under vows of prayer, usually settled in one community.</dd><dt>Friar</dt><dd>“Brother.” Like a monk, but on the move among ordinary people.</dd><dt>Rule</dt><dd>The written agreement a community lives by: prayer, meals, sleep, work, quarrels.</dd><dt>Abbot</dt><dd>The elected head of a monastery. The word comes from “father.”</dd><dt>Cellarer</dt><dd>The monk in charge of food, tools and supplies.</dd><dt>Admonition</dt><dd>A short talk meant to correct or encourage.</dd><dt>Homily</dt><dd>A sermon, usually about a Bible reading.</dd><dt>Compunction</dt><dd>Being pricked by the truth about yourself, in a way that leads somewhere good.</dd><dt>Church Father</dt><dd>A title for early teachers whose writings shaped Christian belief. Augustine is one. Benedict is sometimes counted.</dd><dt>Lay person</dt><dd>A church member who is not a priest, monk or nun.</dd><dt>Opus Dei</dt><dd>Latin for “Work of God.” A Catholic institution, mostly of lay people, founded by Josemaría Escrivá in 1928.</dd><dt>Cathars</dt><dd>A Christian group in southern France in Dominic’s time, whom the Church called heretics.</dd><dt>Donatists</dt><dd>A rival Christian church in Augustine’s North Africa.</dd></dl></div></section>
 </section>
 <section class="page" id="p-journal">
- <div class="pagehead"><h1>Journal</h1><p>Only you can read this. It is locked before it leaves your device, and it is never sent to the AI.</p></div>
- <div class="journal"><div><button class="btn" id="journalNew" type="button">New entry</button><div style="margin:18px 0 10px"><label for="journalSearch">Find an entry</label><input id="journalSearch" type="search" autocomplete="off"></div><div id="journalList"></div></div>
- <div><div class="jmeta"><div><label for="journalTitle">Title (optional)</label><input id="journalTitle" type="text" maxlength="160"></div><div><label for="journalDate">Date</label><input id="journalDate" type="date"></div></div><label for="journalBody">Entry</label><textarea id="journalBody"></textarea><div class="row" style="justify-content:space-between"><span class="small" id="journalStatus" aria-live="polite">Entries save as you type.</span><button class="link" id="journalDelete" type="button">Delete entry</button></div></div></div>
+ <div class="hero" style="--h1:#33453a;--h2:#64805f"><div class="eyebrow">Private and locked</div><h1>Keep what stays with you</h1><p>Only you can read this. It is locked before it leaves your device, and it is never sent to the AI.</p></div>
+ <section class="panel"><div class="rolehead"><span class="face" data-face="journal"></span><div><h2>Journal</h2><p>Entries save as you type.</p></div></div>
+ <div class="journal"><div><button class="btn" id="journalNew" type="button">New entry</button><div style="margin:16px 0 12px"><label for="journalSearch">Find an entry</label><input id="journalSearch" type="search" autocomplete="off"></div><div id="journalList"></div></div>
+ <div><div class="jmeta"><div><label for="journalTitle">Title (optional)</label><input id="journalTitle" type="text" maxlength="160"></div><div><label for="journalDate">Date</label><input id="journalDate" type="date"></div></div><label for="journalBody">Entry</label><textarea id="journalBody"></textarea><div class="row" style="justify-content:space-between"><span class="small" id="journalStatus" aria-live="polite">Entries save as you type.</span><button class="link" id="journalDelete" type="button">Delete entry</button></div></div></div></section>
 </section>
 <footer class="small"><p>This app is for study. It does not replace a pastor, counselor or doctor. In the United States, call or text 988 in a crisis, or call 911 in an emergency.</p><p>Independent, and not connected with any church or religious order. <button class="link" data-privacy type="button" style="font-size:inherit">How your information is handled</button><br><span class="syncnote" role="status"></span></p></footer>
 </main></div>
@@ -181,34 +186,41 @@ const APP_NAME='The Rule and the Road';
 const WORKER_URL=(typeof workerUrl==='string'?workerUrl:'').trim().replace(/\/+$/,'');
 const LIBRARY=/*LIB*/;
 const FURTHER=/*FUR*/;
+const WORKS=/*WRK*/;
 const byId=new Map(LIBRARY.map(p=>[p.id,p]));
 const $=id=>document.getElementById(id);
 const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n};
 /*ART*/
 document.querySelectorAll('[data-scene]').forEach((n,i)=>{n.innerHTML=ART.scene.replace(/\b(sky|glow)\b(?=[")])/g,'$1'+i);});
-document.querySelector('.loginart svg').setAttribute('preserveAspectRatio','xMaxYMax slice');
-{const home=document.querySelector('.night svg'),phone=matchMedia('(max-width:700px)').matches;home.querySelectorAll('circle[fill="#f4e6c8"]').forEach(c=>{if(phone||+c.getAttribute('cx')<660)c.remove();});if(phone){home.setAttribute('viewBox','0 0 930 620');home.setAttribute('preserveAspectRatio','xMaxYMax slice');}}
+document.querySelectorAll('[data-face]').forEach(n=>{n.innerHTML=ART[n.dataset.face];});
+if(matchMedia('(max-width:700px)').matches)document.querySelectorAll('[data-scene]>svg').forEach(s=>{s.setAttribute('viewBox','420 0 780 620');s.setAttribute('preserveAspectRatio','xMidYMax slice');});
+// Stars keep clear of the words on the home page.
+document.querySelectorAll('.homehero circle[fill="#f4e6c8"]').forEach(c=>{if(+c.getAttribute('cx')<800||matchMedia('(max-width:700px)').matches)c.remove();});
 const VOICES={
-benedict:{name:'Benedict',short:'Running a house full of people, day after day',task:'voice_benedict',ai:'AI interpretation',intro:'Benedict (about 480 to 547) wrote a guide for monks sharing one house in Italy. Ask him about work, tempers, tiredness, being in charge, or beginning again.',starters:['I’m in charge of people and I’m tired of being the one who says no.','How do you pray when you have nothing to say?','What do you do with someone who keeps complaining?'],think:['Finishing a chore first…','Checking who is at the gate…','Choosing fewer words…']},
-francis:{name:'Francis',short:'Giving things up, getting close, travelling light',task:'voice_francis',ai:'AI interpretation',intro:'Francis of Assisi (about 1181 to 1226) gave up his family’s money and lived on the road with the poor. Ask him about fear, possessions, difficult people, or joy when things are hard.',starters:['There’s someone I keep avoiding.','Why give everything away? Wasn’t that reckless?','How were you joyful when you were so ill?'],think:['Shaking the dust off…','Looking for a dry place to sit…','Listening a little longer…']},
-historian:{name:'The Historian',short:'Context, disputes and the hard parts',task:'voice_historian',ai:'AI, speaking from the present day',intro:'The Historian is not a historical person. Ask how we know something, what scholars dispute, or about the parts of the story that are hard to like.',starters:['Did Francis write “make me an instrument of your peace”?','Is Benedict a Church Father?','How much of Benedict’s life story is legend?'],think:['Checking who wrote it down…','Comparing the dates…','Reading the footnotes…']}
+augustine:{name:'Augustine',years:'354 to 430',sub:'Bishop in North Africa. Confessions, City of God, and much more',short:'Restless hearts, bad habits, big questions',task:'voice_augustine',ai:'AI interpretation',colors:['#4a2434','#96573c'],eyebrow:'For restless hearts and big questions',head:'Bring the thing you can’t settle.',lede:'He chased success, love and arguments for thirty years, then wrote down where each one led. Ask him about habit, grief, power, time or God.',chips:['Confessions','City of God','Letters and sermons'],hello:'Sit down. I have been arguing with myself all morning and could use better company. What will not leave you alone?',starters:['I know what’s right and I still don’t do it.','What is City of God really about?','How do you pray when you can’t find words?'],think:['Arguing with himself…','Crossing out a line…','Looking for a shorter way to say it…']},
+benedict:{name:'Benedict',years:'about 480 to 547',sub:'He wrote one short Rule for people sharing a house',short:'Work, tempers, tired people, starting again',task:'voice_benedict',ai:'AI interpretation',colors:['#2c2622','#77593c'],eyebrow:'For daily life with other people',head:'Bring the ordinary trouble.',lede:'He ran a house full of difficult men and wrote down what worked. Ask him about work, tempers, being in charge, or beginning again.',chips:['Small steps','Steady days','Room for the weak'],hello:'Come in and shut the door, the heat gets out. What is the trouble?',starters:['I’m tired of being the one who says no.','What do you do with someone who keeps complaining?','How do I get back into a routine I dropped?'],think:['Finishing a chore first…','Checking who is at the gate…','Choosing fewer words…']},
+dominic:{name:'Dominic',years:'about 1170 to 1221',sub:'He sold his books, walked everywhere, and founded the Dominicans',short:'Listening, persuading, trusting people early',task:'voice_dominic',ai:'AI interpretation',colors:['#22262f','#5f6d7a'],eyebrow:'For hard conversations',head:'Talk first. Win later, or not at all.',lede:'He would rather sit up all night with someone than defeat them. He left only three short letters, so most of this comes from friars who knew him.',chips:['Ask first','Travel light','Share the work'],hello:'Walk with me, I think better that way. Who are you trying to reach?',starters:['How do I talk to someone who thinks I’m wrong?','When should I trust someone with real responsibility?','Did you really sell your books?'],think:['Walking a little further…','Asking himself first…','Tying a sandal…']},
+francis:{name:'Francis',years:'about 1181 to 1226',sub:'He gave up his family’s money and lived on the road with the poor',short:'Money, fear, getting close, joy in hard times',task:'voice_francis',ai:'AI interpretation',colors:['#6b2f1d','#c0774a'],eyebrow:'For when you are holding on too tight',head:'What are you walking around?',lede:'He gave everything away, then discovered that people were harder. Ask him about fear, possessions, difficult people, or joy when life is rough.',chips:['Own less','Get close','Go in peace'],hello:'Peace to you. Mind the step, I fell on it earlier. What are you carrying?',starters:['There’s someone I keep avoiding.','Why give everything away? Wasn’t that reckless?','How were you joyful when you were so ill?'],think:['Shaking the dust off…','Looking for a dry place to sit…','Listening a little longer…']},
+josemaria:{name:'Josemaría',years:'1902 to 1975',sub:'Josemaría Escrivá, a Spanish priest who founded Opus Dei',short:'Your job, small things, finishing what you start',task:'voice_josemaria',ai:'AI interpretation',colors:['#26362f','#6c7f58'],eyebrow:'For work that feels like only work',head:'Start with what’s on your desk.',lede:'He taught that an ordinary job, done well and with love, can be a way to God. Admired by many and criticized by others, he is the only modern voice here.',chips:['Ordinary work','Small things','Begin again'],hello:'Good, you are here, and there is work on the desk. Which part of today are you avoiding?',starters:['My job feels pointless.','I start things and never finish them.','How is doing the dishes a way to God?'],think:['Finishing the line he is on…','Straightening the desk…','Laying one more brick…'],more:' His books are under copyright, so the app retells and links to them. For Opus Dei and his critics, ask the Historian.'},
+historian:{name:'The Historian',years:'present day',sub:'Context, disputes and the hard parts',short:'What we know, how we know it, and what is disputed',task:'voice_historian',ai:'AI, speaking from the present day',colors:['#14213a','#4a6590'],eyebrow:'Ask how we know',head:'What really happened?',lede:'Not a historical person. Ask what the evidence is, what scholars dispute, or about the parts that are hard to like.',chips:['What a source says','What scholars think','What came later'],hello:'Ask me anything, and ask me how I know. If the answer is “nobody is sure,” I’ll say that.',starters:['Did Francis write “make me an instrument of your peace”?','Why is Josemaría Escrivá controversial?','How much of Benedict’s life story is legend?'],think:['Checking who wrote it down…','Comparing the dates…','Reading the footnotes…']}
 };
-const KIND_NAMES={benedict:'Benedict (AI)',francis:'Francis (AI)',historian:'The Historian (AI)',word:'A word'};
+const KIND_NAMES={augustine:'Augustine (AI)',benedict:'Benedict (AI)',dominic:'Dominic (AI)',francis:'Francis (AI)',josemaria:'Josemaría (AI)',historian:'The Historian (AI)',word:'A word'};
 /*HELPERS*/
 // ---- Passages on screen
 const outside=(url,text)=>{const a=el('a','',text);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a;};
 const open1=t=>(/^[a-z]/.test(t)?'…':'')+t+(/[.!?”]$/.test(t)?'':'…');
 const citeText=p=>p.who+', '+p.work+', '+p.place.charAt(0).toLowerCase()+p.place.slice(1);
+const quoted=p=>p.para?[el('p','layer','What a source says, retold in our words'),el('p','retold',p.text)]:[el('p','layer','What a source says'),el('blockquote','',open1(p.text))];
 function passageCard(p,opts={}){
-  const c=el('article','passage');c.append(el('p','layer','What a source says'),el('blockquote','',open1(p.text)));
+  const c=el('article','passage');c.append(...quoted(p));
   const cite=el('p','cite',citeText(p)+' ('+p.written+'). ');cite.append(outside(p.url,'Read it in place'));c.append(cite);
-  const d=el('details');d.append(el('summary','','What it meant then, and how we have it'),el('p','',p.then),el('p','',p.origin),el('p','','Translation: '+p.edition+'.'));if(opts.open)d.open=true;c.append(d);
+  const d=el('details');d.append(el('summary','','What it meant then, and how we have it'),el('p','',p.then),el('p','',p.origin),el('p','',(p.para?'':'Translation: ')+p.edition+'.'));if(opts.open)d.open=true;c.append(d);
   return c;
 }
-function toJournal(p,question){const entry={id:makeId(),title:citeText(p),date:localDay(),body:'“'+open1(p.text)+'”\n'+citeText(p)+'\n'+p.url+'\n\n'+(question?question+'\n\n':''),updated:Date.now()};if(!writeJournal([entry,...journalEntries()]))return;openEntry(entry.id);go('journal');jBody.focus();jBody.setSelectionRange(jBody.value.length,jBody.value.length);}
+function toJournal(p,question){const entry={id:makeId(),title:citeText(p),date:localDay(),body:(p.para?p.text+'\n(Our retelling, not a quotation.) ':'“'+open1(p.text)+'”\n')+citeText(p)+'\n'+p.url+'\n\n'+(question?question+'\n\n':''),updated:Date.now()};if(!writeJournal([entry,...journalEntries()]))return;openEntry(entry.id);go('journal');jBody.focus();jBody.setSelectionRange(jBody.value.length,jBody.value.length);}
 function wordCard(w){
   const p=byId.get(w.id);if(!p)return el('p','small','This passage is no longer in the library.');
-  const c=el('article','word'),top=el('div','said1');top.append(el('p','layer','What a source says'),el('blockquote','',open1(p.text)));const cite=el('p','cite',citeText(p)+' ('+p.written+'). ');cite.append(outside(p.url,'Read it in place'));top.append(cite);
+  const c=el('article','word'),top=el('div','said1');top.append(...quoted(p));const cite=el('p','cite',citeText(p)+' ('+p.written+'). ');cite.append(outside(p.url,'Read it in place'));top.append(cite);
   const rest=el('div','rest'),a=el('section'),b=el('section');a.append(el('p','layer','What it meant then'),el('p','',p.then),el('p','small',p.origin));
   b.append(el('p','layer',w.questionBy==='ai'?'A question to sit with, written by the AI':'A question to sit with'),el('p','sit',w.question));
   const row=el('div','row'),j=el('button','btn quiet','Write about this');j.type='button';j.onclick=()=>toJournal(p,w.question);row.append(j);b.append(row);rest.append(a,b);c.append(top,rest);return c;
@@ -222,17 +234,28 @@ function bubble(kind,t){
   const v=VOICES[kind],b=el('div','said ai'),who=el('div','who'),face=el('span','face');face.innerHTML=ART[t.speaker?'historian':kind];who.append(face);const label=el('span');label.append(el('b','',t.speaker||v.name),document.createElement('br'),document.createTextNode(t.speaker?'AI, stepping in because this needs a present-day voice':v.ai));who.append(label);b.append(who);
   const w=el('div','words');appendFormattedText(w,t.content);b.append(w);
   const sources=(t.sources||[]).map(id=>byId.get(id)).filter(Boolean);
-  if(sources.length)sources.forEach(p=>b.append(passageCard(p)));else b.append(el('p','ground','From the AI’s general knowledge. No checked passage was used.'));
+  const g=el('div','ground');if(sources.length){g.append(document.createTextNode('Checked passage, below:'));sources.forEach(p=>{const n=el('button','',citeText(p));n.type='button';n.onclick=()=>{const c=$('reading').querySelector('[data-id="'+p.id+'"]');if(!c)return;c.scrollIntoView({block:'start',behavior:'smooth'});c.classList.add('lit');setTimeout(()=>c.classList.remove('lit'),1800);};g.append(n);});}else g.textContent='From the AI’s general knowledge. No checked passage was used.';b.append(g);
   return b;
 }
 // ---- Talk
-let voice='benedict';const talkTurns={benedict:[],francis:[],historian:[]},talkBusy={},drafts={};
+let voice='benedict';const talkTurns=Object.fromEntries(Object.keys(VOICES).map(k=>[k,[]])),talkBusy={},drafts={};
 const chatBox=$('chat'),talkAsk=$('talkAsk');
+function dressPage(){
+  const v=VOICES[voice],h=$('voiceHero');h.style.setProperty('--h1',v.colors[0]);h.style.setProperty('--h2',v.colors[1]);
+  const chips=el('div','chips');v.chips.forEach(c=>chips.append(el('span','',c)));h.replaceChildren(el('div','eyebrow',v.eyebrow),el('h1','',v.head),el('p','',v.lede),chips);
+  $('voiceFace').innerHTML=ART[voice];$('voiceName').textContent=v.name;$('voiceSub').textContent=v.sub+' ('+v.years+')';
+  $('voiceNote').textContent=voice==='historian'?'This is an AI. It can be wrong, so check what matters to you against the sources.':'This is an AI interpretation, not the real '+v.name+'. The words are the AI’s own, and it can be wrong.'+(v.more||'');
+  $('starters').replaceChildren(...v.starters.map(q=>{const b=el('button','',q);b.type='button';b.onclick=()=>{talkAsk.value=q;sendTalk();};return b;}));
+  const mine=WORKS.filter(w=>w.voice===voice);$('worksHead').textContent=mine.length?'On the shelf':'Good things to ask about';
+  $('voiceWorks').replaceChildren(...(mine.length?mine.map(w=>{const p=el('p','small');p.append(outside(w.url,w.title),document.createTextNode(' ('+w.written+')'));return p;}):[el('p','small','Who wrote the Rule first, Dominic and the Inquisition, Augustine and force, Francis and the Sultan, Opus Dei and its critics, and what each church made of them later.')]));
+}
 function drawTalk(){
-  const v=VOICES[voice],list=talkTurns[voice];document.querySelectorAll('#pick button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.v===voice)));
-  $('talkIntro').replaceChildren();chatBox.replaceChildren();$('talkGo').disabled=!!talkBusy[voice];$('talkLabel').textContent=list.length?'Your reply':'Your message';$('savedHead').textContent='Saved with '+v.name.replace('The H','the H');
-  if(!list.length){$('talkIntro').append(el('p','',v.intro));const s=el('div','starters');v.starters.forEach(q=>{const b=el('button','',q);b.type='button';b.onclick=()=>{talkAsk.value=q;sendTalk();};s.append(b);});$('talkIntro').append(s);}
-  list.forEach(t=>chatBox.append(bubble(voice,t)));if(talkBusy[voice])chatBox.append(waiting(v));renderSaved(voice);
+  const v=VOICES[voice],list=talkTurns[voice];dressPage();
+  $('talkIntro').replaceChildren();chatBox.replaceChildren();$('talkGo').disabled=!!talkBusy[voice];$('talkLabel').textContent=list.length?'Your reply':'What’s on your mind?';
+  const hi=el('div','said ai hello'),who=el('div','who'),f=el('span','face');f.innerHTML=ART[voice];const l=el('span');l.append(el('b','',v.name),document.createElement('br'),document.createTextNode(v.ai));who.append(f,l);const w=el('div','words');w.append(el('p','',v.hello));hi.append(who,w);chatBox.append(hi);
+  list.forEach(t=>chatBox.append(bubble(voice,t)));if(talkBusy[voice])chatBox.append(waiting(v));
+  const ids=[...new Set(list.flatMap(t=>t.sources||[]))].map(id=>byId.get(id)).filter(Boolean).reverse();$('readNote').textContent=ids.length?'Every passage used in this conversation, newest first.':'Passages will collect here as you talk, each with a link to the source.';
+  $('reading').replaceChildren(...ids.map(p=>{const c=passageCard(p);c.dataset.id=p.id;return c;}));renderSaved(voice);
 }
 let thinkTimer=null;
 function waiting(v){const b=el('div','said ai thinking'),w=el('div','words',v.think[0]);let i=0;clearInterval(thinkTimer);thinkTimer=setInterval(()=>{if(!w.isConnected)return clearInterval(thinkTimer);w.textContent=v.think[++i%v.think.length];},2600);b.append(w);return b;}
@@ -249,9 +272,8 @@ async function sendTalk(){
   if(voice===kind){drawTalk();const mine=[...chatBox.querySelectorAll('.you')].pop();if($('p-talk').classList.contains('on')&&mine)mine.scrollIntoView({block:'start',behavior:'smooth'});}
 }
 for(const k of Object.keys(VOICES))chatUI[k]={busy:()=>!!talkBusy[k],show(c){talkTurns[k]=[...(c.turns||[])];if(voice===k)drawTalk();}};
-Object.entries(VOICES).forEach(([k,v])=>{
-  const b=el('button');b.type='button';b.dataset.v=k;const f=el('span','face');f.innerHTML=ART[k];b.append(f,document.createTextNode(v.name.replace('The ','')));b.onclick=()=>pickVoice(k);$('pick').append(b);
-  const p=el('button','person');p.type='button';const a=el('span','art');a.innerHTML=ART[k];const t=el('span');t.append(el('strong','',v.name),el('span','d',v.short));p.append(a,t);p.onclick=()=>{pickVoice(k);go('talk');};$('people').append(p);
+[['word','Bring me a word','Say what you’re facing. Get one short passage and one question.'],...Object.entries(VOICES).map(([k,v])=>[k,v.name,v.short]),['sources','Sources','Every passage, every book, and where to check it'],['journal','Journal','Private, locked, and only yours']].forEach(([k,name,d])=>{
+  const b=el('button','dashcard'+(k==='word'?' full':''));b.type='button';b.dataset.go=k;const f=el('span','face');f.innerHTML=ART[k];const t=el('span');t.append(el('strong','',name),el('span','d',d));b.append(f,t);b.onclick=()=>go(k);$('people').append(b);
 });
 $('talkGo').onclick=sendTalk;sendOnReturn(talkAsk,sendTalk);$('talkNew').onclick=()=>{startFresh(voice);talkAsk.focus();};
 // ---- Bring me a word
@@ -259,7 +281,7 @@ let wordBusy=false;
 chatUI.word={busy:()=>wordBusy,show(c){const out=$('wordOut');out.replaceChildren();const t=c.turns||[];if(!t.length)return;const last=t[t.length-1];if(last.word)out.append(wordCard(last.word));if(last.note)out.append(plainBubble(last.note));if(!last.word&&last.content)out.append(plainBubble(last.content));}};
 async function askWord(){
   const box=$('wordAsk'),q=box.value.trim();if(wordBusy)return;if(!q){setStatus('wordStatus','Say what you’re facing first.');box.focus();return;}
-  wordBusy=true;$('wordGo').disabled=$('homeGo').disabled=true;setStatus('wordStatus','Looking along the shelf…');currentChat.word=null;$('wordOut').replaceChildren();if(onPhone())box.blur();
+  wordBusy=true;$('wordGo').disabled=true;setStatus('wordStatus','Looking along the shelf…');currentChat.word=null;$('wordOut').replaceChildren();if(onPhone())box.blur();
   try{
     const seen=allChats().filter(c=>c.kind==='word').sort((a,b)=>b.updated-a.updated).slice(0,12).map(c=>c.turns.at(-1)?.word?.id).filter(Boolean);
     const r=await callWorker({task:'word',problem:q,seen}),d=await r.json();if(!r.ok)throw Error(d.error||'The AI could not answer.');
@@ -267,11 +289,10 @@ async function askWord(){
     const turns=[{role:'user',content:q},turn];wordBusy=false;chatUI.word.show({turns});setStatus('wordStatus','');box.value='';if(!saveChat('word',turns))setStatus('wordStatus',SAVE_FAILED,true);
     $('wordOut').scrollIntoView({block:'start',behavior:'smooth'});
   }catch(e){setStatus('wordStatus',(e.message||'Something went wrong.')+' What you wrote is still here.',true);}
-  finally{wordBusy=false;$('wordGo').disabled=$('homeGo').disabled=false;}
+  finally{wordBusy=false;$('wordGo').disabled=false;}
 }
 $('wordGo').onclick=askWord;sendOnReturn($('wordAsk'),askWord);
-const fromHome=()=>{const q=$('homeAsk').value.trim();if(!q){$('homeAsk').focus();return;}$('wordAsk').value=q;$('homeAsk').value='';go('word');askWord();};
-$('homeGo').onclick=fromHome;sendOnReturn($('homeAsk'),fromHome);
+['I snapped at someone I love.','I’m worn out and people keep asking for more.','I miss someone who died.','I’m starting over and it feels late.'].forEach(q=>{const b=el('button','',q);b.type='button';b.onclick=()=>{$('wordAsk').value=q;askWord();};$('wordStarters').append(b);});
 renderSaved('word');
 // ---- Sources
 let shown='';
@@ -279,17 +300,20 @@ function drawSources(){
   document.querySelectorAll('#filters button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.v===shown)));const q=$('sourceSearch').value.trim().toLowerCase();
   const list=LIBRARY.filter(p=>(!shown||p.voice===shown)&&(!q||[p.text,p.then,p.work,p.place,p.who].join(' ').toLowerCase().includes(q)));
   $('sourceList').replaceChildren(el('p','small',list.length===1?'1 passage':list.length+' passages'),...list.map(p=>passageCard(p)));
+  $('worksList').replaceChildren(...WORKS.filter(w=>!shown||w.voice===shown).map(w=>entry(w.title,VOICES[w.voice].name+' · '+w.written,w.about,w.url,'Read it')));
 }
-[['','Everyone'],['benedict','Benedict'],['francis','Francis'],['augustine','Augustine']].forEach(([v,t])=>{const b=el('button','',t);b.type='button';b.dataset.v=v;b.onclick=()=>{shown=v;drawSources();};$('filters').append(b);});
+[['','Everyone'],...Object.entries(VOICES).filter(([k])=>k!=='historian').map(([k,v])=>[k,v.name])].forEach(([v,t])=>{const b=el('button','',t);b.type='button';b.dataset.v=v;b.onclick=()=>{shown=v;drawSources();};$('filters').append(b);});
+const entry=(title,sub,about,url,link)=>{const d=el('div','entry');d.append(el('h3','',title),el('p','small',sub),el('p','',about),outside(url,link));return d;};
+[['passages','Passages'],['works','Their works'],['further','Not quoted, and why'],['words','Plain words for old ones']].forEach(([k,t])=>{const b=el('button','',t);b.type='button';b.setAttribute('aria-pressed',String(k==='passages'));b.onclick=()=>{document.querySelectorAll('#tabs button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));document.querySelectorAll('[data-tab]').forEach(x=>{x.hidden=x.dataset.tab!==k;});$('filters').hidden=!['passages','works'].includes(k);};$('tabs').append(b);});
 $('sourceSearch').addEventListener('input',drawSources);drawSources();
-FURTHER.forEach(f=>{const d=el('div');d.append(el('h3','',f.title),el('p','small',f.by),el('p','',f.about),outside(f.url,f.link));$('further').append(d);});
+FURTHER.forEach(f=>$('further').append(entry(f.title,f.by,f.about,f.url,f.link)));
 {const n=new Date(),day=Math.floor((Date.UTC(n.getFullYear(),n.getMonth(),n.getDate()))/864e5),calm=LIBRARY.filter(p=>!p.flags.length);$('today').append(passageCard(calm[day*7%calm.length],{open:true}));}
 /*JOURNAL*/
 // Courses come in a later version. The saving code already has room for them.
 const CLASS_KEY='rule-road-courses-v1',LESSONS=[],directorBusy=false;let study={level:'level1',active:null,done:{},work:{}};const renderCourses=()=>{},renderLesson=()=>{};
 // ---- Moving between pages
 const PAGES=['home','word','talk','sources','journal'];
-function showPage(name){const t=PAGES.includes(name)?name:'home';PAGES.forEach(p=>$('p-'+p).classList.toggle('on',p===t));document.querySelectorAll('.nav [data-to]').forEach(a=>{if(a.dataset.to===t)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});window.scrollTo(0,0);}
+function showPage(name){const v=Object.hasOwn(VOICES,name),t=v?'talk':PAGES.includes(name)&&name!=='talk'?name:'home',at=v?name:t;if(v&&name!==voice)pickVoice(name);PAGES.forEach(p=>$('p-'+p).classList.toggle('on',p===t));document.querySelectorAll('.topnav [data-to]').forEach(a=>{if(a.dataset.to===at)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});window.scrollTo(0,0);}
 function go(name){if(location.hash!=='#'+name)history.pushState(null,'','#'+name);showPage(name);}
 document.querySelectorAll('[data-to]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();go(a.dataset.to);}));
 const fromHash=()=>showPage(location.hash.slice(1));window.addEventListener('hashchange',fromHash);window.addEventListener('popstate',fromHash);
